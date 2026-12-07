@@ -1,0 +1,39 @@
+{
+  "code": {
+    "analysis/matched_scale/alignment.py": "19e6c7373d97b9b598d2ec4377c4cf5b250004f5627273afcec27eca4ba6df3f",
+    "analysis/matched_scale/run.py": "b6455817854d30d7819b648c4b72a497c9125081ce907921b8f09a7d844cf830",
+    "analysis/matched_scale/sampling.py": "a8244e3a60136db75c66bdb361077da23d49cb96bff9b5e9ee69ceb4a64ff7b3",
+    "common/config.py": "89837cbabf11a4d537492d6d5b7a729a69be7674b5af87e2da0bfcfb84386767",
+    "common/dl_train.py": "1196604b35e848302d6e7c190a2231c68060bbba1eb3e3431e833655d8efd511",
+    "common/evaluate.py": "d229087dedab237956cf3076df2f7ef4e86f22afb24a852f61282d3ae093edf2",
+    "common/load_data.py": "432aeb7b8142b670b7184d4d15e52706966c34f62b0dc8913d11e1e7a0d76a4a",
+    "common/splits.py": "e12145a500b1274df6b3a53d58fc70f55bf611e57b01ef114c37118447659b28",
+    "models/m1_lda/input.py": "166a81cc3a103bb4c6ff1566d523c57160d1f45112d535211699aacadc3af6f9",
+    "models/m1_lda/model.py": "5cca823eae263a2ede60ade5b9fa1f3577ccdacf8d6ce5368b7de6e86c36bbbe",
+    "models/m1_lda/train.py": "9cd736bbaab8591ea86dbdc2778654c6702656a9bcefe436cb8c7913e1421267",
+    "models/m2_xdawn_riemann/input.py": "f7995441b1f99c5b6dea5e319621f03ef984cc0755f34949b45c1f7fde52896e",
+    "models/m2_xdawn_riemann/model.py": "6e37eac63eac803a0a17878c976b6538cd2f0420ddb74b7674385ae6f0e6060d",
+    "models/m2_xdawn_riemann/train.py": "4d5afa783ac8009a24cf76a8fd700d6a1335907568cc482cdceaff6799cad4cb",
+    "models/m3_random_forest/input.py": "d2d85bbbfba782803d7850de6ed387aff36e31d4c4050e40212e8dc626bc1e11",
+    "models/m3_random_forest/model.py": "b283e31b9b0d893795c4b26c21f72a6f99efc85561156fdbe03805df378473d2",
+    "models/m3_random_forest/train.py": "3c9d3e83c5b6d4dd8ad3ec303d8e295f454cbab0537be4172883d1051ea87bb8",
+    "models/m4_eegnet/input.py": "e3d04b4a958bad780769d07b32d8a8ae66f7adc86ec07a0adaad5f0707cad6d9",
+    "models/m4_eegnet/model.py": "12c2dba4e1fb62b3df1587595fb4b42787ccd3999e58208f2d434807e652732e",
+    "models/m4_eegnet/train.py": "655f5b6d66c57b067b2e3efa6cd1c0db3fd08e5cbe9400ecec30ba7ace029610",
+    "models/m5_eeg_conformer/input.py": "5bed24cfc0e842c88ac0ba0e13d192cc2fa9d87a0e9035a2bc39b00b553078ed",
+    "models/m5_eeg_conformer/model.py": "424429131734c9fc053c70d912bee31d2637283125dc15ee349af375a139e2de",
+    "models/m5_eeg_conformer/train.py": "de7c52c1000c5d2688bb54e2ab3e769559928fa27101e5b1736bca9046d13bad"
+  },
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "versions": {
+    "PyWavelets": "1.9.0",
+    "braindecode": "2.1.0",
+    "mne": "1.13.2",
+    "numpy": "2.2.5",
+    "pandas": "2.2.3",
+    "pyriemann": "0.12",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "torch": "2.12.1+cu126"
+  }
+}

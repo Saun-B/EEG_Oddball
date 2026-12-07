@@ -1,0 +1,26 @@
+2026-12-06 22:52:42,865 Audited all folds. Planned 10 fits. Run directory C:\EEG_PJ\eeg_oddball\analysis\matched_scale\output\smoke\aligned-n200-s42
+2026-12-06 22:52:58,613 START within-s01-f0 M1 train=200 validation=35 test=115
+2026-12-06 22:52:59,629 SUCCESS within-s01-f0 M1
+2026-12-06 22:52:59,629 START within-s01-f0 M2 train=200 validation=35 test=115
+2026-12-06 22:53:02,048 SUCCESS within-s01-f0 M2
+2026-12-06 22:53:02,048 START within-s01-f0 M3 train=200 validation=35 test=115
+2026-12-06 22:53:03,417 SUCCESS within-s01-f0 M3
+2026-12-06 22:53:03,417 START within-s01-f0 M4 train=200 validation=35 test=115
+2026-12-06 22:53:13,679 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.572332 last_val_loss=0.798420
+2026-12-06 22:53:13,755 SUCCESS within-s01-f0 M4
+2026-12-06 22:53:13,755 START within-s01-f0 M5 train=200 validation=35 test=115
+2026-12-06 22:53:15,910 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.683479 last_val_loss=1.045485
+2026-12-06 22:53:15,933 SUCCESS within-s01-f0 M5
+2026-12-06 22:53:15,934 START cross-s00-f0 M1 train=200 validation=35 test=4957
+2026-12-06 22:53:17,000 SUCCESS cross-s00-f0 M1
+2026-12-06 22:53:17,000 START cross-s00-f0 M2 train=200 validation=35 test=4957
+2026-12-06 22:53:26,344 SUCCESS cross-s00-f0 M2
+2026-12-06 22:53:26,344 START cross-s00-f0 M3 train=200 validation=35 test=4957
+2026-12-06 22:53:28,142 SUCCESS cross-s00-f0 M3
+2026-12-06 22:53:28,142 START cross-s00-f0 M4 train=200 validation=35 test=4957
+2026-12-06 22:53:31,804 DL train=200 validation=35 epochs=35 best_epoch=20 best_val_loss=0.609072 last_val_loss=0.822681
+2026-12-06 22:53:32,134 SUCCESS cross-s00-f0 M4
+2026-12-06 22:53:32,139 START cross-s00-f0 M5 train=200 validation=35 test=4957
+2026-12-06 22:53:34,441 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.582315 last_val_loss=2.392879
+2026-12-06 22:53:34,751 SUCCESS cross-s00-f0 M5
+2026-12-06 22:53:35,032 Complete: 10 fits

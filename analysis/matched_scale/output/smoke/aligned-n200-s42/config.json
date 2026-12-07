@@ -1,0 +1,19 @@
+{
+  "budget": 200,
+  "channel_order": "sub-01",
+  "device": "cuda",
+  "mode": "smoke",
+  "model_seed": 42,
+  "models": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5"
+  ],
+  "protocols": [
+    "within",
+    "cross"
+  ],
+  "sampling_seed": 42
+}

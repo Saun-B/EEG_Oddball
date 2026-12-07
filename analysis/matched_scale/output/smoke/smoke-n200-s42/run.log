@@ -1,0 +1,11 @@
+2026-12-06 16:01:07,424 Audited all folds. Planned 10 fits. Run directory C:\EEG_PJ\eeg_oddball\analysis\matched_scale\output\smoke\smoke-n200-s42
+2026-12-06 16:01:07,434 Run stopped
+Traceback (most recent call last):
+  File "C:\EEG_PJ\eeg_oddball\analysis\matched_scale\run.py", line 225, in main
+    execute(run, a)
+  File "C:\EEG_PJ\eeg_oddball\analysis\matched_scale\run.py", line 174, in execute
+    X = load_signals(run, trials, a)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\EEG_PJ\eeg_oddball\analysis\matched_scale\run.py", line 116, in load_signals
+    raise FileNotFoundError(f"{epoch_dir}: missing {len(missing)} files, starting with {missing[:3]}")
+FileNotFoundError: C:\EEG_PJ\eeg_oddball\data\epochs: missing 42 files, starting with ['qc_summary.csv', 'sub-01-epo.fif', 'sub-02-epo.fif']

@@ -1,0 +1,399 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=1in,bottom=1in,left=1in,right=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setmonofont{Menlo}[Scale=0.85]
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,newtxmath}
+\usepackage{booktabs,graphicx,xcolor,multirow,url,cite}
+\usepackage{enumitem}
+\usepackage{placeins}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{./}}
+
+\usepackage{fancyhdr}
+\fancypagestyle{firststyle}{
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+  \fancyfoot[L]{\footnotesize Computational Neuroscience and Applications --- Group 5}
+  \fancyfoot[C]{\small 1}
+}
+\pagestyle{plain}
+
+\DeclareMathOperator{\softmax}{softmax}
+\DeclareMathOperator{\AUC}{AUC}
+\newcommand{\X}{\mathbf{X}}
+\newcommand{\x}{\mathbf{x}}
+\newcommand{\R}{\mathbb{R}}
+
+\setlist[itemize]{leftmargin=*,topsep=3pt,itemsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=*,topsep=3pt,itemsep=2pt,parsep=0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{14pt plus 2pt minus 2pt}
+\setlength{\floatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+
+\begin{document}
+\thispagestyle{firststyle}
+
+\begin{center}
+{\Large\bfseries Deep Learning for Single-Trial P300 Decoding:\par
+Within- and Cross-Subject Evaluation\par}
+\vspace{1.0em}
+{\large Computational Neuroscience and Applications\par}
+\vspace{0.3em}
+{\large\textbf{Group: 5}\par}
+\vspace{0.8em}
+{\textbf{Authors:}\ Le Hoang Quan, Nguyen Dinh Phu, Nguyen Ba Nam, Nguyen Quang Sang, Nguyen Doan Nhat Minh\par}
+\vspace{0.4em}
+{\textbf{Supervisors:}\ Prof.\ Dr.\ Nguyen Linh Trung, Prof.\ Dr.\ Guy Nagels\par}
+\vspace{1.5em}
+\end{center}
+\begin{abstract}
+P300 is an event-related potential elicited by infrequent, task-relevant stimuli. In P300-based brain--computer interfaces (BCIs), reliable detection from individual EEG trials and generalization to previously unseen individuals remain important challenges. We compared five decoders: shrinkage linear discriminant analysis (LDA), xDAWN with Riemannian geometry, Random Forest with handcrafted features, EEGNet, and EEG-Conformer. The dataset comprised 126-channel EEG recordings from 41 healthy adults performing an oddball task, with 21,990 trials and 14.2\% target trials. All methods used the same preprocessing pipeline and data partitions and were evaluated under within-subject and cross-subject protocols. In cross-subject evaluation, EEG-Conformer achieved an ROC-AUC of 0.956 and a balanced accuracy of 0.896. The mean AUC of the two deep-learning models exceeded that of the three conventional decoders by 0.054, and the difference favored deep learning in all 41 participants. Within-subject performance was comparable between EEGNet and LDA, with no statistically significant difference and an AUC gap of 0.004. Masking of 15 parieto-occipital channels reduced AUC by 0.090 for EEGNet and 0.061 for EEG-Conformer, substantially more than masking frontal or randomly selected channels. Separately, temporal masking produced the largest AUC reductions between 300 and 600 ms after stimulus onset. Integrated Gradients captured this temporal pattern but did not provide consistent spatial evidence. Control analyses suggest that overt button execution is unlikely to be the sole source of discriminative information, although motor preparation and other response-related activity may contribute. Overall, the results identify cross-subject generalization, rather than within-subject performance, as the principal setting in which deep learning offers an advantage for P300 decoding. Channel perturbation further indicates that the models rely on EEG information with spatiotemporal characteristics consistent with the P300 response.
+\end{abstract}
+
+\vspace{0.8em}\noindent\textbf{Keywords:} 
+EEG, event-related potential, P300, single-trial classification, deep learning, cross-subject generalization, model interpretability.
+\par\vspace{1.5em}
+
+%=====================================================================
+\section{Introduction}
+The P300 is a positive event-related potential typically elicited by infrequent, task-relevant stimuli, with a prominent response occurring approximately 300--600~ms after stimulus onset. It is an important signal in electroencephalography (EEG)-based brain--computer interfaces (BCIs), where detecting P300 from individual trials is relevant to communication and stimulus recognition~\cite{polich2007,luck2014,blankertz2011,lotte2018}. However, single-trial detection remains challenging because the P300 amplitude is small relative to ongoing EEG activity.
+
+Several approaches have been developed for P300 decoding, including conventional methods based on predefined features and statistical classifiers, as well as deep-learning methods that learn spatiotemporal representations directly from EEG. Although deep learning has shown promising results in EEG classification, its performance can vary depending on the dataset and evaluation protocol~\cite{roy2019}. Comparing these approaches under different evaluation settings is therefore useful for understanding their relative performance and generalization to unseen participants. In addition, because target responses may be accompanied by button presses, examining the possible contribution of motor-related activity is relevant when interpreting decoding results.
+
+This study uses the publicly available Nencki--Symfonia oddball dataset~\cite{dzianok2022} to compare five decoders under within-subject and cross-subject evaluation. Specifically, we address the following research questions:
+\begin{itemize}
+    \item \textbf{RQ1:} What single-trial classification performance can be achieved when distinguishing frequent from target stimuli?
+    \item \textbf{RQ2:} Do deep-learning methods outperform conventional approaches under within-subject and cross-subject evaluation?
+    \item \textbf{RQ3:} To what extent do the EEG signals influencing model predictions align with the spatiotemporal characteristics of the P300 response?
+\end{itemize}
+
+The five decoders are evaluated using the same preprocessing pipeline and data partitions. Performance is assessed at the participant level, while model-interpretation analyses, input perturbations on held-out data, and additional controls are used to examine the signals underlying model predictions and the possible contribution of button-press activity.
+
+%=====================================================================
+\section{Related Work}
+\subsection{Conventional and Deep Learning Methods for EEG Decoding}
+Linear discriminant analysis (LDA) is a widely established baseline for event-related potential (ERP) decoding. In high-dimensional EEG feature spaces, standard sample covariance estimation can become ill-conditioned; shrinkage regularization effectively addresses this limitation by pulling the empirical covariance toward a well-conditioned target~\cite{blankertz2011,krusienski2006}. To enhance signal-to-noise ratios, the xDAWN algorithm optimizes spatial filters to maximize the ratio of evoked response power to background EEG activity~\cite{rivet2009}. In parallel, Riemannian geometry approaches represent trials through spatial covariance matrices mapped onto the tangent space of symmetric positive-definite manifolds, capturing geometric structure without requiring extensive temporal alignment~\cite{barachant2012,congedo2017}. Feature-based methods provide an alternative conventional paradigm: Random Forest ensembles combine handcrafted temporal, spectral, and morphological features with bagging to capture non-linear interactions while maintaining resilience against overfitting~\cite{breiman2001}.
+
+While conventional methods rely heavily on predefined spatial projections or handcrafted feature engineering, deep learning methods learn spatiotemporal representations directly from multichannel raw or filtered EEG~\cite{cecotti2011,schirrmeister2017}. Convolutional neural networks (CNNs) have proven particularly effective for ERP detection. Specifically, EEGNet introduces depthwise and separable convolutions to structure temporal and spatial filtering independently, resulting in an exceptionally compact parameterization tailored for BCI applications~\cite{lawhern2018}. More recently, hybrid architectures have emerged: EEG-Conformer combines convolutional front-ends with self-attention Transformer encoders to capture both local transient waveforms and long-range temporal dependencies across the trial~\cite{song2023}. Nevertheless, systematic reviews have highlighted that deep learning advantages often vary across datasets and evaluation protocols, underscoring the necessity of rigorous empirical benchmarking under standardized pipelines~\cite{roy2019}.
+
+\subsection{Evaluation and Interpretability of EEG Models}
+The comparative performance and ranking of BCI decoders depend critically on the evaluation protocol and the independence of validation splits~\cite{jayaram2018}. Cross-validation estimates can suffer from substantial uncertainty, particularly when the sample size of independent participants is constrained~\cite{varoquaux2018}. In multi-subject EEG studies, treating multiple trials or cross-validation folds from the same individual as independent observations artificially inflates degrees of freedom and increases type I error rates~\cite{demsar2006}. Reliable comparative evaluations therefore require participant-level statistical inference, employing paired non-parametric tests and omnibus multi-classifier comparisons with appropriate family-wise error control~\cite{demsar2006,holm1979}.
+
+Complementing performance metrics, interpreting learned representations is essential for verifying physiological plausibility in neuroimaging. In linear classifiers, raw weight vectors cannot be interpreted directly as neural activation sources because weights combine signal estimation with noise suppression; Haufe et al.~\cite{haufe2014} demonstrated that transforming weights into forward activation patterns reveals the true sensor topographies of the underlying neurophysiological generators. For deep neural networks, gradient-based attribution methods such as Integrated Gradients attribute prediction scores to individual input samples and channels~\cite{sundararajan2017}. However, saliency maps can sometimes act independently of model parameters or data labels, producing misleadingly plausible visualizations~\cite{adebayo2018,hooker2019}. Systematic input-perturbation analyses---such as masking specific sensor groups or temporal intervals on held-out test data---provide a more direct, input-perturbation assessment of model dependence by quantifying actual performance degradation without gradient artifacts~\cite{samek2017}.
+
+%=====================================================================
+\section{Methods}
+\subsection{Problem Formulation}\label{sec:problem}
+Let $\X_i\in\R^{C\times T}$ denote the preprocessed EEG from trial $i$, recorded across $C=126$ scalp channels and $T=128$ time samples spanning $-200$ to $800$~ms relative to stimulus onset. The binary label $y_i\in\{0,1\}$ indicates a frequent (standard) or rare target stimulus, respectively, and $g_i\in\{1,\dots,S\}$ denotes the participant index. Each decoder $f_\theta$ maps an input trial $\X_i$ to a continuous decision score $s_i$, from which a binary classification $\hat y_i$ is determined:
+\begin{equation}
+s_i = f_\theta(\X_i) \in [0,1], \qquad \hat y_i = \mathbb 1[s_i \ge 0.5].
+\label{eq:score}
+\end{equation}
+Because the decoders employ distinct mechanisms to manage class imbalance (e.g., shrinkage LDA with equal class priors, class-weighted cross-entropy loss, or out-of-bag threshold calibration), a decision threshold of 0.5 serves as the common operating point following these model-specific imbalance treatments.
+
+\subsection{Conventional Decoders}
+We evaluate three conventional decoders representing linear, Riemannian, and ensemble feature-based paradigms:
+
+\textbf{\textit{M1: Shrinkage Linear Discriminant Analysis (LDA).}} Window averaging reduces temporal dimensionality while retaining amplitude variations across the P300 interval. Ten consecutive 50-ms windows, $\mathcal W_1,\dots,\mathcal W_{10}$, cover 100--600~ms post-stimulus. The feature vector $\x_i\in\R^d$, where $d=C\times10=1{,}260$, is formed by computing the mean voltage within each window for each channel:
+\begin{equation}
+x_{i,(c,k)}=\frac{1}{|\mathcal W_k|}\sum_{t\in\mathcal W_k}X_{i,c,t}.
+\end{equation}
+Features are z-score normalized using training statistics. Under equal class priors, LDA computes a continuous decision score via the logistic function $\sigma$:
+\begin{equation}
+\begin{aligned}
+s(\x)&=\sigma\!\big(\mathbf w^\top\x+b\big),\\
+\mathbf w&=\Sigma_\gamma^{-1}(\boldsymbol\mu_1-\boldsymbol\mu_0),\qquad b=-\tfrac12\mathbf w^\top(\boldsymbol\mu_0+\boldsymbol\mu_1),
+\end{aligned}
+\end{equation}
+where $\boldsymbol\mu_0,\boldsymbol\mu_1$ denote class means. To resolve ill-conditioned sample covariance estimation, we employ the Ledoit--Wolf analytical shrinkage covariance estimator~\cite{ledoit2004}:
+\begin{equation}
+\Sigma_\gamma=(1-\gamma)S+\gamma\nu I,\qquad \nu=\operatorname{tr}(S)/d,
+\label{eq:shrink}
+\end{equation}
+where $S$ is the sample covariance and $\gamma\in[0,1]$ is determined analytically from training data.
+
+\textbf{\textit{M2: xDAWN with Riemannian Geometry.}} This approach combines spatial filtering of evoked responses with covariance-based manifold representations. Signals are band-pass filtered between 1 and 20~Hz to isolate evoked frequencies and projected onto principal components explaining 99\% of variance to resolve interpolation rank deficiency, yielding whitened data $\tilde\X_i=W\X_i$. Spatial filters $\mathbf v$ are obtained by generalized eigenvalue decomposition:
+\begin{equation}
+\Sigma_{P_j}\,\mathbf v=\lambda\,\Sigma_X\,\mathbf v,
+\end{equation}
+where $\Sigma_{P_j}$ is the covariance of the class-average template $P_j$ and $\Sigma_X$ is the total signal covariance. The first $n_f=4$ filters per class form projection matrix $V=[V_0\ V_1]\in\R^{k\times 2n_f}$. Each trial is represented by the OAS covariance matrix~\cite{chen2010} of a stacked super-trial:
+\begin{equation}
+Z_i=\begin{bmatrix}\tilde P\\ V^\top\tilde\X_i\end{bmatrix},\quad \tilde P=\begin{bmatrix}V_0^\top P_0\\ V_1^\top P_1\end{bmatrix},\quad C_i=\hat\Sigma_\mathrm{OAS}(Z_i)\in\mathcal S_{+}^{m},
+\end{equation}
+where $m=4n_f=16$. Let $\bar C$ denote the Riemannian geometric mean of training covariance matrices on the symmetric positive-definite manifold $\mathcal S_+^m$. Covariance $C_i$ is mapped to the tangent space at $\bar C$:
+\begin{equation}
+\mathbf s_i=\operatorname{vec}\!\Big(\log\!\big(\bar C^{-1/2}C_i\bar C^{-1/2}\big)\Big)\in\R^{m(m+1)/2}.
+\end{equation}
+The resulting $m(m+1)/2=136$-dimensional feature vector is classified by an $\ell_2$-regularized, class-weighted logistic regression model: $s=\sigma(\boldsymbol\beta^\top\mathbf s+b)$.
+
+\textbf{\textit{M3: Random Forest.}}\label{sec:m3}
+Random Forest provides a non-linear, feature-based baseline that captures complex feature interactions. From each of 21 midline, central, and centroparietal channels over $[0,800]$~ms, 13 handcrafted features are extracted ($21\times13=273$ features in total) across four domains: (i) log band power in $\delta$ (1--4~Hz), $\theta$ (4--8~Hz), $\alpha$ (8--13~Hz), and $\beta$ (13--30~Hz) bands; (ii) log energy of Daubechies-4 wavelet detail coefficients across three decomposition levels; (iii) P300 morphological features (peak amplitude and latency in $[250,600]$~ms, mean amplitude in $[300,500]$~ms); and (iv) Hjorth parameters (activity, mobility, complexity). An ensemble of $B=500$ decision trees averages class probabilities across trees: $p(\x)=\frac1B\sum_{b=1}^{B}p_b(\x)$. To address class imbalance, an optimal threshold $\tau^\ast$ is estimated from out-of-bag predictions, and scores are shifted monotonically in logit space: $s=\sigma(\operatorname{logit}p-\operatorname{logit}\tau^\ast)$.
+
+\subsection{Deep Learning Decoders}
+We evaluate two end-to-end deep architectures learning spatiotemporal features directly from EEG:
+
+\textbf{\textit{M4: EEGNet.}} EEGNet is a compact CNN that structures temporal and spatial filtering through depthwise and separable convolutions. The input $\X\in\R^{1\times C\times T}$ is processed in three sequential stages: (i) 2D temporal convolution learning frequency-selective filters; (ii) depthwise spatial convolution learning spatial filters across all $C$ channels; and (iii) separable convolution summarizing temporal feature maps:
+\begin{equation}
+\begin{aligned}
+\mathbf H_1&=\mathrm{BN}\big(\mathrm{Conv}_{1\times K}(\X)\big),\\
+\mathbf H_2&=\mathrm{Pool}_{1\times4}\big(\mathrm{ELU}\big(\mathrm{BN}\big(\mathrm{DWConv}_{C\times1}(\mathbf H_1)\big)\big)\big),\\
+\mathbf H_3&=\mathrm{Pool}_{1\times8}\big(\mathrm{ELU}\big(\mathrm{BN}\big(\mathrm{SepConv}_{1\times16}(\mathbf H_2)\big)\big)\big),\\
+s&=\softmax\big(W\operatorname{vec}(\mathbf H_3)+\mathbf b\big)_1.
+\end{aligned}
+\end{equation}
+With dropout of 0.25 and hyperparameter configuration $F_1=8, D=2, K=64$, EEGNet contains only 3,250 trainable parameters.
+
+\textbf{\textit{M5: EEG-Conformer.}} EEG-Conformer combines convolutional feature extraction with a Transformer encoder to model both local dynamics and global contextual interactions:
+\begin{enumerate}
+\item A convolutional module applies temporal filtering (40 filters, kernel length 16) and spatial filtering across all channels, followed by batch normalization, ELU activation, and average pooling (window 16, stride 4), transforming the trial into a sequence of $L=25$ token vectors $\mathbf z_1,\dots,\mathbf z_L\in\R^d$ ($d=40$).
+\item A Transformer encoder module consists of three stacked layers applying multi-head self-attention with scaled dot-product attention:
+\begin{equation}
+\operatorname{Attention}(Q,K,V)=\softmax\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V,
+\end{equation}
+combined with layer normalization, residual shortcuts, and position-wise feed-forward networks.
+\item Global average pooling over token embeddings is projected by a linear head with softmax output to produce class probabilities (527,746 trainable parameters).
+\end{enumerate}
+
+\subsection{Training Objective and Optimization}
+Both EEGNet and EEG-Conformer are trained by minimizing the class-weighted binary cross-entropy loss:
+\begin{equation}
+\mathcal L=-\frac1N\sum_{i=1}^{N}\Big(w_1y_i\log p_i+w_0(1-y_i)\log(1-p_i)\Big),
+\end{equation}
+where $p_i$ is the predicted target probability for trial $i$, and weights $w_c=N/(2N_c)$ balance the classes. Both networks are optimized using AdamW (weight decay 0.01). Early stopping is applied with a patience of 15 epochs on the weighted validation loss, restoring the best model checkpoint. For EEG-Conformer, data augmentation is applied during training via random temporal jitter ($\pm5$ samples) and additive Gaussian noise ($\sigma=0.05$); no augmentation is applied to EEGNet. Batch size, learning rates, and training epochs are detailed in Section~\ref{sec:training}.
+
+\subsection{Interpretability and Control Analyses}
+\textbf{\textit{Activation patterns (M1, M2).}} Filter weights $\mathbf w$ of linear models reflect both signal extraction and noise cancellation. We transform weights into forward activation patterns following Haufe et al.~\cite{haufe2014}:
+\begin{equation}
+\mathbf a=\frac{\Sigma_x\mathbf w}{\mathbf w^\top\Sigma_x\mathbf w},
+\end{equation}
+where $\Sigma_x$ is the feature covariance. For xDAWN, spatial filters are similarly back-projected using sensor covariance to yield topographic maps.
+
+\textbf{\textit{Permutation importance, SHAP, and ablation (M3).}} For feature group $g$, permutation importance is defined as $\mathrm{PI}(g)=\AUC-\frac1R\sum_{r=1}^{R}\AUC\big(\X^{(g,r)}\big)$, where columns corresponding to $g$ are randomly permuted across held-out trials ($R=10$ iterations per fold). SHAP values~\cite{lundberg2017} quantify individual feature attributions via the mean absolute SHAP value across held-out trials. Feature ablation evaluates the impact of completely removing a feature group and retraining.
+
+\textbf{\textit{Integrated Gradients (M4, M5).}} For a trial $\X$, the reference baseline is $\X'=\mathbf 0$, corresponding to the channel-wise mean in the standardized input space. With target-class logit $F_1$, Integrated Gradients attributions are computed over $m=16$ steps~\cite{sundararajan2017}:
+\begin{equation}
+\mathrm{IG}_{c,t}(\X)=(X_{c,t}-X'_{c,t})\,\frac1m\sum_{j=1}^{m}\frac{\partial F_1\big(\X'+\tfrac jm(\X-\X')\big)}{\partial X_{c,t}}.
+\end{equation}
+Attribution magnitudes, $A_{c,t}=\mathbb E_i|\mathrm{IG}_{c,t}(\X_i)|$, are averaged over held-out target trials to yield temporal profiles $a(t)=\sum_cA_{c,t}$ and spatial profiles $a_c=\sum_{t\in W}A_{c,t}$ ($W=[300,600]$~ms). These are compared with the ERP difference using Spearman correlation $\rho$, with randomly initialized networks serving as a sanity check~\cite{adebayo2018}.
+
+\textbf{\textit{Channel and temporal masking (M4, M5).}} Perturbation on held-out test data provides a model-agnostic test of feature dependence without gradient artifacts~\cite{samek2017}. Masked inputs $\X^{(\mathcal S)}$ have elements in $\mathcal S$ replaced with zero, and the performance impact is measured by the drop in held-out AUC:
+\begin{equation}
+\Delta_\mathcal S=\AUC\big(f(\X)\big)-\AUC\big(f(\X^{(\mathcal S)})\big).
+\end{equation}
+We mask 100-ms temporal windows across all channels and, separately, 15 parieto-occipital channels around Pz or 15 frontal channels around Fz across all time points. Statistical significance is evaluated against a null distribution of 20 randomly drawn 15-channel groups, yielding standardized scores $z=(\Delta_\mathcal S-\bar\Delta_\mathrm{rand})/\mathrm{sd}_\mathrm{rand}$.
+
+\textbf{\textit{Button-press controls.}}\label{sec:controlmethod}
+Target stimuli were associated with button presses (mean hit rate: $0.95\pm0.08$; mean reaction time: $534\pm67$~ms). To assess the influence of motor-related activity, we conducted three control analyses using LDA under cross-subject evaluation: (i) time-resolved decoding to evaluate when discriminative information emerged relative to reaction times; (ii) restricting input signals to early (100--400~ms) and late (400--600~ms) windows; and (iii) evaluating classification between frequent and distractor stimuli. While participants were instructed to respond only to targets, three participants showed frequent distractor responses (Section~\ref{sec:participants}), so the distractor condition serves as an alternative stimulus contrast rather than a strictly response-free control.
+
+%=====================================================================
+\section{Experimental Setup}
+\subsection{Dataset and Participants}\label{sec:participants}
+We used the three-stimulus visual oddball task from the Nencki--Symfonia dataset~\cite{dzianok2022}, which contains EEG recordings from 42 healthy adults using 128 electrodes at a sampling rate of 1~kHz. Visual stimuli were displayed centrally on a computer monitor and comprised 660 trials per session: standard letter `p' (frequent, approximately 76\%), target letter `\th' (rare target, 12\%), and distractor letter `\TH' (rare distractor, 12\%). Each stimulus was presented for 200~ms, with an inter-stimulus interval of 1,200--1,600~ms. Participants were instructed to press a response button with their dominant hand when a target appeared while ignoring standard and distractor stimuli. The primary task was binary classification of frequent versus target trials; distractor trials were retained for additional control analyses.
+
+Button-press responses were assigned to a stimulus when occurring within 150--1,200~ms post-stimulus. Behavioral eligibility criteria required a target hit rate $\ge 0.5$ and a false-response rate to frequent stimuli $\le 0.5$; all 42 recorded participants met these criteria. Data quality was evaluated prior to model training: participants with $>20\%$ bad scalp channels (>25 channels out of 125 active scalp channels, excluding earlobes and online reference) were excluded due to spatial interpolation distortion. One participant had 57 channels (45.6\%) marked bad and was excluded, leaving 41 participants in the primary analyzed cohort. Three participants responded to 77--99\% of distractor stimuli while rarely responding to frequent stimuli ($\le 0.03$), consistent with the original dataset report~\cite{dzianok2022}; they were retained in the primary cohort, and their effect was verified in a sensitivity analysis (Section~\ref{sec:robust}).
+
+\subsection{EEG Preprocessing}
+Artifact preprocessing was performed independently per participant on continuous raw recordings (Fig.~\ref{fig:overview}):
+\begin{enumerate}
+\item The two earlobe electrodes (TP9, TP10) were removed, and notch filters at 50 and 100~Hz were applied to eliminate line noise.
+\item Bad channels were identified across the 125 scalp channels using PREP criteria~\cite{bigdely2015} (abnormal deviation, high-frequency noise, correlation) and spherically interpolated.
+\item The online reference channel (FCz) was restored with zero potential, bringing the montage to 126 scalp electrodes, and the data were re-referenced to the common average of all channels.
+\item Extended Infomax ICA~\cite{ablin2018} was fitted on a 1--100~Hz filtered copy to improve decomposition stability~\cite{winkler2015}. Components classified by ICLabel~\cite{pion2019} as ocular, cardiac, muscular, line-noise, or channel noise with probability $\ge 0.8$ were removed.
+\item A 0.1--30~Hz band-pass filter was applied to continuous data, followed by applying the fitted ICA unmixing matrix.
+\item Epochs from $-200$ to 800~ms were extracted, baseline-corrected over $[-200, 0]$~ms, and rejected using participant-specific automatic peak-to-peak amplitude thresholds~\cite{jas2017}, capped at 300~\textmu V.
+\item Epochs were downsampled to 128~Hz, yielding $126\times128$ arrays denoted by $\X_i$ (Section~\ref{sec:problem}).
+\end{enumerate}
+Summary preprocessing characteristics are reported in Table~\ref{tab:data}. ICLabel classified 46\% of all 3,274 decomposed components across the 41 participants as muscle activity; an average of 35\% of components per participant ($28.0\pm8.4$ out of 80 components) met the multi-class rejection threshold and were removed. The effect of alternative component-rejection policies is examined in Section~\ref{sec:robust}.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.92\textwidth]{figures/fig_overview.pdf}
+\caption{Study overview, including preprocessing, the two evaluation protocols, and the five decoders. The participant was the unit of statistical inference.}\label{fig:overview}
+\end{figure}
+
+\begin{table}[t]\centering
+\caption{Summary of dataset and preprocessing characteristics across the 41 analyzed participants. Values are reported as mean $\pm$ SD, range, or median, as appropriate.}\label{tab:data}
+\small\setlength{\tabcolsep}{10pt}
+\begin{tabular}{lr}\toprule
+Characteristic & Value \\ \midrule
+Analyzed / recorded participants & 41 / 42 \\
+Target hit rate & 0.95\,$\pm$\,0.08 \\
+Target reaction time & 534\,$\pm$\,67~ms \\
+False alarm rate (frequent) & 0.004\,$\pm$\,0.007 \\
+Interpolated channels / participant & 4.2 (0--14) \\
+ICA components removed / total & 28.0\,$\pm$\,8.4 / 80 \\
+Epoch rejection threshold & Median 122~\textmu V \\
+Retained epochs (frequent / target) & 460\,$\pm$\,55 / 76\,$\pm$\,7 \\
+Total trials / target prevalence & 21,990 / 14.2\% \\ \bottomrule
+\end{tabular}\end{table}
+
+\subsection{Evaluation Protocols}\label{sec:protocol}
+For \emph{within-subject} evaluation, each participant's trials were partitioned using stratified 5-fold cross-validation. For \emph{cross-subject} evaluation, the 41 participants were divided into five folds of 8--9 individuals. In each fold, decoders were trained on 32--33 participants and evaluated on held-out participants. The same partitions were shared across all five decoders to ensure rigorous comparability. All model-dependent feature normalization, spatial projections, and decision thresholds were computed strictly on training data. For deep models, 15\% of training data were held out as a validation set used exclusively for early stopping: in within-subject evaluation, this was a stratified trial split; in cross-subject evaluation, validation was sampled at the participant level from training participants (approximately 5 participants) to prevent cross-participant leakage.
+
+\subsection{Evaluation Metrics and Statistical Analysis}
+The primary metric was the area under the receiver operating characteristic curve (ROC-AUC)~\cite{fawcett2006}, evaluating ranking discrimination independently of decision thresholds. At the operating threshold of 0.5, we report sensitivity, specificity, balanced accuracy~\cite{brodersen2010}, and target-class F1. For within-subject evaluation, metrics were computed for each participant and averaged across five folds. For cross-subject evaluation, each participant contributed one estimate evaluated on their held-out test fold.
+
+Participants served as the unit of statistical inference ($N=41$) to avoid treating trials or folds from the same individual as independent observations. Results are reported as the mean and standard deviation across participants, with 95\% bootstrap confidence intervals based on $10^4$ resamples of participant observations~\cite{efron1993}. Pairwise comparisons among decoders were conducted using two-sided Wilcoxon signed-rank tests with Holm correction across model pairs~\cite{wilcoxon1945,holm1979}, while the Friedman test assessed overall differences across all five models~\cite{demsar2006}. Effect sizes are reported as paired differences ($\Delta$AUC) with 95\% bootstrap confidence intervals and participant-level win rates. Planned contrasts evaluated: (i) mean AUC of deep-learning versus conventional models, and (ii) the leading deep model versus the leading conventional decoder. The generalization gap was evaluated using paired Wilcoxon signed-rank tests: $\Delta_\mathrm{generalization} = \mathrm{AUC}_\mathrm{cross} - \mathrm{AUC}_\mathrm{within}$.
+
+\subsection{Training and Hyperparameters}\label{sec:training}
+Hyperparameters in Table~\ref{tab:models} were specified a priori based on literature recommendations and were not tuned on test data. Deep models were trained with a batch size of 64 for up to 100 epochs using the AdamW optimizer (weight decay 0.01). Early stopping was applied with a patience of 15 epochs based on the weighted validation loss, restoring the best model checkpoint. For EEG-Conformer, models were trained across three random initialization seeds, and the reported participant performance reflects the mean across these seeds; EEGNet was trained with a single seed due to higher computational requirements. Analyses were implemented in Python using MNE~\cite{gramfort2013}, scikit-learn~\cite{pedregosa2011}, PyTorch~\cite{paszke2019}, and Captum~\cite{kokhlikyan2020}.
+
+\begin{table}[t]\centering
+\caption{Configurations of the five decoders. Hyperparameters were specified a priori; validation data were used only for early stopping of the deep models.}\label{tab:models}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llp{7.5cm}l}\toprule
+ & Model & Input representation and configuration & Parameters \\ \midrule
+M1 & Shrinkage LDA~\cite{blankertz2011,ledoit2004} & Mean amplitude per channel in ten 50-ms windows spanning 100--600~ms ($126\times10=1{,}260$ features), z-score normalized; equal class priors & 1,260 weights \\
+M2 & xDAWN + Riemannian geometry~\cite{rivet2009,barachant2012} & 1--20~Hz band-pass, 0--800~ms; spatial PCA (99\% variance) and whitening; four xDAWN filters per class; OAS covariance~\cite{chen2010}; tangent-space mapping; logistic regression ($C=1$, class-balanced) & -- \\
+M3 & Random Forest~\cite{breiman2001} & 273 handcrafted features from 21 central/centroparietal channels (Section~\ref{sec:m3}); 500 trees, minimum leaf size 3, balanced subsampling; out-of-bag threshold & -- \\
+M4 & EEGNet~\cite{lawhern2018} & $126\times128$ input, channel-wise z-score; $F_1{=}8$, $D{=}2$, temporal kernel 64, dropout 0.25; AdamW~\cite{loshchilov2019}, learning rate $10^{-3}$ & 3,250 \\
+M5 & EEG-Conformer~\cite{song2023} & Same input; 40 temporal filters (length 16), pooling 16/stride 4, three Transformer layers, 10 attention heads, dropout 0.5/0.3; AdamW, learning rate $5\!\times\!10^{-4}$; augmentation with temporal shifts of $\pm5$ samples and Gaussian noise ($\sigma{=}0.05$) & 527,746 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+%=====================================================================
+\section{Results and Analysis}
+\subsection{Single-Trial Performance and Model Comparison}
+Table~\ref{tab:main} and Fig.~\ref{fig:main} summarize single-trial decoding performance across all five models. Under within-subject evaluation, EEGNet achieved the highest ROC-AUC (0.960), closely followed by LDA (0.956). Under cross-subject evaluation, EEG-Conformer achieved the highest performance, with an AUC of 0.956 and a balanced accuracy of 0.896. EEG-Conformer achieved a sensitivity of 0.876, specificity of 0.916, and F1 of 0.746. In the within-subject setting, LDA and EEGNet achieved balanced accuracies of 0.900 and 0.898, respectively; LDA yielded the highest F1 at 0.807. Cross-subject performance varied across participants: EEG-Conformer achieved an AUC above 0.9 for 36 of 41 participants, with individual values ranging from 0.74 to 0.99.
+
+Despite similar AUC values, the models exhibited different sensitivity-specificity trade-offs. For example, Random Forest achieved higher sensitivity but lower specificity than xDAWN, resulting in a lower target-class F1 under the imbalanced class distribution (14.2\% target prevalence). Under cross-subject evaluation, EEG-Conformer exceeded LDA in both sensitivity and specificity. Within subjects, these operating metrics were closely matched between LDA and EEGNet. True model differences should be evaluated through paired tests rather than inferred solely from overlap between marginal confidence intervals.
+
+The Friedman test indicated an overall difference among the five decoders under both within-subject and cross-subject protocols ($p < 0.001$). Planned contrasts and cross- vs.\ within-subject AUC differences are summarized in Table~\ref{tab:stats}.
+
+\textbf{\textit{Within-subject evaluation.}} Although the deep-learning group showed a small positive mean AUC difference over conventional methods (+0.006, $p = 0.006$), this advantage was not consistent across individual models. EEGNet performed comparably to LDA ($\Delta\mathrm{AUC} = +0.004$, $p = 0.488$; EEGNet higher in 22/41 participants), while EEG-Conformer did not outperform either model. Thus, deep learning did not provide a decisive advantage in the within-subject setting.
+
+\textbf{\textit{Cross-subject evaluation.}} Deep learning demonstrated a clear advantage across participants. In pairwise comparisons, both deep-learning models outperformed every conventional method after Holm correction ($p_\mathrm{Holm} < 0.001$). The deep-learning group exceeded the conventional group by +0.054 mean AUC, with all 41 participants favoring deep learning ($p < 0.001$, Table~\ref{tab:stats}, Part A). At the individual model level, EEG-Conformer achieved the strongest cross-subject performance, exceeding LDA by +0.041 AUC (favored in 40 of 41 participants, $p < 0.001$).
+
+\textbf{\textit{Cross- vs.\ within-subject AUC differences.}} Transitioning from within-subject to cross-subject evaluation revealed distinct behaviors across architectures (Table~\ref{tab:stats}, Part B). Conventional models exhibited substantial performance drops ($\Delta\mathrm{AUC} = -0.036$ to $-0.054$, all $p < 0.001$). In contrast, EEGNet showed only a minor reduction ($\Delta\mathrm{AUC} = -0.013$, $p = 0.001$), while EEG-Conformer achieved higher AUC under cross-subject training ($\Delta\mathrm{AUC} = +0.021$, $p < 0.001$, higher in 32/41 participants). While this improvement reflects the model's capacity to learn shared representations from multi-subject data, it is also coupled with the substantially larger and more diverse training volume available under cross-subject training (pooled data from 32--33 participants vs.\ single-participant data in within-subject folds).
+
+\begin{figure}[t]\centering
+\includegraphics[width=\textwidth]{figures/fig_main.pdf}
+\caption{Single-trial decoding performance across the five models. (a,b) Participant-level AUC for within-subject and cross-subject evaluation. (c) Mean ROC curves under cross-subject evaluation. (d) Paired participant-level AUC comparisons between EEGNet and LDA under within-subject evaluation, and EEG-Conformer and LDA under cross-subject evaluation.}\label{fig:main}
+\end{figure}
+
+\begin{table}[t]\centering\caption{Single-trial classification performance of the five decoders under both evaluation protocols. Values are means $\pm$ standard deviations across 41 participants; 95\% confidence intervals are bootstrap intervals for ROC-AUC. M1--M3 are conventional methods; M4--M5 are deep-learning models.}\label{tab:main}
+\footnotesize\setlength{\tabcolsep}{3.5pt}\begin{tabular}{lcccccc}\toprule Model & ROC-AUC & 95\% CI & Balanced Acc. & Target F1 & Sensitivity & Specificity \\ \midrule
+\multicolumn{7}{l}{\textit{Within-subject (N\,=\,41)}} \\
+M1~LDA & 0.956\,$\pm$\,0.062 & [0.936, 0.972] & \textbf{0.900\,$\pm$\,0.077} & \textbf{0.807\,$\pm$\,0.139} & 0.845\,$\pm$\,0.116 & \textbf{0.955\,$\pm$\,0.039} \\
+M2~xDAWN-Riemann & 0.935\,$\pm$\,0.084 & [0.907, 0.958] & 0.862\,$\pm$\,0.093 & 0.752\,$\pm$\,0.165 & 0.776\,$\pm$\,0.146 & 0.949\,$\pm$\,0.041 \\
+M3~Random Forest & 0.935\,$\pm$\,0.057 & [0.917, 0.951] & 0.862\,$\pm$\,0.074 & 0.667\,$\pm$\,0.133 & \textbf{0.856\,$\pm$\,0.086} & 0.867\,$\pm$\,0.079 \\
+M4~EEGNet & \textbf{0.960\,$\pm$\,0.049} & [0.945, 0.974] & 0.898\,$\pm$\,0.074 & 0.798\,$\pm$\,0.129 & 0.844\,$\pm$\,0.121 & 0.953\,$\pm$\,0.032 \\
+M5~EEG-Conformer & 0.935\,$\pm$\,0.077 & [0.909, 0.956] & 0.871\,$\pm$\,0.085 & 0.720\,$\pm$\,0.152 & 0.839\,$\pm$\,0.097 & 0.902\,$\pm$\,0.074 \\
+\midrule
+\multicolumn{7}{l}{\textit{Cross-subject (N\,=\,41)}} \\
+M1~LDA & 0.915\,$\pm$\,0.069 & [0.893, 0.935] & 0.835\,$\pm$\,0.079 & 0.638\,$\pm$\,0.129 & 0.795\,$\pm$\,0.133 & 0.875\,$\pm$\,0.080 \\
+M2~xDAWN-Riemann & 0.881\,$\pm$\,0.078 & [0.855, 0.903] & 0.790\,$\pm$\,0.086 & 0.556\,$\pm$\,0.116 & 0.730\,$\pm$\,0.197 & 0.850\,$\pm$\,0.084 \\
+M3~Random Forest & 0.899\,$\pm$\,0.074 & [0.876, 0.921] & 0.795\,$\pm$\,0.097 & 0.540\,$\pm$\,0.144 & 0.787\,$\pm$\,0.225 & 0.804\,$\pm$\,0.139 \\
+M4~EEGNet & 0.947\,$\pm$\,0.059 & [0.928, 0.964] & 0.879\,$\pm$\,0.072 & 0.714\,$\pm$\,0.125 & 0.855\,$\pm$\,0.127 & 0.903\,$\pm$\,0.069 \\
+M5~EEG-Conformer & \textbf{0.956\,$\pm$\,0.056} & [0.938, 0.972] & \textbf{0.896\,$\pm$\,0.075} & \textbf{0.746\,$\pm$\,0.124} & \textbf{0.876\,$\pm$\,0.131} & \textbf{0.916\,$\pm$\,0.055} \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[t]\centering
+\caption{Main statistical contrasts and cross- vs.\ within-subject AUC differences across participants. Part A reports planned contrasts between model groups; Part B reports cross-subject minus within-subject AUC differences ($\Delta = \mathrm{Cross} - \mathrm{Within}$). Win rate denotes the number of participants with a positive paired AUC difference in favor of the first-listed model or condition; in Part B, this reflects the proportion of participants with higher cross-subject than within-subject AUC. Reported $p$-values are from two-sided Wilcoxon signed-rank tests.}\label{tab:stats}
+\small\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}lccc@{}}\toprule
+Comparison / Model & $\Delta$AUC [95\% CI] & Win rate & $p$ \\ \midrule
+\multicolumn{4}{@{}l}{\textit{Part A: Planned Group Contrasts}} \\
+Within: Deep vs. Conventional & +0.006 [+0.001, +0.010] & 29/41 & 0.006 \\
+Within: EEGNet vs. LDA & +0.004 [-0.002, +0.012] & 22/41 & 0.488 \\
+Cross: Deep vs. Conventional & +0.054 [+0.045, +0.063] & 41/41 & $<$0.001 \\
+Cross: EEG-Conformer vs. LDA & +0.041 [+0.031, +0.052] & 40/41 & $<$0.001 \\ \midrule
+\multicolumn{4}{@{}l}{\textit{Part B: Cross- vs.\ Within-Subject AUC Difference ($\Delta = \mathrm{Cross} - \mathrm{Within}$)}} \\
+M1 LDA & -0.041 [-0.052, -0.029] & 4/41 & $<$0.001 \\
+M2 xDAWN-Riemann & -0.054 [-0.068, -0.039] & 5/41 & $<$0.001 \\
+M3 Random Forest & -0.036 [-0.048, -0.024] & 3/41 & $<$0.001 \\
+M4 EEGNet & -0.013 [-0.024, -0.003] & 10/41 & 0.001 \\
+M5 EEG-Conformer & +0.021 [+0.008, +0.033] & 32/41 & $<$0.001 \\ \bottomrule
+\end{tabular}\end{table}
+
+\subsection{Button-Press Control Analysis}\label{sec:control}
+Because target responses were associated with button presses, additional analyses examined the possible contribution of motor-related activity to decoding performance. Time-resolved cross-subject decoding with LDA showed that AUC increased after approximately 100~ms and peaked at 0.84 around 492~ms, close to the mean reaction time of $534\pm67$~ms (Fig.~\ref{fig:control}a). Restricting the input to 100--400~ms still yielded an AUC of 0.848 [0.816, 0.880], while the 400--600~ms window achieved 0.872 (Fig.~\ref{fig:control}b).
+
+The frequent-versus-distractor comparison achieved an AUC of 0.867 [0.843, 0.891], whereas target-versus-distractor classification achieved 0.704 [0.671, 0.736]. However, distractor-related button presses occurred in three participants, so the frequent-versus-distractor comparison should not be interpreted as a strictly response-free control. Overall, these analyses suggest that overt button presses alone do not explain the decoding performance, although motor-related activity or task relevance may still contribute.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.88\textwidth]{figures/fig_control.pdf}
+\caption{Control analyses for the button-press confound under cross-subject evaluation. (a) Time-resolved decoding AUC (LDA); vertical line and shaded band indicate participant mean RT $\pm$ SD ($534\pm67$~ms). (b) Mean cross-subject AUC ($\pm$ 95\% CI) across time-restricted intervals and stimulus contrast conditions.}\label{fig:control}
+\end{figure}
+
+\subsection{ERP Characteristics and Physiological Plausibility}
+Grand-average ERP waveforms and scalp distributions confirmed the expected P300 response (Fig.~\ref{fig:erp_conv}a--c). Between 300 and 600~ms, the target-minus-frequent voltage difference at Pz averaged $+6.37$~\textmu V and was positive in all 41 participants. The effect was prominent at CPz and POz, weaker at Cz, and reversed in polarity at Fz. The voltage difference was minimal at 100--200~ms, emerged over centroparietal electrodes after 300~ms, and peaked between 450 and 600~ms. The mean target hit rate was $0.95\pm0.08$, while false responses to frequent stimuli were rare ($0.004\pm0.007$).
+
+\textbf{\textit{Conventional decoders.}} LDA activation patterns and xDAWN spatial filters aligned closely with the expected centroparietal ERP distribution (Fig.~\ref{fig:erp_conv}d--f). For Random Forest, permutation importance identified the P300 and Hjorth feature groups as having the largest impact on predictions (Fig.~\ref{fig:erp_conv}g). In an ablation check, removing the P300 feature group reduced cross-subject AUC from 0.899 to 0.854. In addition, SHAP feature attributions highlighted channel Pz and mean amplitude between 300 and 500~ms.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\textwidth]{figures/fig_erp_conv.pdf}
+\caption{ERP response and conventional decoder interpretability. (a) Grand-average waveforms at Fz and Pz (shading: $\pm\mathrm{SE}$). (b) Per-subject P300 effect (target minus standard voltage difference, 300--600~ms; lines: mean $\pm$ 95\% CI). (c) Scalp topographies of the ERP difference across time windows. (d) LDA activation patterns (Haufe transformation) showing centroparietal focus. (e) Spatial correlation between LDA patterns and ERP difference over time ($r = 0.89$ at 125~ms, and $r > 0.97$ for all subsequent windows). (f) First xDAWN spatial filter ($|r| = 0.85$ with ERP difference topography). (g) Random Forest permutation importance across feature groups.}\label{fig:erp_conv}
+\end{figure}
+
+\textbf{\textit{Deep models: Integrated Gradients.}} For both EEGNet and EEG-Conformer, temporal attribution profiles correlated with the ERP difference waveform ($\rho_\mathrm{time} = 0.84$ and $0.90$) and showed greater concentration between 300 and 600~ms (P300 mass: 0.48 and 0.46) than did randomized-weight controls (Fig.~\ref{fig:dl}b). Spatial evidence was less uniform: the EEG-Conformer attribution map correlated more strongly with ERP topography than its randomized counterpart ($\rho_\mathrm{space} = 0.32$ vs. 0.07), whereas EEGNet showed no comparable difference (0.32 vs. 0.25). Integrated Gradients therefore provided supporting evidence for temporal localization but did not establish a distinct spatial distribution.
+
+\textbf{\textit{Deep models: channel masking.}} Input perturbation on held-out test data provided direct evidence of model dependence without gradient artifacts (Fig.~\ref{fig:dl}). Spatial masking showed substantially stronger dependence on 15 parieto-occipital channels (AUC drop of 0.090 for EEGNet and 0.061 for EEG-Conformer) than on frontal channels (0.023 and 0.014) or random channel sets (0.013 and 0.006; $z$-scores: 2.9--14.9), consistently across all folds. Separately, temporal masking identified the largest AUC reductions within the 300--600~ms interval, particularly around 450--550~ms (Fig.~\ref{fig:dl}a).
+
+\begin{figure}[t]\centering
+\includegraphics[width=\textwidth]{figures/fig_interp_dl.pdf}
+\caption{Deep model perturbation and interpretability under cross-subject evaluation. (a) Temporal masking across all channels. (b) Integrated Gradients temporal attribution profile compared with the ERP difference waveform. (c) Channel-group masking across folds (parieto-occipital vs. frontal and random channel sets). (d) Spatial correlation of attribution maps.}\label{fig:dl}
+\end{figure}
+
+Taken together, the results provide converging evidence that model predictions are influenced by centroparietal and parieto-occipital EEG activity within the time range associated with the P300. However, the present analyses cannot fully distinguish P300-related activity from task-relevance and motor-related components.
+
+\subsection{Sensitivity Analyses}\label{sec:robust}
+Excluding the three participants who frequently responded to distractor stimuli did not change the main conclusions. The mean AUC difference between deep-learning and conventional methods remained small under within-subject evaluation and was +0.053 under cross-subject evaluation, compared with +0.054 in the primary analysis. An additional exploratory analysis of five ICA component-rejection policies in two participants did not identify a consistently superior policy.
+
+%=====================================================================
+\section{Discussion}
+\subsection{Generalization and Implications for BCI}
+Three principal findings emerge from this benchmark. First, single-trial decoding achieved an AUC of approximately 0.96 and balanced accuracy near 0.90 under both evaluation protocols. Second, the advantage of deep learning depended decisively on the evaluation setting: EEGNet performed comparably to LDA within subjects ($\Delta\mathrm{AUC}=+0.004$), whereas both deep models outperformed conventional methods across subjects, with EEG-Conformer exceeding LDA by 0.041 AUC. Third, channel perturbation demonstrated that deep models relied primarily on parieto-occipital activity within the P300 time interval.
+
+The cross- vs.\ within-subject AUC difference was smaller for EEGNet and positive for EEG-Conformer relative to conventional methods (Table~\ref{tab:stats}, Part B). This pattern indicates that deep architectures can leverage pooled multi-subject datasets to learn shared spatiotemporal manifolds. Furthermore, temporal convolutions may be inherently more resilient to inter-subject latency jitter than fixed-window amplitude features. However, because cross-subject evaluation provided approximately 32 times more training data (pooled from 32--33 participants, $\sim$17,500 trials) than within-subject folds ($\sim$440 trials), the performance gain in EEG-Conformer cannot be attributed solely to superior generalization independently of training set size. In practical BCI applications, calibration overhead remains a primary bottleneck; the strong cross-subject performance of EEG-Conformer demonstrates that deep architectures can capitalize on large multi-subject training pools to facilitate zero-calibration or few-shot calibration paradigms, though direct validation with few calibration trials is needed.
+
+\subsection{Physiological Plausibility and Model Interpretation}
+Channel masking on held-out test data provides perturbation-based, model-agnostic evidence that both deep networks depend on parieto-occipital electrodes and activity between 300 and 600~ms. These spatial regions and latencies converge with the forward activation patterns of LDA, the primary spatial filter of xDAWN, and the most discriminative features of Random Forest. The analyses support reliance on EEG activity with spatiotemporal characteristics consistent with P300, while contributions from other stimulus- and response-related processes remain possible.
+
+Methodologically, our results demonstrate that input perturbations provide a more reliable assessment of model reliance than gradient-based saliency maps alone. While Integrated Gradients reliably reflected the temporal dynamics of the ERP difference waveform, its spatial attribution was weak and inconsistent across architectures. Saliency methods should therefore be interpreted as supporting evidence rather than definitive proof of spatial localization.
+
+\subsection{Limitations}\label{sec:scope}
+Several limitations should be considered when interpreting these findings:
+\begin{enumerate}
+\item \textbf{Motor response confounds:} Target trials were accompanied by button-press responses. Control analyses suggest that overt button execution is unlikely to be the sole source of discriminative information, although motor preparation and other response-related activity may contribute. Furthermore, these control analyses were conducted with LDA and have not yet been evaluated with EEGNet or EEG-Conformer, and the 100--400~ms window cannot definitively exclude pre-motor activity across all trials.
+\item \textbf{Training sample size disparity:} Within-subject models were trained on single-participant data ($\sim$440 trials per fold), whereas cross-subject models were trained on pooled multi-subject data ($\sim$17,500 trials per fold). Consequently, protocol differences reflect both cross-subject variability and substantial differences in training sample size.
+\item \textbf{Preprocessing and ICA:} The automated ICLabel rejection policy discarded a large proportion of components classified as muscle activity. Our exploratory sensitivity analysis of rejection policies examined only two participants, which is insufficient to determine an optimal artifact policy.
+\item \textbf{Training and initialization:} Model initializations differed in computational scale: EEG-Conformer was evaluated across three random initialization seeds, whereas EEGNet was trained with a single seed. Furthermore, hyperparameters were selected a priori from literature rather than tuned individually per decoder.
+\item \textbf{Interpretability constraints:} Channel masking was evaluated without model retraining, which could introduce out-of-distribution inputs. Furthermore, Integrated Gradients failed to establish a consistent spatial distribution for EEGNet.
+\item \textbf{Cohort and paradigm scope:} The benchmark was conducted on a single visual oddball dataset in healthy young adults; generalization to other visual oddball paradigms, auditory oddball tasks, clinical populations, and low-density sensor montages remains to be evaluated.
+\end{enumerate}
+
+\subsection{Future Work}
+Future research should investigate learning curves across expanding training participant cohorts and conduct matched-training-size experiments to rigorously separate architectural generalization capacity from the benefits of training set scale. In addition, domain adaptation and transfer learning should be evaluated to directly test few-shot calibration paradigms on new users. To enhance interpretability, attribution methods should be validated with feature-removal procedures that include model retraining. Finally, paradigms incorporating response-locked epochs, delayed motor responses, and varied response modalities are needed to completely disentangle cognitive P300 subcomponents from motor-related potentials.
+
+%=====================================================================
+\section{Conclusion}
+This study presented a rigorous, participant-level comparison of five P300 decoders using 126-channel EEG from 41 participants under within-subject and cross-subject evaluation protocols. Single-trial decoding achieved an ROC-AUC of approximately 0.96 and balanced accuracy near 0.90 under both settings. Critically, the advantage of deep learning was evident primarily in cross-subject generalization, where EEG-Conformer surpassed all conventional baselines (+0.041 AUC over shrinkage LDA, with 40/41 participants favoring deep learning); within subjects, EEGNet and LDA performed with near parity. Model interpretation and channel masking demonstrated that both deep models rely strongly on parieto-occipital activity between 300 and 600~ms, consistent with classical ERP topography, while control analyses indicated that button presses alone do not explain decoding performance. These findings highlight that deep learning's greatest value for BCI lies in cross-subject representation learning from diverse multi-subject cohorts, while underscoring the importance of input-perturbation methods for validating neurophysiological plausibility.
+
+%=====================================================================
+\section*{Author Contributions}
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lp{9.2cm}c}\toprule
+Author & Primary contributions & Share (\%) \\ \midrule
+Le Hoang Quan & Shrinkage LDA; ERP analysis; Haufe activation patterns; button-press control analyses. & 20 \\
+Nguyen Dinh Phu & xDAWN--Riemannian decoding; spatial filtering; covariance analysis; spatial-pattern interpretation. & 20 \\
+Nguyen Ba Nam & Random Forest; handcrafted feature extraction; permutation importance; SHAP; feature ablation. & 20 \\
+Nguyen Quang Sang & EEGNet; Integrated Gradients; EEGNet-specific temporal and channel masking. & 20 \\
+Nguyen Doan Nhat Minh & EEG-Conformer; training augmentation; multiple initialization seeds; EEG-Conformer-specific Integrated Gradients and masking. & 20 \\ \midrule
+Team & Preprocessing, evaluation protocol, and report & -- \\ \midrule
+\textbf{Total} & & \textbf{100} \\ \bottomrule
+\end{tabular}
+\end{table}
+
+{\small
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+}
+
+\end{document}

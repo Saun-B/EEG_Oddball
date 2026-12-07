@@ -1,0 +1,2522 @@
+2026-12-06 23:01:48,768 Audited all folds. Planned 1050 fits. Run directory C:\EEG_PJ\eeg_oddball\analysis\matched_scale\output\full\full-aligned-n200-s42
+2026-12-06 23:02:06,215 START within-s01-f0 M1 train=200 validation=35 test=115
+2026-12-06 23:02:06,869 SUCCESS within-s01-f0 M1
+2026-12-06 23:02:06,869 START within-s01-f0 M2 train=200 validation=35 test=115
+2026-12-06 23:02:08,299 SUCCESS within-s01-f0 M2
+2026-12-06 23:02:08,299 START within-s01-f0 M3 train=200 validation=35 test=115
+2026-12-06 23:02:09,499 SUCCESS within-s01-f0 M3
+2026-12-06 23:02:09,499 START within-s01-f0 M4 train=200 validation=35 test=115
+2026-12-06 23:02:18,044 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.572332 last_val_loss=0.798420
+2026-12-06 23:02:18,116 SUCCESS within-s01-f0 M4
+2026-12-06 23:02:18,117 START within-s01-f0 M5 train=200 validation=35 test=115
+2026-12-06 23:02:20,328 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.683479 last_val_loss=1.045485
+2026-12-06 23:02:20,355 SUCCESS within-s01-f0 M5
+2026-12-06 23:02:20,355 START within-s01-f1 M1 train=200 validation=35 test=115
+2026-12-06 23:02:20,832 SUCCESS within-s01-f1 M1
+2026-12-06 23:02:20,832 START within-s01-f1 M2 train=200 validation=35 test=115
+2026-12-06 23:02:21,490 SUCCESS within-s01-f1 M2
+2026-12-06 23:02:21,490 START within-s01-f1 M3 train=200 validation=35 test=115
+2026-12-06 23:02:22,249 SUCCESS within-s01-f1 M3
+2026-12-06 23:02:22,249 START within-s01-f1 M4 train=200 validation=35 test=115
+2026-12-06 23:02:26,301 DL train=200 validation=35 epochs=47 best_epoch=32 best_val_loss=0.636120 last_val_loss=0.794275
+2026-12-06 23:02:26,322 SUCCESS within-s01-f1 M4
+2026-12-06 23:02:26,322 START within-s01-f1 M5 train=200 validation=35 test=115
+2026-12-06 23:02:28,287 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.683353 last_val_loss=1.607338
+2026-12-06 23:02:28,307 SUCCESS within-s01-f1 M5
+2026-12-06 23:02:28,307 START within-s01-f2 M1 train=200 validation=35 test=115
+2026-12-06 23:02:28,765 SUCCESS within-s01-f2 M1
+2026-12-06 23:02:28,765 START within-s01-f2 M2 train=200 validation=35 test=115
+2026-12-06 23:02:29,352 SUCCESS within-s01-f2 M2
+2026-12-06 23:02:29,352 START within-s01-f2 M3 train=200 validation=35 test=115
+2026-12-06 23:02:30,168 SUCCESS within-s01-f2 M3
+2026-12-06 23:02:30,179 START within-s01-f2 M4 train=200 validation=35 test=115
+2026-12-06 23:02:32,129 DL train=200 validation=35 epochs=22 best_epoch=7 best_val_loss=0.677946 last_val_loss=0.715809
+2026-12-06 23:02:32,152 SUCCESS within-s01-f2 M4
+2026-12-06 23:02:32,152 START within-s01-f2 M5 train=200 validation=35 test=115
+2026-12-06 23:02:34,351 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.600239 last_val_loss=1.311199
+2026-12-06 23:02:34,379 SUCCESS within-s01-f2 M5
+2026-12-06 23:02:34,380 START within-s01-f3 M1 train=200 validation=35 test=115
+2026-12-06 23:02:34,792 SUCCESS within-s01-f3 M1
+2026-12-06 23:02:34,792 START within-s01-f3 M2 train=200 validation=35 test=115
+2026-12-06 23:02:35,282 SUCCESS within-s01-f3 M2
+2026-12-06 23:02:35,286 START within-s01-f3 M3 train=200 validation=35 test=115
+2026-12-06 23:02:36,080 SUCCESS within-s01-f3 M3
+2026-12-06 23:02:36,080 START within-s01-f3 M4 train=200 validation=35 test=115
+2026-12-06 23:02:40,327 DL train=200 validation=35 epochs=50 best_epoch=35 best_val_loss=0.575507 last_val_loss=0.644756
+2026-12-06 23:02:40,358 SUCCESS within-s01-f3 M4
+2026-12-06 23:02:40,358 START within-s01-f3 M5 train=200 validation=35 test=115
+2026-12-06 23:02:42,532 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.554646 last_val_loss=1.276513
+2026-12-06 23:02:42,553 SUCCESS within-s01-f3 M5
+2026-12-06 23:02:42,553 START within-s01-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:02:42,986 SUCCESS within-s01-f4 M1
+2026-12-06 23:02:42,986 START within-s01-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:02:43,505 SUCCESS within-s01-f4 M2
+2026-12-06 23:02:43,505 START within-s01-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:02:44,296 SUCCESS within-s01-f4 M3
+2026-12-06 23:02:44,296 START within-s01-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:02:47,407 DL train=200 validation=35 epochs=36 best_epoch=21 best_val_loss=0.673445 last_val_loss=0.753325
+2026-12-06 23:02:47,432 SUCCESS within-s01-f4 M4
+2026-12-06 23:02:47,432 START within-s01-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:02:49,291 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.660152 last_val_loss=1.554787
+2026-12-06 23:02:49,328 SUCCESS within-s01-f4 M5
+2026-12-06 23:02:49,329 START within-s02-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:02:49,781 SUCCESS within-s02-f0 M1
+2026-12-06 23:02:49,782 START within-s02-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:02:50,182 SUCCESS within-s02-f0 M2
+2026-12-06 23:02:50,182 START within-s02-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:02:50,929 SUCCESS within-s02-f0 M3
+2026-12-06 23:02:50,929 START within-s02-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:02:59,119 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.022683 last_val_loss=0.022683
+2026-12-06 23:02:59,144 SUCCESS within-s02-f0 M4
+2026-12-06 23:02:59,144 START within-s02-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:03:02,180 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.066631 last_val_loss=0.158959
+2026-12-06 23:03:02,207 SUCCESS within-s02-f0 M5
+2026-12-06 23:03:02,207 START within-s02-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:03:02,651 SUCCESS within-s02-f1 M1
+2026-12-06 23:03:02,651 START within-s02-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:03:03,077 SUCCESS within-s02-f1 M2
+2026-12-06 23:03:03,077 START within-s02-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:03:03,839 SUCCESS within-s02-f1 M3
+2026-12-06 23:03:03,842 START within-s02-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:03:11,029 DL train=200 validation=35 epochs=87 best_epoch=72 best_val_loss=0.181824 last_val_loss=0.201411
+2026-12-06 23:03:11,069 SUCCESS within-s02-f1 M4
+2026-12-06 23:03:11,070 START within-s02-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:03:13,524 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.274353 last_val_loss=0.373773
+2026-12-06 23:03:13,550 SUCCESS within-s02-f1 M5
+2026-12-06 23:03:13,550 START within-s02-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:03:13,977 SUCCESS within-s02-f2 M1
+2026-12-06 23:03:13,977 START within-s02-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:03:14,411 SUCCESS within-s02-f2 M2
+2026-12-06 23:03:14,411 START within-s02-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:03:15,181 SUCCESS within-s02-f2 M3
+2026-12-06 23:03:15,181 START within-s02-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:03:21,012 DL train=200 validation=35 epochs=71 best_epoch=56 best_val_loss=0.196703 last_val_loss=0.273415
+2026-12-06 23:03:21,037 SUCCESS within-s02-f2 M4
+2026-12-06 23:03:21,037 START within-s02-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:03:23,799 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.258840 last_val_loss=0.839580
+2026-12-06 23:03:23,838 SUCCESS within-s02-f2 M5
+2026-12-06 23:03:23,840 START within-s02-f3 M1 train=200 validation=35 test=115
+2026-12-06 23:03:24,281 SUCCESS within-s02-f3 M1
+2026-12-06 23:03:24,281 START within-s02-f3 M2 train=200 validation=35 test=115
+2026-12-06 23:03:24,695 SUCCESS within-s02-f3 M2
+2026-12-06 23:03:24,695 START within-s02-f3 M3 train=200 validation=35 test=115
+2026-12-06 23:03:25,440 SUCCESS within-s02-f3 M3
+2026-12-06 23:03:25,452 START within-s02-f3 M4 train=200 validation=35 test=115
+2026-12-06 23:03:33,667 DL train=200 validation=35 epochs=100 best_epoch=92 best_val_loss=0.041826 last_val_loss=0.055084
+2026-12-06 23:03:33,687 SUCCESS within-s02-f3 M4
+2026-12-06 23:03:33,688 START within-s02-f3 M5 train=200 validation=35 test=115
+2026-12-06 23:03:36,703 DL train=200 validation=35 epochs=25 best_epoch=10 best_val_loss=0.148408 last_val_loss=0.340419
+2026-12-06 23:03:36,739 SUCCESS within-s02-f3 M5
+2026-12-06 23:03:36,739 START within-s02-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:03:37,172 SUCCESS within-s02-f4 M1
+2026-12-06 23:03:37,172 START within-s02-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:03:37,584 SUCCESS within-s02-f4 M2
+2026-12-06 23:03:37,589 START within-s02-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:03:38,321 SUCCESS within-s02-f4 M3
+2026-12-06 23:03:38,321 START within-s02-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:03:43,639 DL train=200 validation=35 epochs=64 best_epoch=49 best_val_loss=0.170882 last_val_loss=0.746623
+2026-12-06 23:03:43,658 SUCCESS within-s02-f4 M4
+2026-12-06 23:03:43,658 START within-s02-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:03:47,553 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.097399 last_val_loss=0.863206
+2026-12-06 23:03:47,594 SUCCESS within-s02-f4 M5
+2026-12-06 23:03:47,596 START within-s03-f0 M1 train=200 validation=35 test=114
+2026-12-06 23:03:48,066 SUCCESS within-s03-f0 M1
+2026-12-06 23:03:48,066 START within-s03-f0 M2 train=200 validation=35 test=114
+2026-12-06 23:03:48,690 SUCCESS within-s03-f0 M2
+2026-12-06 23:03:48,690 START within-s03-f0 M3 train=200 validation=35 test=114
+2026-12-06 23:03:49,443 SUCCESS within-s03-f0 M3
+2026-12-06 23:03:49,443 START within-s03-f0 M4 train=200 validation=35 test=114
+2026-12-06 23:03:57,076 DL train=200 validation=35 epochs=92 best_epoch=77 best_val_loss=0.114127 last_val_loss=0.127132
+2026-12-06 23:03:57,115 SUCCESS within-s03-f0 M4
+2026-12-06 23:03:57,118 START within-s03-f0 M5 train=200 validation=35 test=114
+2026-12-06 23:04:00,809 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.109769 last_val_loss=1.580084
+2026-12-06 23:04:00,826 SUCCESS within-s03-f0 M5
+2026-12-06 23:04:00,826 START within-s03-f1 M1 train=200 validation=35 test=114
+2026-12-06 23:04:01,280 SUCCESS within-s03-f1 M1
+2026-12-06 23:04:01,280 START within-s03-f1 M2 train=200 validation=35 test=114
+2026-12-06 23:04:01,885 SUCCESS within-s03-f1 M2
+2026-12-06 23:04:01,885 START within-s03-f1 M3 train=200 validation=35 test=114
+2026-12-06 23:04:02,644 SUCCESS within-s03-f1 M3
+2026-12-06 23:04:02,644 START within-s03-f1 M4 train=200 validation=35 test=114
+2026-12-06 23:04:10,911 DL train=200 validation=35 epochs=100 best_epoch=95 best_val_loss=0.098558 last_val_loss=0.132995
+2026-12-06 23:04:10,934 SUCCESS within-s03-f1 M4
+2026-12-06 23:04:10,935 START within-s03-f1 M5 train=200 validation=35 test=114
+2026-12-06 23:04:13,249 DL train=200 validation=35 epochs=20 best_epoch=5 best_val_loss=0.326133 last_val_loss=0.867329
+2026-12-06 23:04:13,286 SUCCESS within-s03-f1 M5
+2026-12-06 23:04:13,286 START within-s03-f2 M1 train=200 validation=35 test=114
+2026-12-06 23:04:13,742 SUCCESS within-s03-f2 M1
+2026-12-06 23:04:13,747 START within-s03-f2 M2 train=200 validation=35 test=114
+2026-12-06 23:04:14,374 SUCCESS within-s03-f2 M2
+2026-12-06 23:04:14,374 START within-s03-f2 M3 train=200 validation=35 test=114
+2026-12-06 23:04:15,150 SUCCESS within-s03-f2 M3
+2026-12-06 23:04:15,150 START within-s03-f2 M4 train=200 validation=35 test=114
+2026-12-06 23:04:23,334 DL train=200 validation=35 epochs=100 best_epoch=98 best_val_loss=0.022363 last_val_loss=0.024292
+2026-12-06 23:04:23,371 SUCCESS within-s03-f2 M4
+2026-12-06 23:04:23,371 START within-s03-f2 M5 train=200 validation=35 test=114
+2026-12-06 23:04:25,921 DL train=200 validation=35 epochs=20 best_epoch=5 best_val_loss=0.328946 last_val_loss=0.502778
+2026-12-06 23:04:25,948 SUCCESS within-s03-f2 M5
+2026-12-06 23:04:25,949 START within-s03-f3 M1 train=200 validation=35 test=113
+2026-12-06 23:04:26,392 SUCCESS within-s03-f3 M1
+2026-12-06 23:04:26,392 START within-s03-f3 M2 train=200 validation=35 test=113
+2026-12-06 23:04:26,965 SUCCESS within-s03-f3 M2
+2026-12-06 23:04:26,965 START within-s03-f3 M3 train=200 validation=35 test=113
+2026-12-06 23:04:27,702 SUCCESS within-s03-f3 M3
+2026-12-06 23:04:27,702 START within-s03-f3 M4 train=200 validation=35 test=113
+2026-12-06 23:04:32,734 DL train=200 validation=35 epochs=60 best_epoch=45 best_val_loss=0.242274 last_val_loss=0.298992
+2026-12-06 23:04:32,774 SUCCESS within-s03-f3 M4
+2026-12-06 23:04:32,774 START within-s03-f3 M5 train=200 validation=35 test=113
+2026-12-06 23:04:36,786 DL train=200 validation=35 epochs=35 best_epoch=20 best_val_loss=0.247341 last_val_loss=0.518303
+2026-12-06 23:04:36,804 SUCCESS within-s03-f3 M5
+2026-12-06 23:04:36,804 START within-s03-f4 M1 train=200 validation=35 test=113
+2026-12-06 23:04:37,267 SUCCESS within-s03-f4 M1
+2026-12-06 23:04:37,267 START within-s03-f4 M2 train=200 validation=35 test=113
+2026-12-06 23:04:37,828 SUCCESS within-s03-f4 M2
+2026-12-06 23:04:37,829 START within-s03-f4 M3 train=200 validation=35 test=113
+2026-12-06 23:04:38,579 SUCCESS within-s03-f4 M3
+2026-12-06 23:04:38,579 START within-s03-f4 M4 train=200 validation=35 test=113
+2026-12-06 23:04:46,903 DL train=200 validation=35 epochs=100 best_epoch=89 best_val_loss=0.046863 last_val_loss=0.055015
+2026-12-06 23:04:46,928 SUCCESS within-s03-f4 M4
+2026-12-06 23:04:46,928 START within-s03-f4 M5 train=200 validation=35 test=113
+2026-12-06 23:04:50,752 DL train=200 validation=35 epochs=30 best_epoch=15 best_val_loss=0.009733 last_val_loss=0.040061
+2026-12-06 23:04:50,795 SUCCESS within-s03-f4 M5
+2026-12-06 23:04:50,798 START within-s04-f0 M1 train=200 validation=35 test=99
+2026-12-06 23:04:51,239 SUCCESS within-s04-f0 M1
+2026-12-06 23:04:51,239 START within-s04-f0 M2 train=200 validation=35 test=99
+2026-12-06 23:04:51,663 SUCCESS within-s04-f0 M2
+2026-12-06 23:04:51,663 START within-s04-f0 M3 train=200 validation=35 test=99
+2026-12-06 23:04:52,444 SUCCESS within-s04-f0 M3
+2026-12-06 23:04:52,445 START within-s04-f0 M4 train=200 validation=35 test=99
+2026-12-06 23:04:59,692 DL train=200 validation=35 epochs=87 best_epoch=72 best_val_loss=0.198647 last_val_loss=0.281971
+2026-12-06 23:04:59,718 SUCCESS within-s04-f0 M4
+2026-12-06 23:04:59,718 START within-s04-f0 M5 train=200 validation=35 test=99
+2026-12-06 23:05:04,762 DL train=200 validation=35 epochs=44 best_epoch=29 best_val_loss=0.025035 last_val_loss=0.111337
+2026-12-06 23:05:04,803 SUCCESS within-s04-f0 M5
+2026-12-06 23:05:04,805 START within-s04-f1 M1 train=200 validation=35 test=99
+2026-12-06 23:05:05,234 SUCCESS within-s04-f1 M1
+2026-12-06 23:05:05,234 START within-s04-f1 M2 train=200 validation=35 test=99
+2026-12-06 23:05:05,653 SUCCESS within-s04-f1 M2
+2026-12-06 23:05:05,653 START within-s04-f1 M3 train=200 validation=35 test=99
+2026-12-06 23:05:06,443 SUCCESS within-s04-f1 M3
+2026-12-06 23:05:06,448 START within-s04-f1 M4 train=200 validation=35 test=99
+2026-12-06 23:05:08,800 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.656584 last_val_loss=0.682732
+2026-12-06 23:05:08,846 SUCCESS within-s04-f1 M4
+2026-12-06 23:05:08,846 START within-s04-f1 M5 train=200 validation=35 test=99
+2026-12-06 23:05:10,658 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.638300 last_val_loss=3.806903
+2026-12-06 23:05:10,694 SUCCESS within-s04-f1 M5
+2026-12-06 23:05:10,694 START within-s04-f2 M1 train=200 validation=35 test=98
+2026-12-06 23:05:11,142 SUCCESS within-s04-f2 M1
+2026-12-06 23:05:11,143 START within-s04-f2 M2 train=200 validation=35 test=98
+2026-12-06 23:05:11,552 SUCCESS within-s04-f2 M2
+2026-12-06 23:05:11,557 START within-s04-f2 M3 train=200 validation=35 test=98
+2026-12-06 23:05:12,308 SUCCESS within-s04-f2 M3
+2026-12-06 23:05:12,314 START within-s04-f2 M4 train=200 validation=35 test=98
+2026-12-06 23:05:20,489 DL train=200 validation=35 epochs=100 best_epoch=95 best_val_loss=0.065839 last_val_loss=0.118300
+2026-12-06 23:05:20,511 SUCCESS within-s04-f2 M4
+2026-12-06 23:05:20,511 START within-s04-f2 M5 train=200 validation=35 test=98
+2026-12-06 23:05:25,183 DL train=200 validation=35 epochs=41 best_epoch=26 best_val_loss=0.089635 last_val_loss=0.822856
+2026-12-06 23:05:25,209 SUCCESS within-s04-f2 M5
+2026-12-06 23:05:25,212 START within-s04-f3 M1 train=200 validation=35 test=98
+2026-12-06 23:05:25,657 SUCCESS within-s04-f3 M1
+2026-12-06 23:05:25,657 START within-s04-f3 M2 train=200 validation=35 test=98
+2026-12-06 23:05:26,078 SUCCESS within-s04-f3 M2
+2026-12-06 23:05:26,081 START within-s04-f3 M3 train=200 validation=35 test=98
+2026-12-06 23:05:27,042 SUCCESS within-s04-f3 M3
+2026-12-06 23:05:27,042 START within-s04-f3 M4 train=200 validation=35 test=98
+2026-12-06 23:05:33,055 DL train=200 validation=35 epochs=72 best_epoch=57 best_val_loss=0.279351 last_val_loss=0.279368
+2026-12-06 23:05:33,082 SUCCESS within-s04-f3 M4
+2026-12-06 23:05:33,082 START within-s04-f3 M5 train=200 validation=35 test=98
+2026-12-06 23:05:36,794 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.131516 last_val_loss=1.659299
+2026-12-06 23:05:36,836 SUCCESS within-s04-f3 M5
+2026-12-06 23:05:36,836 START within-s04-f4 M1 train=200 validation=35 test=98
+2026-12-06 23:05:37,256 SUCCESS within-s04-f4 M1
+2026-12-06 23:05:37,256 START within-s04-f4 M2 train=200 validation=35 test=98
+2026-12-06 23:05:37,701 SUCCESS within-s04-f4 M2
+2026-12-06 23:05:37,701 START within-s04-f4 M3 train=200 validation=35 test=98
+2026-12-06 23:05:38,465 SUCCESS within-s04-f4 M3
+2026-12-06 23:05:38,465 START within-s04-f4 M4 train=200 validation=35 test=98
+2026-12-06 23:05:46,641 DL train=200 validation=35 epochs=100 best_epoch=99 best_val_loss=0.090346 last_val_loss=0.094792
+2026-12-06 23:05:46,665 SUCCESS within-s04-f4 M4
+2026-12-06 23:05:46,665 START within-s04-f4 M5 train=200 validation=35 test=98
+2026-12-06 23:05:56,201 DL train=200 validation=35 epochs=83 best_epoch=68 best_val_loss=0.034689 last_val_loss=0.053200
+2026-12-06 23:05:56,230 SUCCESS within-s04-f4 M5
+2026-12-06 23:05:56,237 START within-s05-f0 M1 train=200 validation=35 test=93
+2026-12-06 23:05:56,679 SUCCESS within-s05-f0 M1
+2026-12-06 23:05:56,679 START within-s05-f0 M2 train=200 validation=35 test=93
+2026-12-06 23:05:57,338 SUCCESS within-s05-f0 M2
+2026-12-06 23:05:57,339 START within-s05-f0 M3 train=200 validation=35 test=93
+2026-12-06 23:05:58,101 SUCCESS within-s05-f0 M3
+2026-12-06 23:05:58,102 START within-s05-f0 M4 train=200 validation=35 test=93
+2026-12-06 23:06:04,404 DL train=200 validation=35 epochs=76 best_epoch=61 best_val_loss=0.192309 last_val_loss=0.245465
+2026-12-06 23:06:04,420 SUCCESS within-s05-f0 M4
+2026-12-06 23:06:04,420 START within-s05-f0 M5 train=200 validation=35 test=93
+2026-12-06 23:06:06,934 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.210676 last_val_loss=1.468866
+2026-12-06 23:06:06,959 SUCCESS within-s05-f0 M5
+2026-12-06 23:06:06,959 START within-s05-f1 M1 train=200 validation=35 test=92
+2026-12-06 23:06:07,402 SUCCESS within-s05-f1 M1
+2026-12-06 23:06:07,402 START within-s05-f1 M2 train=200 validation=35 test=92
+2026-12-06 23:06:08,083 SUCCESS within-s05-f1 M2
+2026-12-06 23:06:08,083 START within-s05-f1 M3 train=200 validation=35 test=92
+2026-12-06 23:06:08,863 SUCCESS within-s05-f1 M3
+2026-12-06 23:06:08,865 START within-s05-f1 M4 train=200 validation=35 test=92
+2026-12-06 23:06:17,096 DL train=200 validation=35 epochs=100 best_epoch=95 best_val_loss=0.024058 last_val_loss=0.050123
+2026-12-06 23:06:17,133 SUCCESS within-s05-f1 M4
+2026-12-06 23:06:17,133 START within-s05-f1 M5 train=200 validation=35 test=92
+2026-12-06 23:06:20,617 DL train=200 validation=35 epochs=30 best_epoch=15 best_val_loss=0.029744 last_val_loss=0.147999
+2026-12-06 23:06:20,659 SUCCESS within-s05-f1 M5
+2026-12-06 23:06:20,659 START within-s05-f2 M1 train=200 validation=35 test=92
+2026-12-06 23:06:21,091 SUCCESS within-s05-f2 M1
+2026-12-06 23:06:21,091 START within-s05-f2 M2 train=200 validation=35 test=92
+2026-12-06 23:06:21,750 SUCCESS within-s05-f2 M2
+2026-12-06 23:06:21,750 START within-s05-f2 M3 train=200 validation=35 test=92
+2026-12-06 23:06:22,488 SUCCESS within-s05-f2 M3
+2026-12-06 23:06:22,488 START within-s05-f2 M4 train=200 validation=35 test=92
+2026-12-06 23:06:29,019 DL train=200 validation=35 epochs=79 best_epoch=64 best_val_loss=0.112998 last_val_loss=0.114562
+2026-12-06 23:06:29,043 SUCCESS within-s05-f2 M4
+2026-12-06 23:06:29,043 START within-s05-f2 M5 train=200 validation=35 test=92
+2026-12-06 23:06:31,589 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.043823 last_val_loss=0.384664
+2026-12-06 23:06:31,631 SUCCESS within-s05-f2 M5
+2026-12-06 23:06:31,634 START within-s05-f3 M1 train=200 validation=35 test=92
+2026-12-06 23:06:32,061 SUCCESS within-s05-f3 M1
+2026-12-06 23:06:32,061 START within-s05-f3 M2 train=200 validation=35 test=92
+2026-12-06 23:06:32,713 SUCCESS within-s05-f3 M2
+2026-12-06 23:06:32,713 START within-s05-f3 M3 train=200 validation=35 test=92
+2026-12-06 23:06:33,496 SUCCESS within-s05-f3 M3
+2026-12-06 23:06:33,496 START within-s05-f3 M4 train=200 validation=35 test=92
+2026-12-06 23:06:39,372 DL train=200 validation=35 epochs=71 best_epoch=56 best_val_loss=0.320122 last_val_loss=0.402442
+2026-12-06 23:06:39,413 SUCCESS within-s05-f3 M4
+2026-12-06 23:06:39,413 START within-s05-f3 M5 train=200 validation=35 test=92
+2026-12-06 23:06:41,608 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.456406 last_val_loss=1.394488
+2026-12-06 23:06:41,649 SUCCESS within-s05-f3 M5
+2026-12-06 23:06:41,650 START within-s05-f4 M1 train=200 validation=35 test=92
+2026-12-06 23:06:42,081 SUCCESS within-s05-f4 M1
+2026-12-06 23:06:42,081 START within-s05-f4 M2 train=200 validation=35 test=92
+2026-12-06 23:06:42,745 SUCCESS within-s05-f4 M2
+2026-12-06 23:06:42,745 START within-s05-f4 M3 train=200 validation=35 test=92
+2026-12-06 23:06:43,495 SUCCESS within-s05-f4 M3
+2026-12-06 23:06:43,495 START within-s05-f4 M4 train=200 validation=35 test=92
+2026-12-06 23:06:51,513 DL train=200 validation=35 epochs=98 best_epoch=83 best_val_loss=0.095634 last_val_loss=0.099930
+2026-12-06 23:06:51,552 SUCCESS within-s05-f4 M4
+2026-12-06 23:06:51,552 START within-s05-f4 M5 train=200 validation=35 test=92
+2026-12-06 23:06:54,696 DL train=200 validation=35 epochs=27 best_epoch=12 best_val_loss=0.132685 last_val_loss=0.663264
+2026-12-06 23:06:54,737 SUCCESS within-s05-f4 M5
+2026-12-06 23:06:54,741 START within-s06-f0 M1 train=200 validation=35 test=110
+2026-12-06 23:06:55,186 SUCCESS within-s06-f0 M1
+2026-12-06 23:06:55,186 START within-s06-f0 M2 train=200 validation=35 test=110
+2026-12-06 23:06:55,705 SUCCESS within-s06-f0 M2
+2026-12-06 23:06:55,710 START within-s06-f0 M3 train=200 validation=35 test=110
+2026-12-06 23:06:56,510 SUCCESS within-s06-f0 M3
+2026-12-06 23:06:56,510 START within-s06-f0 M4 train=200 validation=35 test=110
+2026-12-06 23:07:02,676 DL train=200 validation=35 epochs=75 best_epoch=60 best_val_loss=0.188167 last_val_loss=0.307019
+2026-12-06 23:07:02,721 SUCCESS within-s06-f0 M4
+2026-12-06 23:07:02,721 START within-s06-f0 M5 train=200 validation=35 test=110
+2026-12-06 23:07:06,849 DL train=200 validation=35 epochs=36 best_epoch=21 best_val_loss=0.077716 last_val_loss=0.137296
+2026-12-06 23:07:06,895 SUCCESS within-s06-f0 M5
+2026-12-06 23:07:06,895 START within-s06-f1 M1 train=200 validation=35 test=110
+2026-12-06 23:07:07,344 SUCCESS within-s06-f1 M1
+2026-12-06 23:07:07,344 START within-s06-f1 M2 train=200 validation=35 test=110
+2026-12-06 23:07:07,961 SUCCESS within-s06-f1 M2
+2026-12-06 23:07:07,961 START within-s06-f1 M3 train=200 validation=35 test=110
+2026-12-06 23:07:08,696 SUCCESS within-s06-f1 M3
+2026-12-06 23:07:08,698 START within-s06-f1 M4 train=200 validation=35 test=110
+2026-12-06 23:07:15,344 DL train=200 validation=35 epochs=81 best_epoch=66 best_val_loss=0.267473 last_val_loss=0.349235
+2026-12-06 23:07:15,371 SUCCESS within-s06-f1 M4
+2026-12-06 23:07:15,371 START within-s06-f1 M5 train=200 validation=35 test=110
+2026-12-06 23:07:17,719 DL train=200 validation=35 epochs=20 best_epoch=5 best_val_loss=0.470137 last_val_loss=0.917890
+2026-12-06 23:07:17,757 SUCCESS within-s06-f1 M5
+2026-12-06 23:07:17,757 START within-s06-f2 M1 train=200 validation=35 test=109
+2026-12-06 23:07:18,225 SUCCESS within-s06-f2 M1
+2026-12-06 23:07:18,225 START within-s06-f2 M2 train=200 validation=35 test=109
+2026-12-06 23:07:18,789 SUCCESS within-s06-f2 M2
+2026-12-06 23:07:18,790 START within-s06-f2 M3 train=200 validation=35 test=109
+2026-12-06 23:07:19,532 SUCCESS within-s06-f2 M3
+2026-12-06 23:07:19,532 START within-s06-f2 M4 train=200 validation=35 test=109
+2026-12-06 23:07:24,835 DL train=200 validation=35 epochs=63 best_epoch=48 best_val_loss=0.274695 last_val_loss=0.312137
+2026-12-06 23:07:24,857 SUCCESS within-s06-f2 M4
+2026-12-06 23:07:24,857 START within-s06-f2 M5 train=200 validation=35 test=109
+2026-12-06 23:07:28,808 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.111639 last_val_loss=0.690403
+2026-12-06 23:07:28,834 SUCCESS within-s06-f2 M5
+2026-12-06 23:07:28,834 START within-s06-f3 M1 train=200 validation=35 test=109
+2026-12-06 23:07:29,310 SUCCESS within-s06-f3 M1
+2026-12-06 23:07:29,311 START within-s06-f3 M2 train=200 validation=35 test=109
+2026-12-06 23:07:29,836 SUCCESS within-s06-f3 M2
+2026-12-06 23:07:29,840 START within-s06-f3 M3 train=200 validation=35 test=109
+2026-12-06 23:07:30,605 SUCCESS within-s06-f3 M3
+2026-12-06 23:07:30,613 START within-s06-f3 M4 train=200 validation=35 test=109
+2026-12-06 23:07:38,030 DL train=200 validation=35 epochs=89 best_epoch=74 best_val_loss=0.134101 last_val_loss=0.281226
+2026-12-06 23:07:38,051 SUCCESS within-s06-f3 M4
+2026-12-06 23:07:38,051 START within-s06-f3 M5 train=200 validation=35 test=109
+2026-12-06 23:07:42,695 DL train=200 validation=35 epochs=36 best_epoch=21 best_val_loss=0.147894 last_val_loss=1.186458
+2026-12-06 23:07:42,737 SUCCESS within-s06-f3 M5
+2026-12-06 23:07:42,738 START within-s06-f4 M1 train=200 validation=35 test=109
+2026-12-06 23:07:43,244 SUCCESS within-s06-f4 M1
+2026-12-06 23:07:43,244 START within-s06-f4 M2 train=200 validation=35 test=109
+2026-12-06 23:07:43,787 SUCCESS within-s06-f4 M2
+2026-12-06 23:07:43,787 START within-s06-f4 M3 train=200 validation=35 test=109
+2026-12-06 23:07:44,637 SUCCESS within-s06-f4 M3
+2026-12-06 23:07:44,637 START within-s06-f4 M4 train=200 validation=35 test=109
+2026-12-06 23:07:48,650 DL train=200 validation=35 epochs=46 best_epoch=31 best_val_loss=0.405768 last_val_loss=0.457024
+2026-12-06 23:07:48,703 SUCCESS within-s06-f4 M4
+2026-12-06 23:07:48,703 START within-s06-f4 M5 train=200 validation=35 test=109
+2026-12-06 23:07:51,136 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.330721 last_val_loss=1.324236
+2026-12-06 23:07:51,186 SUCCESS within-s06-f4 M5
+2026-12-06 23:07:51,186 START within-s07-f0 M1 train=200 validation=35 test=111
+2026-12-06 23:07:51,744 SUCCESS within-s07-f0 M1
+2026-12-06 23:07:51,748 START within-s07-f0 M2 train=200 validation=35 test=111
+2026-12-06 23:07:52,206 SUCCESS within-s07-f0 M2
+2026-12-06 23:07:52,206 START within-s07-f0 M3 train=200 validation=35 test=111
+2026-12-06 23:07:53,115 SUCCESS within-s07-f0 M3
+2026-12-06 23:07:53,115 START within-s07-f0 M4 train=200 validation=35 test=111
+2026-12-06 23:07:55,897 DL train=200 validation=35 epochs=31 best_epoch=16 best_val_loss=0.666207 last_val_loss=0.697232
+2026-12-06 23:07:55,925 SUCCESS within-s07-f0 M4
+2026-12-06 23:07:55,925 START within-s07-f0 M5 train=200 validation=35 test=111
+2026-12-06 23:07:58,060 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.769547 last_val_loss=1.438988
+2026-12-06 23:07:58,091 SUCCESS within-s07-f0 M5
+2026-12-06 23:07:58,091 START within-s07-f1 M1 train=200 validation=35 test=111
+2026-12-06 23:07:58,557 SUCCESS within-s07-f1 M1
+2026-12-06 23:07:58,557 START within-s07-f1 M2 train=200 validation=35 test=111
+2026-12-06 23:07:59,008 SUCCESS within-s07-f1 M2
+2026-12-06 23:07:59,008 START within-s07-f1 M3 train=200 validation=35 test=111
+2026-12-06 23:07:59,801 SUCCESS within-s07-f1 M3
+2026-12-06 23:07:59,801 START within-s07-f1 M4 train=200 validation=35 test=111
+2026-12-06 23:08:02,229 DL train=200 validation=35 epochs=27 best_epoch=12 best_val_loss=0.679212 last_val_loss=0.849669
+2026-12-06 23:08:02,253 SUCCESS within-s07-f1 M4
+2026-12-06 23:08:02,255 START within-s07-f1 M5 train=200 validation=35 test=111
+2026-12-06 23:08:04,405 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.713776 last_val_loss=1.808204
+2026-12-06 23:08:04,423 SUCCESS within-s07-f1 M5
+2026-12-06 23:08:04,423 START within-s07-f2 M1 train=200 validation=35 test=111
+2026-12-06 23:08:04,909 SUCCESS within-s07-f2 M1
+2026-12-06 23:08:04,909 START within-s07-f2 M2 train=200 validation=35 test=111
+2026-12-06 23:08:05,357 SUCCESS within-s07-f2 M2
+2026-12-06 23:08:05,357 START within-s07-f2 M3 train=200 validation=35 test=111
+2026-12-06 23:08:06,157 SUCCESS within-s07-f2 M3
+2026-12-06 23:08:06,157 START within-s07-f2 M4 train=200 validation=35 test=111
+2026-12-06 23:08:07,711 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.690254 last_val_loss=0.709310
+2026-12-06 23:08:07,736 SUCCESS within-s07-f2 M4
+2026-12-06 23:08:07,736 START within-s07-f2 M5 train=200 validation=35 test=111
+2026-12-06 23:08:09,842 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.723414 last_val_loss=2.116734
+2026-12-06 23:08:09,896 SUCCESS within-s07-f2 M5
+2026-12-06 23:08:09,896 START within-s07-f3 M1 train=200 validation=35 test=110
+2026-12-06 23:08:10,385 SUCCESS within-s07-f3 M1
+2026-12-06 23:08:10,385 START within-s07-f3 M2 train=200 validation=35 test=110
+2026-12-06 23:08:10,878 SUCCESS within-s07-f3 M2
+2026-12-06 23:08:10,878 START within-s07-f3 M3 train=200 validation=35 test=110
+2026-12-06 23:08:11,666 SUCCESS within-s07-f3 M3
+2026-12-06 23:08:11,666 START within-s07-f3 M4 train=200 validation=35 test=110
+2026-12-06 23:08:13,136 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.692942 last_val_loss=0.701770
+2026-12-06 23:08:13,196 SUCCESS within-s07-f3 M4
+2026-12-06 23:08:13,196 START within-s07-f3 M5 train=200 validation=35 test=110
+2026-12-06 23:08:15,138 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.726682 last_val_loss=1.384727
+2026-12-06 23:08:15,165 SUCCESS within-s07-f3 M5
+2026-12-06 23:08:15,165 START within-s07-f4 M1 train=200 validation=35 test=110
+2026-12-06 23:08:15,669 SUCCESS within-s07-f4 M1
+2026-12-06 23:08:15,671 START within-s07-f4 M2 train=200 validation=35 test=110
+2026-12-06 23:08:16,149 SUCCESS within-s07-f4 M2
+2026-12-06 23:08:16,151 START within-s07-f4 M3 train=200 validation=35 test=110
+2026-12-06 23:08:16,965 SUCCESS within-s07-f4 M3
+2026-12-06 23:08:16,965 START within-s07-f4 M4 train=200 validation=35 test=110
+2026-12-06 23:08:20,259 DL train=200 validation=35 epochs=38 best_epoch=23 best_val_loss=0.661791 last_val_loss=0.778257
+2026-12-06 23:08:20,275 SUCCESS within-s07-f4 M4
+2026-12-06 23:08:20,275 START within-s07-f4 M5 train=200 validation=35 test=110
+2026-12-06 23:08:22,407 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.586551 last_val_loss=0.763306
+2026-12-06 23:08:22,427 SUCCESS within-s07-f4 M5
+2026-12-06 23:08:22,427 START within-s09-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:08:22,939 SUCCESS within-s09-f0 M1
+2026-12-06 23:08:22,939 START within-s09-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:08:23,452 SUCCESS within-s09-f0 M2
+2026-12-06 23:08:23,452 START within-s09-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:08:24,398 SUCCESS within-s09-f0 M3
+2026-12-06 23:08:24,398 START within-s09-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:08:32,331 DL train=200 validation=35 epochs=96 best_epoch=81 best_val_loss=0.105462 last_val_loss=0.157521
+2026-12-06 23:08:32,350 SUCCESS within-s09-f0 M4
+2026-12-06 23:08:32,350 START within-s09-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:08:37,962 DL train=200 validation=35 epochs=43 best_epoch=28 best_val_loss=0.029601 last_val_loss=0.059250
+2026-12-06 23:08:37,986 SUCCESS within-s09-f0 M5
+2026-12-06 23:08:37,986 START within-s09-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:08:38,462 SUCCESS within-s09-f1 M1
+2026-12-06 23:08:38,462 START within-s09-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:08:39,034 SUCCESS within-s09-f1 M2
+2026-12-06 23:08:39,036 START within-s09-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:08:39,813 SUCCESS within-s09-f1 M3
+2026-12-06 23:08:39,813 START within-s09-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:08:46,327 DL train=200 validation=35 epochs=78 best_epoch=63 best_val_loss=0.152630 last_val_loss=0.207037
+2026-12-06 23:08:46,350 SUCCESS within-s09-f1 M4
+2026-12-06 23:08:46,350 START within-s09-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:08:49,457 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.160637 last_val_loss=0.375489
+2026-12-06 23:08:49,487 SUCCESS within-s09-f1 M5
+2026-12-06 23:08:49,487 START within-s09-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:08:49,978 SUCCESS within-s09-f2 M1
+2026-12-06 23:08:49,978 START within-s09-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:08:50,488 SUCCESS within-s09-f2 M2
+2026-12-06 23:08:50,488 START within-s09-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:08:51,277 SUCCESS within-s09-f2 M3
+2026-12-06 23:08:51,277 START within-s09-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:08:57,102 DL train=200 validation=35 epochs=70 best_epoch=55 best_val_loss=0.064706 last_val_loss=0.067832
+2026-12-06 23:08:57,126 SUCCESS within-s09-f2 M4
+2026-12-06 23:08:57,126 START within-s09-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:09:03,110 DL train=200 validation=35 epochs=49 best_epoch=34 best_val_loss=0.003099 last_val_loss=0.095356
+2026-12-06 23:09:03,129 SUCCESS within-s09-f2 M5
+2026-12-06 23:09:03,129 START within-s09-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:09:03,607 SUCCESS within-s09-f3 M1
+2026-12-06 23:09:03,607 START within-s09-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:09:04,118 SUCCESS within-s09-f3 M2
+2026-12-06 23:09:04,118 START within-s09-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:09:04,925 SUCCESS within-s09-f3 M3
+2026-12-06 23:09:04,925 START within-s09-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:09:10,280 DL train=200 validation=35 epochs=63 best_epoch=48 best_val_loss=0.239200 last_val_loss=0.264816
+2026-12-06 23:09:10,302 SUCCESS within-s09-f3 M4
+2026-12-06 23:09:10,302 START within-s09-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:09:12,536 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.304505 last_val_loss=0.552321
+2026-12-06 23:09:12,563 SUCCESS within-s09-f3 M5
+2026-12-06 23:09:12,563 START within-s09-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:09:13,053 SUCCESS within-s09-f4 M1
+2026-12-06 23:09:13,053 START within-s09-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:09:13,591 SUCCESS within-s09-f4 M2
+2026-12-06 23:09:13,591 START within-s09-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:09:14,524 SUCCESS within-s09-f4 M3
+2026-12-06 23:09:14,524 START within-s09-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:09:20,988 DL train=200 validation=35 epochs=77 best_epoch=62 best_val_loss=0.059905 last_val_loss=0.060971
+2026-12-06 23:09:21,015 SUCCESS within-s09-f4 M4
+2026-12-06 23:09:21,015 START within-s09-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:09:23,815 DL train=200 validation=35 epochs=22 best_epoch=7 best_val_loss=0.009829 last_val_loss=0.028901
+2026-12-06 23:09:23,839 SUCCESS within-s09-f4 M5
+2026-12-06 23:09:23,839 START within-s10-f0 M1 train=200 validation=35 test=115
+2026-12-06 23:09:24,362 SUCCESS within-s10-f0 M1
+2026-12-06 23:09:24,372 START within-s10-f0 M2 train=200 validation=35 test=115
+2026-12-06 23:09:24,818 SUCCESS within-s10-f0 M2
+2026-12-06 23:09:24,818 START within-s10-f0 M3 train=200 validation=35 test=115
+2026-12-06 23:09:25,773 SUCCESS within-s10-f0 M3
+2026-12-06 23:09:25,773 START within-s10-f0 M4 train=200 validation=35 test=115
+2026-12-06 23:09:31,215 DL train=200 validation=35 epochs=64 best_epoch=49 best_val_loss=0.310045 last_val_loss=0.414992
+2026-12-06 23:09:31,232 SUCCESS within-s10-f0 M4
+2026-12-06 23:09:31,232 START within-s10-f0 M5 train=200 validation=35 test=115
+2026-12-06 23:09:34,346 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.251092 last_val_loss=0.583709
+2026-12-06 23:09:34,366 SUCCESS within-s10-f0 M5
+2026-12-06 23:09:34,366 START within-s10-f1 M1 train=200 validation=35 test=115
+2026-12-06 23:09:34,860 SUCCESS within-s10-f1 M1
+2026-12-06 23:09:34,860 START within-s10-f1 M2 train=200 validation=35 test=115
+2026-12-06 23:09:35,306 SUCCESS within-s10-f1 M2
+2026-12-06 23:09:35,306 START within-s10-f1 M3 train=200 validation=35 test=115
+2026-12-06 23:09:36,137 SUCCESS within-s10-f1 M3
+2026-12-06 23:09:36,137 START within-s10-f1 M4 train=200 validation=35 test=115
+2026-12-06 23:09:40,351 DL train=200 validation=35 epochs=49 best_epoch=34 best_val_loss=0.444663 last_val_loss=0.585738
+2026-12-06 23:09:40,379 SUCCESS within-s10-f1 M4
+2026-12-06 23:09:40,379 START within-s10-f1 M5 train=200 validation=35 test=115
+2026-12-06 23:09:43,102 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.200799 last_val_loss=1.133565
+2026-12-06 23:09:43,122 SUCCESS within-s10-f1 M5
+2026-12-06 23:09:43,122 START within-s10-f2 M1 train=200 validation=35 test=115
+2026-12-06 23:09:43,636 SUCCESS within-s10-f2 M1
+2026-12-06 23:09:43,636 START within-s10-f2 M2 train=200 validation=35 test=115
+2026-12-06 23:09:44,062 SUCCESS within-s10-f2 M2
+2026-12-06 23:09:44,062 START within-s10-f2 M3 train=200 validation=35 test=115
+2026-12-06 23:09:44,869 SUCCESS within-s10-f2 M3
+2026-12-06 23:09:44,869 START within-s10-f2 M4 train=200 validation=35 test=115
+2026-12-06 23:09:53,199 DL train=200 validation=35 epochs=100 best_epoch=89 best_val_loss=0.113557 last_val_loss=0.180185
+2026-12-06 23:09:53,226 SUCCESS within-s10-f2 M4
+2026-12-06 23:09:53,226 START within-s10-f2 M5 train=200 validation=35 test=115
+2026-12-06 23:09:56,904 DL train=200 validation=35 epochs=29 best_epoch=14 best_val_loss=0.202777 last_val_loss=2.086637
+2026-12-06 23:09:56,930 SUCCESS within-s10-f2 M5
+2026-12-06 23:09:56,934 START within-s10-f3 M1 train=200 validation=35 test=115
+2026-12-06 23:09:57,448 SUCCESS within-s10-f3 M1
+2026-12-06 23:09:57,448 START within-s10-f3 M2 train=200 validation=35 test=115
+2026-12-06 23:09:57,881 SUCCESS within-s10-f3 M2
+2026-12-06 23:09:57,881 START within-s10-f3 M3 train=200 validation=35 test=115
+2026-12-06 23:09:58,701 SUCCESS within-s10-f3 M3
+2026-12-06 23:09:58,701 START within-s10-f3 M4 train=200 validation=35 test=115
+2026-12-06 23:10:02,427 DL train=200 validation=35 epochs=42 best_epoch=27 best_val_loss=0.552356 last_val_loss=0.606199
+2026-12-06 23:10:02,445 SUCCESS within-s10-f3 M4
+2026-12-06 23:10:02,445 START within-s10-f3 M5 train=200 validation=35 test=115
+2026-12-06 23:10:05,056 DL train=200 validation=35 epochs=20 best_epoch=5 best_val_loss=0.454119 last_val_loss=1.212813
+2026-12-06 23:10:05,079 SUCCESS within-s10-f3 M5
+2026-12-06 23:10:05,079 START within-s10-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:10:05,666 SUCCESS within-s10-f4 M1
+2026-12-06 23:10:05,666 START within-s10-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:10:06,098 SUCCESS within-s10-f4 M2
+2026-12-06 23:10:06,098 START within-s10-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:10:06,900 SUCCESS within-s10-f4 M3
+2026-12-06 23:10:06,900 START within-s10-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:10:13,423 DL train=200 validation=35 epochs=78 best_epoch=63 best_val_loss=0.303502 last_val_loss=0.354657
+2026-12-06 23:10:13,444 SUCCESS within-s10-f4 M4
+2026-12-06 23:10:13,444 START within-s10-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:10:15,628 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.488081 last_val_loss=0.923793
+2026-12-06 23:10:15,653 SUCCESS within-s10-f4 M5
+2026-12-06 23:10:15,653 START within-s11-f0 M1 train=200 validation=35 test=113
+2026-12-06 23:10:16,178 SUCCESS within-s11-f0 M1
+2026-12-06 23:10:16,179 START within-s11-f0 M2 train=200 validation=35 test=113
+2026-12-06 23:10:16,870 SUCCESS within-s11-f0 M2
+2026-12-06 23:10:16,870 START within-s11-f0 M3 train=200 validation=35 test=113
+2026-12-06 23:10:17,681 SUCCESS within-s11-f0 M3
+2026-12-06 23:10:17,681 START within-s11-f0 M4 train=200 validation=35 test=113
+2026-12-06 23:10:24,755 DL train=200 validation=35 epochs=85 best_epoch=70 best_val_loss=0.141119 last_val_loss=0.165555
+2026-12-06 23:10:24,780 SUCCESS within-s11-f0 M4
+2026-12-06 23:10:24,781 START within-s11-f0 M5 train=200 validation=35 test=113
+2026-12-06 23:10:28,971 DL train=200 validation=35 epochs=33 best_epoch=18 best_val_loss=0.081892 last_val_loss=0.549106
+2026-12-06 23:10:28,993 SUCCESS within-s11-f0 M5
+2026-12-06 23:10:28,993 START within-s11-f1 M1 train=200 validation=35 test=113
+2026-12-06 23:10:29,483 SUCCESS within-s11-f1 M1
+2026-12-06 23:10:29,483 START within-s11-f1 M2 train=200 validation=35 test=113
+2026-12-06 23:10:30,130 SUCCESS within-s11-f1 M2
+2026-12-06 23:10:30,130 START within-s11-f1 M3 train=200 validation=35 test=113
+2026-12-06 23:10:30,963 SUCCESS within-s11-f1 M3
+2026-12-06 23:10:30,963 START within-s11-f1 M4 train=200 validation=35 test=113
+2026-12-06 23:10:37,595 DL train=200 validation=35 epochs=79 best_epoch=64 best_val_loss=0.122509 last_val_loss=0.239350
+2026-12-06 23:10:37,621 SUCCESS within-s11-f1 M4
+2026-12-06 23:10:37,621 START within-s11-f1 M5 train=200 validation=35 test=113
+2026-12-06 23:10:43,238 DL train=200 validation=35 epochs=44 best_epoch=29 best_val_loss=0.006501 last_val_loss=0.063041
+2026-12-06 23:10:43,265 SUCCESS within-s11-f1 M5
+2026-12-06 23:10:43,265 START within-s11-f2 M1 train=200 validation=35 test=113
+2026-12-06 23:10:43,743 SUCCESS within-s11-f2 M1
+2026-12-06 23:10:43,743 START within-s11-f2 M2 train=200 validation=35 test=113
+2026-12-06 23:10:44,380 SUCCESS within-s11-f2 M2
+2026-12-06 23:10:44,380 START within-s11-f2 M3 train=200 validation=35 test=113
+2026-12-06 23:10:45,195 SUCCESS within-s11-f2 M3
+2026-12-06 23:10:45,195 START within-s11-f2 M4 train=200 validation=35 test=113
+2026-12-06 23:10:52,984 DL train=200 validation=35 epochs=94 best_epoch=79 best_val_loss=0.036115 last_val_loss=0.066675
+2026-12-06 23:10:53,001 SUCCESS within-s11-f2 M4
+2026-12-06 23:10:53,001 START within-s11-f2 M5 train=200 validation=35 test=113
+2026-12-06 23:11:00,121 DL train=200 validation=35 epochs=57 best_epoch=42 best_val_loss=0.003147 last_val_loss=0.059007
+2026-12-06 23:11:00,143 SUCCESS within-s11-f2 M5
+2026-12-06 23:11:00,143 START within-s11-f3 M1 train=200 validation=35 test=113
+2026-12-06 23:11:00,627 SUCCESS within-s11-f3 M1
+2026-12-06 23:11:00,627 START within-s11-f3 M2 train=200 validation=35 test=113
+2026-12-06 23:11:01,259 SUCCESS within-s11-f3 M2
+2026-12-06 23:11:01,259 START within-s11-f3 M3 train=200 validation=35 test=113
+2026-12-06 23:11:02,025 SUCCESS within-s11-f3 M3
+2026-12-06 23:11:02,025 START within-s11-f3 M4 train=200 validation=35 test=113
+2026-12-06 23:11:10,400 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.094120 last_val_loss=0.094120
+2026-12-06 23:11:10,425 SUCCESS within-s11-f3 M4
+2026-12-06 23:11:10,425 START within-s11-f3 M5 train=200 validation=35 test=113
+2026-12-06 23:11:12,902 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.217183 last_val_loss=0.688250
+2026-12-06 23:11:12,925 SUCCESS within-s11-f3 M5
+2026-12-06 23:11:12,925 START within-s11-f4 M1 train=200 validation=35 test=112
+2026-12-06 23:11:13,385 SUCCESS within-s11-f4 M1
+2026-12-06 23:11:13,385 START within-s11-f4 M2 train=200 validation=35 test=112
+2026-12-06 23:11:14,009 SUCCESS within-s11-f4 M2
+2026-12-06 23:11:14,009 START within-s11-f4 M3 train=200 validation=35 test=112
+2026-12-06 23:11:14,771 SUCCESS within-s11-f4 M3
+2026-12-06 23:11:14,771 START within-s11-f4 M4 train=200 validation=35 test=112
+2026-12-06 23:11:20,746 DL train=200 validation=35 epochs=72 best_epoch=57 best_val_loss=0.120160 last_val_loss=0.128862
+2026-12-06 23:11:20,767 SUCCESS within-s11-f4 M4
+2026-12-06 23:11:20,767 START within-s11-f4 M5 train=200 validation=35 test=112
+2026-12-06 23:11:24,160 DL train=200 validation=35 epochs=29 best_epoch=14 best_val_loss=0.230152 last_val_loss=1.526220
+2026-12-06 23:11:24,200 SUCCESS within-s11-f4 M5
+2026-12-06 23:11:24,200 START within-s12-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:11:24,640 SUCCESS within-s12-f0 M1
+2026-12-06 23:11:24,640 START within-s12-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:11:25,326 SUCCESS within-s12-f0 M2
+2026-12-06 23:11:25,326 START within-s12-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:11:26,096 SUCCESS within-s12-f0 M3
+2026-12-06 23:11:26,096 START within-s12-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:11:33,786 DL train=200 validation=35 epochs=93 best_epoch=78 best_val_loss=0.022368 last_val_loss=0.034292
+2026-12-06 23:11:33,824 SUCCESS within-s12-f0 M4
+2026-12-06 23:11:33,824 START within-s12-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:11:36,745 DL train=200 validation=35 epochs=25 best_epoch=10 best_val_loss=0.003421 last_val_loss=0.026483
+2026-12-06 23:11:36,787 SUCCESS within-s12-f0 M5
+2026-12-06 23:11:36,789 START within-s12-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:11:37,225 SUCCESS within-s12-f1 M1
+2026-12-06 23:11:37,225 START within-s12-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:11:37,920 SUCCESS within-s12-f1 M2
+2026-12-06 23:11:37,920 START within-s12-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:11:38,670 SUCCESS within-s12-f1 M3
+2026-12-06 23:11:38,670 START within-s12-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:11:46,110 DL train=200 validation=35 epochs=90 best_epoch=75 best_val_loss=0.154943 last_val_loss=0.276391
+2026-12-06 23:11:46,152 SUCCESS within-s12-f1 M4
+2026-12-06 23:11:46,152 START within-s12-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:11:49,485 DL train=200 validation=35 epochs=29 best_epoch=14 best_val_loss=0.050712 last_val_loss=0.086981
+2026-12-06 23:11:49,529 SUCCESS within-s12-f1 M5
+2026-12-06 23:11:49,529 START within-s12-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:11:49,974 SUCCESS within-s12-f2 M1
+2026-12-06 23:11:49,974 START within-s12-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:11:50,675 SUCCESS within-s12-f2 M2
+2026-12-06 23:11:50,675 START within-s12-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:11:51,479 SUCCESS within-s12-f2 M3
+2026-12-06 23:11:51,479 START within-s12-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:11:56,066 DL train=200 validation=35 epochs=54 best_epoch=39 best_val_loss=0.161671 last_val_loss=0.220720
+2026-12-06 23:11:56,090 SUCCESS within-s12-f2 M4
+2026-12-06 23:11:56,090 START within-s12-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:11:59,122 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.029737 last_val_loss=0.156754
+2026-12-06 23:11:59,147 SUCCESS within-s12-f2 M5
+2026-12-06 23:11:59,147 START within-s12-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:11:59,572 SUCCESS within-s12-f3 M1
+2026-12-06 23:11:59,572 START within-s12-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:12:00,300 SUCCESS within-s12-f3 M2
+2026-12-06 23:12:00,300 START within-s12-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:12:01,033 SUCCESS within-s12-f3 M3
+2026-12-06 23:12:01,033 START within-s12-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:12:09,241 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.091278 last_val_loss=0.091278
+2026-12-06 23:12:09,282 SUCCESS within-s12-f3 M4
+2026-12-06 23:12:09,282 START within-s12-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:12:15,446 DL train=200 validation=35 epochs=54 best_epoch=39 best_val_loss=0.084907 last_val_loss=0.339106
+2026-12-06 23:12:15,488 SUCCESS within-s12-f3 M5
+2026-12-06 23:12:15,488 START within-s12-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:12:15,949 SUCCESS within-s12-f4 M1
+2026-12-06 23:12:15,949 START within-s12-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:12:16,648 SUCCESS within-s12-f4 M2
+2026-12-06 23:12:16,648 START within-s12-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:12:17,409 SUCCESS within-s12-f4 M3
+2026-12-06 23:12:17,409 START within-s12-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:12:23,498 DL train=200 validation=35 epochs=74 best_epoch=59 best_val_loss=0.201154 last_val_loss=0.281356
+2026-12-06 23:12:23,525 SUCCESS within-s12-f4 M4
+2026-12-06 23:12:23,530 START within-s12-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:12:26,748 DL train=200 validation=35 epochs=28 best_epoch=13 best_val_loss=0.375059 last_val_loss=0.863773
+2026-12-06 23:12:26,791 SUCCESS within-s12-f4 M5
+2026-12-06 23:12:26,791 START within-s13-f0 M1 train=200 validation=35 test=71
+2026-12-06 23:12:27,240 SUCCESS within-s13-f0 M1
+2026-12-06 23:12:27,241 START within-s13-f0 M2 train=200 validation=35 test=71
+2026-12-06 23:12:27,828 SUCCESS within-s13-f0 M2
+2026-12-06 23:12:27,828 START within-s13-f0 M3 train=200 validation=35 test=71
+2026-12-06 23:12:28,596 SUCCESS within-s13-f0 M3
+2026-12-06 23:12:28,596 START within-s13-f0 M4 train=200 validation=35 test=71
+2026-12-06 23:12:35,866 DL train=200 validation=35 epochs=89 best_epoch=74 best_val_loss=0.070759 last_val_loss=0.082332
+2026-12-06 23:12:35,887 SUCCESS within-s13-f0 M4
+2026-12-06 23:12:35,887 START within-s13-f0 M5 train=200 validation=35 test=71
+2026-12-06 23:12:39,842 DL train=200 validation=35 epochs=34 best_epoch=19 best_val_loss=0.062146 last_val_loss=0.137170
+2026-12-06 23:12:39,864 SUCCESS within-s13-f0 M5
+2026-12-06 23:12:39,864 START within-s13-f1 M1 train=200 validation=35 test=70
+2026-12-06 23:12:40,296 SUCCESS within-s13-f1 M1
+2026-12-06 23:12:40,298 START within-s13-f1 M2 train=200 validation=35 test=70
+2026-12-06 23:12:40,907 SUCCESS within-s13-f1 M2
+2026-12-06 23:12:40,907 START within-s13-f1 M3 train=200 validation=35 test=70
+2026-12-06 23:12:41,661 SUCCESS within-s13-f1 M3
+2026-12-06 23:12:41,661 START within-s13-f1 M4 train=200 validation=35 test=70
+2026-12-06 23:12:49,929 DL train=200 validation=35 epochs=100 best_epoch=93 best_val_loss=0.051287 last_val_loss=0.059186
+2026-12-06 23:12:49,960 SUCCESS within-s13-f1 M4
+2026-12-06 23:12:49,969 START within-s13-f1 M5 train=200 validation=35 test=70
+2026-12-06 23:12:52,747 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.328838 last_val_loss=0.473134
+2026-12-06 23:12:52,764 SUCCESS within-s13-f1 M5
+2026-12-06 23:12:52,764 START within-s13-f2 M1 train=200 validation=35 test=70
+2026-12-06 23:12:53,227 SUCCESS within-s13-f2 M1
+2026-12-06 23:12:53,227 START within-s13-f2 M2 train=200 validation=35 test=70
+2026-12-06 23:12:53,826 SUCCESS within-s13-f2 M2
+2026-12-06 23:12:53,842 START within-s13-f2 M3 train=200 validation=35 test=70
+2026-12-06 23:12:54,609 SUCCESS within-s13-f2 M3
+2026-12-06 23:12:54,609 START within-s13-f2 M4 train=200 validation=35 test=70
+2026-12-06 23:13:01,227 DL train=200 validation=35 epochs=80 best_epoch=65 best_val_loss=0.112347 last_val_loss=0.177268
+2026-12-06 23:13:01,252 SUCCESS within-s13-f2 M4
+2026-12-06 23:13:01,252 START within-s13-f2 M5 train=200 validation=35 test=70
+2026-12-06 23:13:03,991 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.529390 last_val_loss=1.426692
+2026-12-06 23:13:04,028 SUCCESS within-s13-f2 M5
+2026-12-06 23:13:04,028 START within-s13-f3 M1 train=200 validation=35 test=70
+2026-12-06 23:13:04,479 SUCCESS within-s13-f3 M1
+2026-12-06 23:13:04,479 START within-s13-f3 M2 train=200 validation=35 test=70
+2026-12-06 23:13:05,058 SUCCESS within-s13-f3 M2
+2026-12-06 23:13:05,061 START within-s13-f3 M3 train=200 validation=35 test=70
+2026-12-06 23:13:05,841 SUCCESS within-s13-f3 M3
+2026-12-06 23:13:05,847 START within-s13-f3 M4 train=200 validation=35 test=70
+2026-12-06 23:13:10,571 DL train=200 validation=35 epochs=56 best_epoch=41 best_val_loss=0.277780 last_val_loss=0.282065
+2026-12-06 23:13:10,614 SUCCESS within-s13-f3 M4
+2026-12-06 23:13:10,614 START within-s13-f3 M5 train=200 validation=35 test=70
+2026-12-06 23:13:15,140 DL train=200 validation=35 epochs=40 best_epoch=25 best_val_loss=0.392781 last_val_loss=1.222981
+2026-12-06 23:13:15,157 SUCCESS within-s13-f3 M5
+2026-12-06 23:13:15,157 START within-s13-f4 M1 train=200 validation=35 test=70
+2026-12-06 23:13:15,604 SUCCESS within-s13-f4 M1
+2026-12-06 23:13:15,605 START within-s13-f4 M2 train=200 validation=35 test=70
+2026-12-06 23:13:16,210 SUCCESS within-s13-f4 M2
+2026-12-06 23:13:16,211 START within-s13-f4 M3 train=200 validation=35 test=70
+2026-12-06 23:13:16,966 SUCCESS within-s13-f4 M3
+2026-12-06 23:13:16,966 START within-s13-f4 M4 train=200 validation=35 test=70
+2026-12-06 23:13:21,800 DL train=200 validation=35 epochs=58 best_epoch=43 best_val_loss=0.403647 last_val_loss=0.549633
+2026-12-06 23:13:21,820 SUCCESS within-s13-f4 M4
+2026-12-06 23:13:21,821 START within-s13-f4 M5 train=200 validation=35 test=70
+2026-12-06 23:13:24,013 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.448086 last_val_loss=0.928764
+2026-12-06 23:13:24,055 SUCCESS within-s13-f4 M5
+2026-12-06 23:13:24,056 START within-s14-f0 M1 train=200 validation=35 test=93
+2026-12-06 23:13:24,507 SUCCESS within-s14-f0 M1
+2026-12-06 23:13:24,510 START within-s14-f0 M2 train=200 validation=35 test=93
+2026-12-06 23:13:24,964 SUCCESS within-s14-f0 M2
+2026-12-06 23:13:24,964 START within-s14-f0 M3 train=200 validation=35 test=93
+2026-12-06 23:13:25,746 SUCCESS within-s14-f0 M3
+2026-12-06 23:13:25,746 START within-s14-f0 M4 train=200 validation=35 test=93
+2026-12-06 23:13:31,610 DL train=200 validation=35 epochs=71 best_epoch=56 best_val_loss=0.406575 last_val_loss=0.715354
+2026-12-06 23:13:31,628 SUCCESS within-s14-f0 M4
+2026-12-06 23:13:31,633 START within-s14-f0 M5 train=200 validation=35 test=93
+2026-12-06 23:13:34,649 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.515739 last_val_loss=2.046258
+2026-12-06 23:13:34,692 SUCCESS within-s14-f0 M5
+2026-12-06 23:13:34,692 START within-s14-f1 M1 train=200 validation=35 test=92
+2026-12-06 23:13:35,140 SUCCESS within-s14-f1 M1
+2026-12-06 23:13:35,140 START within-s14-f1 M2 train=200 validation=35 test=92
+2026-12-06 23:13:35,564 SUCCESS within-s14-f1 M2
+2026-12-06 23:13:35,564 START within-s14-f1 M3 train=200 validation=35 test=92
+2026-12-06 23:13:36,379 SUCCESS within-s14-f1 M3
+2026-12-06 23:13:36,379 START within-s14-f1 M4 train=200 validation=35 test=92
+2026-12-06 23:13:40,945 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.490186 last_val_loss=0.649244
+2026-12-06 23:13:40,983 SUCCESS within-s14-f1 M4
+2026-12-06 23:13:40,983 START within-s14-f1 M5 train=200 validation=35 test=92
+2026-12-06 23:13:43,045 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.476654 last_val_loss=1.035652
+2026-12-06 23:13:43,066 SUCCESS within-s14-f1 M5
+2026-12-06 23:13:43,069 START within-s14-f2 M1 train=200 validation=35 test=92
+2026-12-06 23:13:43,521 SUCCESS within-s14-f2 M1
+2026-12-06 23:13:43,521 START within-s14-f2 M2 train=200 validation=35 test=92
+2026-12-06 23:13:43,958 SUCCESS within-s14-f2 M2
+2026-12-06 23:13:43,958 START within-s14-f2 M3 train=200 validation=35 test=92
+2026-12-06 23:13:44,758 SUCCESS within-s14-f2 M3
+2026-12-06 23:13:44,758 START within-s14-f2 M4 train=200 validation=35 test=92
+2026-12-06 23:13:49,649 DL train=200 validation=35 epochs=59 best_epoch=44 best_val_loss=0.461687 last_val_loss=0.567719
+2026-12-06 23:13:49,671 SUCCESS within-s14-f2 M4
+2026-12-06 23:13:49,671 START within-s14-f2 M5 train=200 validation=35 test=92
+2026-12-06 23:13:53,495 DL train=200 validation=35 epochs=34 best_epoch=19 best_val_loss=0.108559 last_val_loss=0.759273
+2026-12-06 23:13:53,522 SUCCESS within-s14-f2 M5
+2026-12-06 23:13:53,523 START within-s14-f3 M1 train=200 validation=35 test=92
+2026-12-06 23:13:53,968 SUCCESS within-s14-f3 M1
+2026-12-06 23:13:53,968 START within-s14-f3 M2 train=200 validation=35 test=92
+2026-12-06 23:13:54,436 SUCCESS within-s14-f3 M2
+2026-12-06 23:13:54,437 START within-s14-f3 M3 train=200 validation=35 test=92
+2026-12-06 23:13:55,185 SUCCESS within-s14-f3 M3
+2026-12-06 23:13:55,185 START within-s14-f3 M4 train=200 validation=35 test=92
+2026-12-06 23:14:01,811 DL train=200 validation=35 epochs=80 best_epoch=65 best_val_loss=0.245540 last_val_loss=0.414004
+2026-12-06 23:14:01,830 SUCCESS within-s14-f3 M4
+2026-12-06 23:14:01,831 START within-s14-f3 M5 train=200 validation=35 test=92
+2026-12-06 23:14:05,895 DL train=200 validation=35 epochs=35 best_epoch=20 best_val_loss=0.432315 last_val_loss=1.043629
+2026-12-06 23:14:05,920 SUCCESS within-s14-f3 M5
+2026-12-06 23:14:05,920 START within-s14-f4 M1 train=200 validation=35 test=92
+2026-12-06 23:14:06,366 SUCCESS within-s14-f4 M1
+2026-12-06 23:14:06,366 START within-s14-f4 M2 train=200 validation=35 test=92
+2026-12-06 23:14:06,777 SUCCESS within-s14-f4 M2
+2026-12-06 23:14:06,784 START within-s14-f4 M3 train=200 validation=35 test=92
+2026-12-06 23:14:07,559 SUCCESS within-s14-f4 M3
+2026-12-06 23:14:07,559 START within-s14-f4 M4 train=200 validation=35 test=92
+2026-12-06 23:14:12,130 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.614674 last_val_loss=0.716751
+2026-12-06 23:14:12,165 SUCCESS within-s14-f4 M4
+2026-12-06 23:14:12,168 START within-s14-f4 M5 train=200 validation=35 test=92
+2026-12-06 23:14:14,958 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.524920 last_val_loss=2.020054
+2026-12-06 23:14:15,002 SUCCESS within-s14-f4 M5
+2026-12-06 23:14:15,002 START within-s15-f0 M1 train=200 validation=35 test=92
+2026-12-06 23:14:15,442 SUCCESS within-s15-f0 M1
+2026-12-06 23:14:15,442 START within-s15-f0 M2 train=200 validation=35 test=92
+2026-12-06 23:14:16,047 SUCCESS within-s15-f0 M2
+2026-12-06 23:14:16,048 START within-s15-f0 M3 train=200 validation=35 test=92
+2026-12-06 23:14:16,813 SUCCESS within-s15-f0 M3
+2026-12-06 23:14:16,815 START within-s15-f0 M4 train=200 validation=35 test=92
+2026-12-06 23:14:25,037 DL train=200 validation=35 epochs=100 best_epoch=98 best_val_loss=0.055878 last_val_loss=0.070059
+2026-12-06 23:14:25,080 SUCCESS within-s15-f0 M4
+2026-12-06 23:14:25,080 START within-s15-f0 M5 train=200 validation=35 test=92
+2026-12-06 23:14:28,427 DL train=200 validation=35 epochs=28 best_epoch=13 best_val_loss=0.059947 last_val_loss=0.330154
+2026-12-06 23:14:28,449 SUCCESS within-s15-f0 M5
+2026-12-06 23:14:28,449 START within-s15-f1 M1 train=200 validation=35 test=91
+2026-12-06 23:14:28,882 SUCCESS within-s15-f1 M1
+2026-12-06 23:14:28,882 START within-s15-f1 M2 train=200 validation=35 test=91
+2026-12-06 23:14:29,445 SUCCESS within-s15-f1 M2
+2026-12-06 23:14:29,445 START within-s15-f1 M3 train=200 validation=35 test=91
+2026-12-06 23:14:30,196 SUCCESS within-s15-f1 M3
+2026-12-06 23:14:30,196 START within-s15-f1 M4 train=200 validation=35 test=91
+2026-12-06 23:14:35,649 DL train=200 validation=35 epochs=65 best_epoch=50 best_val_loss=0.313809 last_val_loss=0.410835
+2026-12-06 23:14:35,667 SUCCESS within-s15-f1 M4
+2026-12-06 23:14:35,670 START within-s15-f1 M5 train=200 validation=35 test=91
+2026-12-06 23:14:39,286 DL train=200 validation=35 epochs=31 best_epoch=16 best_val_loss=0.120529 last_val_loss=0.572561
+2026-12-06 23:14:39,331 SUCCESS within-s15-f1 M5
+2026-12-06 23:14:39,331 START within-s15-f2 M1 train=200 validation=35 test=91
+2026-12-06 23:14:39,761 SUCCESS within-s15-f2 M1
+2026-12-06 23:14:39,761 START within-s15-f2 M2 train=200 validation=35 test=91
+2026-12-06 23:14:40,361 SUCCESS within-s15-f2 M2
+2026-12-06 23:14:40,361 START within-s15-f2 M3 train=200 validation=35 test=91
+2026-12-06 23:14:41,154 SUCCESS within-s15-f2 M3
+2026-12-06 23:14:41,154 START within-s15-f2 M4 train=200 validation=35 test=91
+2026-12-06 23:14:44,614 DL train=200 validation=35 epochs=41 best_epoch=26 best_val_loss=0.505364 last_val_loss=0.643660
+2026-12-06 23:14:44,658 SUCCESS within-s15-f2 M4
+2026-12-06 23:14:44,658 START within-s15-f2 M5 train=200 validation=35 test=91
+2026-12-06 23:14:47,184 DL train=200 validation=35 epochs=22 best_epoch=7 best_val_loss=0.396935 last_val_loss=1.820853
+2026-12-06 23:14:47,226 SUCCESS within-s15-f2 M5
+2026-12-06 23:14:47,226 START within-s15-f3 M1 train=200 validation=35 test=91
+2026-12-06 23:14:47,666 SUCCESS within-s15-f3 M1
+2026-12-06 23:14:47,666 START within-s15-f3 M2 train=200 validation=35 test=91
+2026-12-06 23:14:48,287 SUCCESS within-s15-f3 M2
+2026-12-06 23:14:48,287 START within-s15-f3 M3 train=200 validation=35 test=91
+2026-12-06 23:14:49,106 SUCCESS within-s15-f3 M3
+2026-12-06 23:14:49,106 START within-s15-f3 M4 train=200 validation=35 test=91
+2026-12-06 23:14:57,285 DL train=200 validation=35 epochs=100 best_epoch=91 best_val_loss=0.281124 last_val_loss=0.509377
+2026-12-06 23:14:57,322 SUCCESS within-s15-f3 M4
+2026-12-06 23:14:57,325 START within-s15-f3 M5 train=200 validation=35 test=91
+2026-12-06 23:14:59,209 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.638553 last_val_loss=1.027218
+2026-12-06 23:14:59,229 SUCCESS within-s15-f3 M5
+2026-12-06 23:14:59,229 START within-s15-f4 M1 train=200 validation=35 test=91
+2026-12-06 23:14:59,659 SUCCESS within-s15-f4 M1
+2026-12-06 23:14:59,662 START within-s15-f4 M2 train=200 validation=35 test=91
+2026-12-06 23:15:00,249 SUCCESS within-s15-f4 M2
+2026-12-06 23:15:00,249 START within-s15-f4 M3 train=200 validation=35 test=91
+2026-12-06 23:15:00,992 SUCCESS within-s15-f4 M3
+2026-12-06 23:15:00,992 START within-s15-f4 M4 train=200 validation=35 test=91
+2026-12-06 23:15:09,197 DL train=200 validation=35 epochs=100 best_epoch=91 best_val_loss=0.170488 last_val_loss=0.218978
+2026-12-06 23:15:09,223 SUCCESS within-s15-f4 M4
+2026-12-06 23:15:09,224 START within-s15-f4 M5 train=200 validation=35 test=91
+2026-12-06 23:15:14,745 DL train=200 validation=35 epochs=48 best_epoch=33 best_val_loss=0.119229 last_val_loss=0.263187
+2026-12-06 23:15:14,785 SUCCESS within-s15-f4 M5
+2026-12-06 23:15:14,785 START within-s16-f0 M1 train=200 validation=35 test=109
+2026-12-06 23:15:15,217 SUCCESS within-s16-f0 M1
+2026-12-06 23:15:15,217 START within-s16-f0 M2 train=200 validation=35 test=109
+2026-12-06 23:15:15,603 SUCCESS within-s16-f0 M2
+2026-12-06 23:15:15,603 START within-s16-f0 M3 train=200 validation=35 test=109
+2026-12-06 23:15:16,357 SUCCESS within-s16-f0 M3
+2026-12-06 23:15:16,357 START within-s16-f0 M4 train=200 validation=35 test=109
+2026-12-06 23:15:23,331 DL train=200 validation=35 epochs=83 best_epoch=68 best_val_loss=0.035673 last_val_loss=0.037605
+2026-12-06 23:15:23,354 SUCCESS within-s16-f0 M4
+2026-12-06 23:15:23,356 START within-s16-f0 M5 train=200 validation=35 test=109
+2026-12-06 23:15:27,127 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.022865 last_val_loss=0.653062
+2026-12-06 23:15:27,166 SUCCESS within-s16-f0 M5
+2026-12-06 23:15:27,166 START within-s16-f1 M1 train=200 validation=35 test=109
+2026-12-06 23:15:27,586 SUCCESS within-s16-f1 M1
+2026-12-06 23:15:27,586 START within-s16-f1 M2 train=200 validation=35 test=109
+2026-12-06 23:15:27,976 SUCCESS within-s16-f1 M2
+2026-12-06 23:15:27,980 START within-s16-f1 M3 train=200 validation=35 test=109
+2026-12-06 23:15:28,740 SUCCESS within-s16-f1 M3
+2026-12-06 23:15:28,740 START within-s16-f1 M4 train=200 validation=35 test=109
+2026-12-06 23:15:36,900 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.017685 last_val_loss=0.017685
+2026-12-06 23:15:36,926 SUCCESS within-s16-f1 M4
+2026-12-06 23:15:36,927 START within-s16-f1 M5 train=200 validation=35 test=109
+2026-12-06 23:15:40,696 DL train=200 validation=35 epochs=31 best_epoch=16 best_val_loss=0.012050 last_val_loss=0.038676
+2026-12-06 23:15:40,736 SUCCESS within-s16-f1 M5
+2026-12-06 23:15:40,736 START within-s16-f2 M1 train=200 validation=35 test=109
+2026-12-06 23:15:41,174 SUCCESS within-s16-f2 M1
+2026-12-06 23:15:41,174 START within-s16-f2 M2 train=200 validation=35 test=109
+2026-12-06 23:15:41,559 SUCCESS within-s16-f2 M2
+2026-12-06 23:15:41,559 START within-s16-f2 M3 train=200 validation=35 test=109
+2026-12-06 23:15:42,325 SUCCESS within-s16-f2 M3
+2026-12-06 23:15:42,325 START within-s16-f2 M4 train=200 validation=35 test=109
+2026-12-06 23:15:50,498 DL train=200 validation=35 epochs=100 best_epoch=86 best_val_loss=0.035615 last_val_loss=0.036586
+2026-12-06 23:15:50,526 SUCCESS within-s16-f2 M4
+2026-12-06 23:15:50,526 START within-s16-f2 M5 train=200 validation=35 test=109
+2026-12-06 23:15:56,308 DL train=200 validation=35 epochs=49 best_epoch=34 best_val_loss=0.007939 last_val_loss=0.141617
+2026-12-06 23:15:56,325 SUCCESS within-s16-f2 M5
+2026-12-06 23:15:56,325 START within-s16-f3 M1 train=200 validation=35 test=109
+2026-12-06 23:15:56,840 SUCCESS within-s16-f3 M1
+2026-12-06 23:15:56,840 START within-s16-f3 M2 train=200 validation=35 test=109
+2026-12-06 23:15:57,207 SUCCESS within-s16-f3 M2
+2026-12-06 23:15:57,207 START within-s16-f3 M3 train=200 validation=35 test=109
+2026-12-06 23:15:57,952 SUCCESS within-s16-f3 M3
+2026-12-06 23:15:57,952 START within-s16-f3 M4 train=200 validation=35 test=109
+2026-12-06 23:16:04,683 DL train=200 validation=35 epochs=80 best_epoch=65 best_val_loss=0.068695 last_val_loss=0.081219
+2026-12-06 23:16:04,700 SUCCESS within-s16-f3 M4
+2026-12-06 23:16:04,700 START within-s16-f3 M5 train=200 validation=35 test=109
+2026-12-06 23:16:09,724 DL train=200 validation=35 epochs=42 best_epoch=27 best_val_loss=0.014935 last_val_loss=0.045113
+2026-12-06 23:16:09,753 SUCCESS within-s16-f3 M5
+2026-12-06 23:16:09,753 START within-s16-f4 M1 train=200 validation=35 test=108
+2026-12-06 23:16:10,202 SUCCESS within-s16-f4 M1
+2026-12-06 23:16:10,203 START within-s16-f4 M2 train=200 validation=35 test=108
+2026-12-06 23:16:10,584 SUCCESS within-s16-f4 M2
+2026-12-06 23:16:10,586 START within-s16-f4 M3 train=200 validation=35 test=108
+2026-12-06 23:16:11,373 SUCCESS within-s16-f4 M3
+2026-12-06 23:16:11,373 START within-s16-f4 M4 train=200 validation=35 test=108
+2026-12-06 23:16:19,516 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.030887 last_val_loss=0.030887
+2026-12-06 23:16:19,556 SUCCESS within-s16-f4 M4
+2026-12-06 23:16:19,556 START within-s16-f4 M5 train=200 validation=35 test=108
+2026-12-06 23:16:23,799 DL train=200 validation=35 epochs=37 best_epoch=22 best_val_loss=0.081597 last_val_loss=0.315008
+2026-12-06 23:16:23,840 SUCCESS within-s16-f4 M5
+2026-12-06 23:16:23,840 START within-s17-f0 M1 train=200 validation=35 test=115
+2026-12-06 23:16:24,303 SUCCESS within-s17-f0 M1
+2026-12-06 23:16:24,303 START within-s17-f0 M2 train=200 validation=35 test=115
+2026-12-06 23:16:24,782 SUCCESS within-s17-f0 M2
+2026-12-06 23:16:24,782 START within-s17-f0 M3 train=200 validation=35 test=115
+2026-12-06 23:16:25,530 SUCCESS within-s17-f0 M3
+2026-12-06 23:16:25,530 START within-s17-f0 M4 train=200 validation=35 test=115
+2026-12-06 23:16:32,086 DL train=200 validation=35 epochs=79 best_epoch=64 best_val_loss=0.151867 last_val_loss=0.182195
+2026-12-06 23:16:32,124 SUCCESS within-s17-f0 M4
+2026-12-06 23:16:32,124 START within-s17-f0 M5 train=200 validation=35 test=115
+2026-12-06 23:16:35,844 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.120558 last_val_loss=0.502293
+2026-12-06 23:16:35,890 SUCCESS within-s17-f0 M5
+2026-12-06 23:16:35,890 START within-s17-f1 M1 train=200 validation=35 test=114
+2026-12-06 23:16:36,306 SUCCESS within-s17-f1 M1
+2026-12-06 23:16:36,306 START within-s17-f1 M2 train=200 validation=35 test=114
+2026-12-06 23:16:36,801 SUCCESS within-s17-f1 M2
+2026-12-06 23:16:36,801 START within-s17-f1 M3 train=200 validation=35 test=114
+2026-12-06 23:16:37,564 SUCCESS within-s17-f1 M3
+2026-12-06 23:16:37,564 START within-s17-f1 M4 train=200 validation=35 test=114
+2026-12-06 23:16:40,389 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.591881 last_val_loss=0.624279
+2026-12-06 23:16:40,432 SUCCESS within-s17-f1 M4
+2026-12-06 23:16:40,432 START within-s17-f1 M5 train=200 validation=35 test=114
+2026-12-06 23:16:42,282 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.780701 last_val_loss=1.590390
+2026-12-06 23:16:42,320 SUCCESS within-s17-f1 M5
+2026-12-06 23:16:42,320 START within-s17-f2 M1 train=200 validation=35 test=114
+2026-12-06 23:16:42,762 SUCCESS within-s17-f2 M1
+2026-12-06 23:16:42,762 START within-s17-f2 M2 train=200 validation=35 test=114
+2026-12-06 23:16:43,239 SUCCESS within-s17-f2 M2
+2026-12-06 23:16:43,239 START within-s17-f2 M3 train=200 validation=35 test=114
+2026-12-06 23:16:43,993 SUCCESS within-s17-f2 M3
+2026-12-06 23:16:43,993 START within-s17-f2 M4 train=200 validation=35 test=114
+2026-12-06 23:16:50,084 DL train=200 validation=35 epochs=73 best_epoch=58 best_val_loss=0.296484 last_val_loss=0.351201
+2026-12-06 23:16:50,120 SUCCESS within-s17-f2 M4
+2026-12-06 23:16:50,120 START within-s17-f2 M5 train=200 validation=35 test=114
+2026-12-06 23:16:52,333 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.489387 last_val_loss=0.619941
+2026-12-06 23:16:52,371 SUCCESS within-s17-f2 M5
+2026-12-06 23:16:52,371 START within-s17-f3 M1 train=200 validation=35 test=114
+2026-12-06 23:16:52,825 SUCCESS within-s17-f3 M1
+2026-12-06 23:16:52,825 START within-s17-f3 M2 train=200 validation=35 test=114
+2026-12-06 23:16:53,286 SUCCESS within-s17-f3 M2
+2026-12-06 23:16:53,286 START within-s17-f3 M3 train=200 validation=35 test=114
+2026-12-06 23:16:54,058 SUCCESS within-s17-f3 M3
+2026-12-06 23:16:54,058 START within-s17-f3 M4 train=200 validation=35 test=114
+2026-12-06 23:17:00,903 DL train=200 validation=35 epochs=83 best_epoch=68 best_val_loss=0.177024 last_val_loss=0.363833
+2026-12-06 23:17:00,941 SUCCESS within-s17-f3 M4
+2026-12-06 23:17:00,941 START within-s17-f3 M5 train=200 validation=35 test=114
+2026-12-06 23:17:05,551 DL train=200 validation=35 epochs=40 best_epoch=25 best_val_loss=0.181558 last_val_loss=0.230580
+2026-12-06 23:17:05,575 SUCCESS within-s17-f3 M5
+2026-12-06 23:17:05,575 START within-s17-f4 M1 train=200 validation=35 test=114
+2026-12-06 23:17:06,016 SUCCESS within-s17-f4 M1
+2026-12-06 23:17:06,016 START within-s17-f4 M2 train=200 validation=35 test=114
+2026-12-06 23:17:06,508 SUCCESS within-s17-f4 M2
+2026-12-06 23:17:06,508 START within-s17-f4 M3 train=200 validation=35 test=114
+2026-12-06 23:17:07,307 SUCCESS within-s17-f4 M3
+2026-12-06 23:17:07,307 START within-s17-f4 M4 train=200 validation=35 test=114
+2026-12-06 23:17:15,428 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.284513 last_val_loss=0.284513
+2026-12-06 23:17:15,466 SUCCESS within-s17-f4 M4
+2026-12-06 23:17:15,466 START within-s17-f4 M5 train=200 validation=35 test=114
+2026-12-06 23:17:19,217 DL train=200 validation=35 epochs=33 best_epoch=18 best_val_loss=0.479450 last_val_loss=1.247869
+2026-12-06 23:17:19,243 SUCCESS within-s17-f4 M5
+2026-12-06 23:17:19,243 START within-s18-f0 M1 train=200 validation=35 test=113
+2026-12-06 23:17:19,690 SUCCESS within-s18-f0 M1
+2026-12-06 23:17:19,690 START within-s18-f0 M2 train=200 validation=35 test=113
+2026-12-06 23:17:20,136 SUCCESS within-s18-f0 M2
+2026-12-06 23:17:20,136 START within-s18-f0 M3 train=200 validation=35 test=113
+2026-12-06 23:17:20,921 SUCCESS within-s18-f0 M3
+2026-12-06 23:17:20,921 START within-s18-f0 M4 train=200 validation=35 test=113
+2026-12-06 23:17:28,005 DL train=200 validation=35 epochs=86 best_epoch=71 best_val_loss=0.121091 last_val_loss=0.130815
+2026-12-06 23:17:28,022 SUCCESS within-s18-f0 M4
+2026-12-06 23:17:28,028 START within-s18-f0 M5 train=200 validation=35 test=113
+2026-12-06 23:17:30,818 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.120353 last_val_loss=0.363475
+2026-12-06 23:17:30,853 SUCCESS within-s18-f0 M5
+2026-12-06 23:17:30,853 START within-s18-f1 M1 train=200 validation=35 test=112
+2026-12-06 23:17:31,322 SUCCESS within-s18-f1 M1
+2026-12-06 23:17:31,322 START within-s18-f1 M2 train=200 validation=35 test=112
+2026-12-06 23:17:31,758 SUCCESS within-s18-f1 M2
+2026-12-06 23:17:31,758 START within-s18-f1 M3 train=200 validation=35 test=112
+2026-12-06 23:17:32,525 SUCCESS within-s18-f1 M3
+2026-12-06 23:17:32,525 START within-s18-f1 M4 train=200 validation=35 test=112
+2026-12-06 23:17:36,184 DL train=200 validation=35 epochs=43 best_epoch=28 best_val_loss=0.430488 last_val_loss=0.431962
+2026-12-06 23:17:36,229 SUCCESS within-s18-f1 M4
+2026-12-06 23:17:36,229 START within-s18-f1 M5 train=200 validation=35 test=112
+2026-12-06 23:17:40,393 DL train=200 validation=35 epochs=36 best_epoch=21 best_val_loss=0.153968 last_val_loss=1.109706
+2026-12-06 23:17:40,416 SUCCESS within-s18-f1 M5
+2026-12-06 23:17:40,417 START within-s18-f2 M1 train=200 validation=35 test=112
+2026-12-06 23:17:40,842 SUCCESS within-s18-f2 M1
+2026-12-06 23:17:40,842 START within-s18-f2 M2 train=200 validation=35 test=112
+2026-12-06 23:17:41,296 SUCCESS within-s18-f2 M2
+2026-12-06 23:17:41,300 START within-s18-f2 M3 train=200 validation=35 test=112
+2026-12-06 23:17:42,089 SUCCESS within-s18-f2 M3
+2026-12-06 23:17:42,094 START within-s18-f2 M4 train=200 validation=35 test=112
+2026-12-06 23:17:50,236 DL train=200 validation=35 epochs=100 best_epoch=86 best_val_loss=0.127968 last_val_loss=0.166796
+2026-12-06 23:17:50,278 SUCCESS within-s18-f2 M4
+2026-12-06 23:17:50,278 START within-s18-f2 M5 train=200 validation=35 test=112
+2026-12-06 23:17:53,577 DL train=200 validation=35 epochs=28 best_epoch=13 best_val_loss=0.124040 last_val_loss=0.197643
+2026-12-06 23:17:53,617 SUCCESS within-s18-f2 M5
+2026-12-06 23:17:53,617 START within-s18-f3 M1 train=200 validation=35 test=112
+2026-12-06 23:17:54,065 SUCCESS within-s18-f3 M1
+2026-12-06 23:17:54,067 START within-s18-f3 M2 train=200 validation=35 test=112
+2026-12-06 23:17:54,515 SUCCESS within-s18-f3 M2
+2026-12-06 23:17:54,515 START within-s18-f3 M3 train=200 validation=35 test=112
+2026-12-06 23:17:55,283 SUCCESS within-s18-f3 M3
+2026-12-06 23:17:55,283 START within-s18-f3 M4 train=200 validation=35 test=112
+2026-12-06 23:18:00,584 DL train=200 validation=35 epochs=64 best_epoch=49 best_val_loss=0.251442 last_val_loss=0.265719
+2026-12-06 23:18:00,604 SUCCESS within-s18-f3 M4
+2026-12-06 23:18:00,606 START within-s18-f3 M5 train=200 validation=35 test=112
+2026-12-06 23:18:03,472 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.172537 last_val_loss=0.399389
+2026-12-06 23:18:03,499 SUCCESS within-s18-f3 M5
+2026-12-06 23:18:03,499 START within-s18-f4 M1 train=200 validation=35 test=112
+2026-12-06 23:18:03,942 SUCCESS within-s18-f4 M1
+2026-12-06 23:18:03,942 START within-s18-f4 M2 train=200 validation=35 test=112
+2026-12-06 23:18:04,384 SUCCESS within-s18-f4 M2
+2026-12-06 23:18:04,384 START within-s18-f4 M3 train=200 validation=35 test=112
+2026-12-06 23:18:05,133 SUCCESS within-s18-f4 M3
+2026-12-06 23:18:05,133 START within-s18-f4 M4 train=200 validation=35 test=112
+2026-12-06 23:18:10,974 DL train=200 validation=35 epochs=70 best_epoch=55 best_val_loss=0.239117 last_val_loss=0.318223
+2026-12-06 23:18:10,998 SUCCESS within-s18-f4 M4
+2026-12-06 23:18:10,998 START within-s18-f4 M5 train=200 validation=35 test=112
+2026-12-06 23:18:13,904 DL train=200 validation=35 epochs=25 best_epoch=10 best_val_loss=0.461083 last_val_loss=1.788927
+2026-12-06 23:18:13,947 SUCCESS within-s18-f4 M5
+2026-12-06 23:18:13,947 START within-s19-f0 M1 train=200 validation=35 test=94
+2026-12-06 23:18:14,399 SUCCESS within-s19-f0 M1
+2026-12-06 23:18:14,399 START within-s19-f0 M2 train=200 validation=35 test=94
+2026-12-06 23:18:14,910 SUCCESS within-s19-f0 M2
+2026-12-06 23:18:14,910 START within-s19-f0 M3 train=200 validation=35 test=94
+2026-12-06 23:18:15,663 SUCCESS within-s19-f0 M3
+2026-12-06 23:18:15,663 START within-s19-f0 M4 train=200 validation=35 test=94
+2026-12-06 23:18:21,939 DL train=200 validation=35 epochs=76 best_epoch=61 best_val_loss=0.168834 last_val_loss=0.349847
+2026-12-06 23:18:21,964 SUCCESS within-s19-f0 M4
+2026-12-06 23:18:21,964 START within-s19-f0 M5 train=200 validation=35 test=94
+2026-12-06 23:18:24,194 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.558220 last_val_loss=1.172635
+2026-12-06 23:18:24,239 SUCCESS within-s19-f0 M5
+2026-12-06 23:18:24,239 START within-s19-f1 M1 train=200 validation=35 test=94
+2026-12-06 23:18:24,673 SUCCESS within-s19-f1 M1
+2026-12-06 23:18:24,673 START within-s19-f1 M2 train=200 validation=35 test=94
+2026-12-06 23:18:25,168 SUCCESS within-s19-f1 M2
+2026-12-06 23:18:25,168 START within-s19-f1 M3 train=200 validation=35 test=94
+2026-12-06 23:18:25,912 SUCCESS within-s19-f1 M3
+2026-12-06 23:18:25,912 START within-s19-f1 M4 train=200 validation=35 test=94
+2026-12-06 23:18:33,793 DL train=200 validation=35 epochs=96 best_epoch=81 best_val_loss=0.111456 last_val_loss=0.176340
+2026-12-06 23:18:33,811 SUCCESS within-s19-f1 M4
+2026-12-06 23:18:33,811 START within-s19-f1 M5 train=200 validation=35 test=94
+2026-12-06 23:18:36,929 DL train=200 validation=35 epochs=27 best_epoch=12 best_val_loss=0.394553 last_val_loss=1.164415
+2026-12-06 23:18:36,954 SUCCESS within-s19-f1 M5
+2026-12-06 23:18:36,954 START within-s19-f2 M1 train=200 validation=35 test=94
+2026-12-06 23:18:37,403 SUCCESS within-s19-f2 M1
+2026-12-06 23:18:37,403 START within-s19-f2 M2 train=200 validation=35 test=94
+2026-12-06 23:18:37,916 SUCCESS within-s19-f2 M2
+2026-12-06 23:18:37,916 START within-s19-f2 M3 train=200 validation=35 test=94
+2026-12-06 23:18:38,652 SUCCESS within-s19-f2 M3
+2026-12-06 23:18:38,652 START within-s19-f2 M4 train=200 validation=35 test=94
+2026-12-06 23:18:43,329 DL train=200 validation=35 epochs=56 best_epoch=41 best_val_loss=0.410871 last_val_loss=0.470822
+2026-12-06 23:18:43,348 SUCCESS within-s19-f2 M4
+2026-12-06 23:18:43,349 START within-s19-f2 M5 train=200 validation=35 test=94
+2026-12-06 23:18:45,433 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.550658 last_val_loss=0.967793
+2026-12-06 23:18:45,458 SUCCESS within-s19-f2 M5
+2026-12-06 23:18:45,458 START within-s19-f3 M1 train=200 validation=35 test=94
+2026-12-06 23:18:45,986 SUCCESS within-s19-f3 M1
+2026-12-06 23:18:45,987 START within-s19-f3 M2 train=200 validation=35 test=94
+2026-12-06 23:18:46,475 SUCCESS within-s19-f3 M2
+2026-12-06 23:18:46,475 START within-s19-f3 M3 train=200 validation=35 test=94
+2026-12-06 23:18:47,242 SUCCESS within-s19-f3 M3
+2026-12-06 23:18:47,242 START within-s19-f3 M4 train=200 validation=35 test=94
+2026-12-06 23:18:53,826 DL train=200 validation=35 epochs=80 best_epoch=65 best_val_loss=0.254174 last_val_loss=0.528211
+2026-12-06 23:18:53,843 SUCCESS within-s19-f3 M4
+2026-12-06 23:18:53,843 START within-s19-f3 M5 train=200 validation=35 test=94
+2026-12-06 23:18:58,369 DL train=200 validation=35 epochs=40 best_epoch=25 best_val_loss=0.464895 last_val_loss=0.930305
+2026-12-06 23:18:58,407 SUCCESS within-s19-f3 M5
+2026-12-06 23:18:58,407 START within-s19-f4 M1 train=200 validation=35 test=93
+2026-12-06 23:18:58,831 SUCCESS within-s19-f4 M1
+2026-12-06 23:18:58,831 START within-s19-f4 M2 train=200 validation=35 test=93
+2026-12-06 23:18:59,313 SUCCESS within-s19-f4 M2
+2026-12-06 23:18:59,313 START within-s19-f4 M3 train=200 validation=35 test=93
+2026-12-06 23:19:00,090 SUCCESS within-s19-f4 M3
+2026-12-06 23:19:00,090 START within-s19-f4 M4 train=200 validation=35 test=93
+2026-12-06 23:19:07,563 DL train=200 validation=35 epochs=90 best_epoch=75 best_val_loss=0.134001 last_val_loss=0.234144
+2026-12-06 23:19:07,583 SUCCESS within-s19-f4 M4
+2026-12-06 23:19:07,583 START within-s19-f4 M5 train=200 validation=35 test=93
+2026-12-06 23:19:12,252 DL train=200 validation=35 epochs=41 best_epoch=26 best_val_loss=0.099239 last_val_loss=0.410635
+2026-12-06 23:19:12,273 SUCCESS within-s19-f4 M5
+2026-12-06 23:19:12,273 START within-s20-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:19:12,727 SUCCESS within-s20-f0 M1
+2026-12-06 23:19:12,727 START within-s20-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:19:13,215 SUCCESS within-s20-f0 M2
+2026-12-06 23:19:13,215 START within-s20-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:19:13,955 SUCCESS within-s20-f0 M3
+2026-12-06 23:19:13,955 START within-s20-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:19:19,831 DL train=200 validation=35 epochs=70 best_epoch=55 best_val_loss=0.197620 last_val_loss=0.238622
+2026-12-06 23:19:19,856 SUCCESS within-s20-f0 M4
+2026-12-06 23:19:19,856 START within-s20-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:19:22,782 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.175984 last_val_loss=0.417935
+2026-12-06 23:19:22,823 SUCCESS within-s20-f0 M5
+2026-12-06 23:19:22,823 START within-s20-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:19:23,255 SUCCESS within-s20-f1 M1
+2026-12-06 23:19:23,256 START within-s20-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:19:23,743 SUCCESS within-s20-f1 M2
+2026-12-06 23:19:23,745 START within-s20-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:19:24,504 SUCCESS within-s20-f1 M3
+2026-12-06 23:19:24,504 START within-s20-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:19:32,366 DL train=200 validation=35 epochs=95 best_epoch=80 best_val_loss=0.020789 last_val_loss=0.024597
+2026-12-06 23:19:32,410 SUCCESS within-s20-f1 M4
+2026-12-06 23:19:32,410 START within-s20-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:19:36,080 DL train=200 validation=35 epochs=31 best_epoch=16 best_val_loss=0.008011 last_val_loss=0.016191
+2026-12-06 23:19:36,103 SUCCESS within-s20-f1 M5
+2026-12-06 23:19:36,103 START within-s20-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:19:36,553 SUCCESS within-s20-f2 M1
+2026-12-06 23:19:36,553 START within-s20-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:19:36,998 SUCCESS within-s20-f2 M2
+2026-12-06 23:19:37,003 START within-s20-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:19:37,778 SUCCESS within-s20-f2 M3
+2026-12-06 23:19:37,778 START within-s20-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:19:46,021 DL train=200 validation=35 epochs=100 best_epoch=88 best_val_loss=0.035926 last_val_loss=0.046648
+2026-12-06 23:19:46,039 SUCCESS within-s20-f2 M4
+2026-12-06 23:19:46,039 START within-s20-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:19:50,102 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.022668 last_val_loss=0.108410
+2026-12-06 23:19:50,129 SUCCESS within-s20-f2 M5
+2026-12-06 23:19:50,129 START within-s20-f3 M1 train=200 validation=35 test=115
+2026-12-06 23:19:50,569 SUCCESS within-s20-f3 M1
+2026-12-06 23:19:50,569 START within-s20-f3 M2 train=200 validation=35 test=115
+2026-12-06 23:19:50,997 SUCCESS within-s20-f3 M2
+2026-12-06 23:19:50,997 START within-s20-f3 M3 train=200 validation=35 test=115
+2026-12-06 23:19:51,774 SUCCESS within-s20-f3 M3
+2026-12-06 23:19:51,774 START within-s20-f3 M4 train=200 validation=35 test=115
+2026-12-06 23:19:56,686 DL train=200 validation=35 epochs=58 best_epoch=43 best_val_loss=0.359166 last_val_loss=0.452000
+2026-12-06 23:19:56,736 SUCCESS within-s20-f3 M4
+2026-12-06 23:19:56,736 START within-s20-f3 M5 train=200 validation=35 test=115
+2026-12-06 23:19:58,610 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.416261 last_val_loss=1.095224
+2026-12-06 23:19:58,636 SUCCESS within-s20-f3 M5
+2026-12-06 23:19:58,636 START within-s20-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:19:59,086 SUCCESS within-s20-f4 M1
+2026-12-06 23:19:59,086 START within-s20-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:19:59,530 SUCCESS within-s20-f4 M2
+2026-12-06 23:19:59,530 START within-s20-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:20:00,267 SUCCESS within-s20-f4 M3
+2026-12-06 23:20:00,267 START within-s20-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:20:07,833 DL train=200 validation=35 epochs=91 best_epoch=76 best_val_loss=0.047967 last_val_loss=0.059926
+2026-12-06 23:20:07,854 SUCCESS within-s20-f4 M4
+2026-12-06 23:20:07,854 START within-s20-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:20:10,845 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.023430 last_val_loss=0.079548
+2026-12-06 23:20:10,888 SUCCESS within-s20-f4 M5
+2026-12-06 23:20:10,888 START within-s21-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:20:11,335 SUCCESS within-s21-f0 M1
+2026-12-06 23:20:11,335 START within-s21-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:20:11,797 SUCCESS within-s21-f0 M2
+2026-12-06 23:20:11,797 START within-s21-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:20:12,580 SUCCESS within-s21-f0 M3
+2026-12-06 23:20:12,582 START within-s21-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:20:15,804 DL train=200 validation=35 epochs=37 best_epoch=22 best_val_loss=0.581257 last_val_loss=0.647933
+2026-12-06 23:20:15,850 SUCCESS within-s21-f0 M4
+2026-12-06 23:20:15,850 START within-s21-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:20:17,959 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.629527 last_val_loss=1.666596
+2026-12-06 23:20:18,000 SUCCESS within-s21-f0 M5
+2026-12-06 23:20:18,000 START within-s21-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:20:18,446 SUCCESS within-s21-f1 M1
+2026-12-06 23:20:18,446 START within-s21-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:20:18,898 SUCCESS within-s21-f1 M2
+2026-12-06 23:20:18,901 START within-s21-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:20:19,729 SUCCESS within-s21-f1 M3
+2026-12-06 23:20:19,729 START within-s21-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:20:24,363 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.459831 last_val_loss=0.553065
+2026-12-06 23:20:24,406 SUCCESS within-s21-f1 M4
+2026-12-06 23:20:24,406 START within-s21-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:20:26,393 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.396535 last_val_loss=0.952758
+2026-12-06 23:20:26,438 SUCCESS within-s21-f1 M5
+2026-12-06 23:20:26,438 START within-s21-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:20:26,876 SUCCESS within-s21-f2 M1
+2026-12-06 23:20:26,876 START within-s21-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:20:27,295 SUCCESS within-s21-f2 M2
+2026-12-06 23:20:27,295 START within-s21-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:20:28,082 SUCCESS within-s21-f2 M3
+2026-12-06 23:20:28,082 START within-s21-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:20:32,691 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.489949 last_val_loss=0.544526
+2026-12-06 23:20:32,721 SUCCESS within-s21-f2 M4
+2026-12-06 23:20:32,721 START within-s21-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:20:35,759 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.318512 last_val_loss=0.758638
+2026-12-06 23:20:35,785 SUCCESS within-s21-f2 M5
+2026-12-06 23:20:35,785 START within-s21-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:20:36,237 SUCCESS within-s21-f3 M1
+2026-12-06 23:20:36,237 START within-s21-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:20:36,691 SUCCESS within-s21-f3 M2
+2026-12-06 23:20:36,691 START within-s21-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:20:37,455 SUCCESS within-s21-f3 M3
+2026-12-06 23:20:37,457 START within-s21-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:20:41,280 DL train=200 validation=35 epochs=45 best_epoch=30 best_val_loss=0.445445 last_val_loss=0.462888
+2026-12-06 23:20:41,319 SUCCESS within-s21-f3 M4
+2026-12-06 23:20:41,319 START within-s21-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:20:43,766 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.226592 last_val_loss=1.151198
+2026-12-06 23:20:43,793 SUCCESS within-s21-f3 M5
+2026-12-06 23:20:43,793 START within-s21-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:20:44,214 SUCCESS within-s21-f4 M1
+2026-12-06 23:20:44,214 START within-s21-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:20:44,675 SUCCESS within-s21-f4 M2
+2026-12-06 23:20:44,675 START within-s21-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:20:45,492 SUCCESS within-s21-f4 M3
+2026-12-06 23:20:45,492 START within-s21-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:20:50,916 DL train=200 validation=35 epochs=65 best_epoch=50 best_val_loss=0.414933 last_val_loss=0.658668
+2026-12-06 23:20:50,953 SUCCESS within-s21-f4 M4
+2026-12-06 23:20:50,953 START within-s21-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:20:53,358 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.142594 last_val_loss=1.045783
+2026-12-06 23:20:53,404 SUCCESS within-s21-f4 M5
+2026-12-06 23:20:53,404 START within-s22-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:20:53,848 SUCCESS within-s22-f0 M1
+2026-12-06 23:20:53,850 START within-s22-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:20:54,309 SUCCESS within-s22-f0 M2
+2026-12-06 23:20:54,311 START within-s22-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:20:55,057 SUCCESS within-s22-f0 M3
+2026-12-06 23:20:55,057 START within-s22-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:21:03,001 DL train=200 validation=35 epochs=97 best_epoch=82 best_val_loss=0.090956 last_val_loss=0.118626
+2026-12-06 23:21:03,023 SUCCESS within-s22-f0 M4
+2026-12-06 23:21:03,024 START within-s22-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:21:05,147 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.232568 last_val_loss=0.550555
+2026-12-06 23:21:05,189 SUCCESS within-s22-f0 M5
+2026-12-06 23:21:05,189 START within-s22-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:21:05,699 SUCCESS within-s22-f1 M1
+2026-12-06 23:21:05,699 START within-s22-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:21:06,156 SUCCESS within-s22-f1 M2
+2026-12-06 23:21:06,156 START within-s22-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:21:06,889 SUCCESS within-s22-f1 M3
+2026-12-06 23:21:06,902 START within-s22-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:21:14,949 DL train=200 validation=35 epochs=98 best_epoch=83 best_val_loss=0.051951 last_val_loss=0.074894
+2026-12-06 23:21:14,972 SUCCESS within-s22-f1 M4
+2026-12-06 23:21:14,972 START within-s22-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:21:18,601 DL train=200 validation=35 epochs=31 best_epoch=16 best_val_loss=0.077578 last_val_loss=0.530575
+2026-12-06 23:21:18,646 SUCCESS within-s22-f1 M5
+2026-12-06 23:21:18,647 START within-s22-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:21:19,081 SUCCESS within-s22-f2 M1
+2026-12-06 23:21:19,081 START within-s22-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:21:19,546 SUCCESS within-s22-f2 M2
+2026-12-06 23:21:19,546 START within-s22-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:21:20,311 SUCCESS within-s22-f2 M3
+2026-12-06 23:21:20,311 START within-s22-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:21:28,544 DL train=200 validation=35 epochs=100 best_epoch=85 best_val_loss=0.011083 last_val_loss=0.016815
+2026-12-06 23:21:28,570 SUCCESS within-s22-f2 M4
+2026-12-06 23:21:28,570 START within-s22-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:21:32,740 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.000713 last_val_loss=0.001381
+2026-12-06 23:21:32,768 SUCCESS within-s22-f2 M5
+2026-12-06 23:21:32,768 START within-s22-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:21:33,263 SUCCESS within-s22-f3 M1
+2026-12-06 23:21:33,263 START within-s22-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:21:33,691 SUCCESS within-s22-f3 M2
+2026-12-06 23:21:33,691 START within-s22-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:21:34,454 SUCCESS within-s22-f3 M3
+2026-12-06 23:21:34,454 START within-s22-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:21:42,769 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.049650 last_val_loss=0.049650
+2026-12-06 23:21:42,795 SUCCESS within-s22-f3 M4
+2026-12-06 23:21:42,796 START within-s22-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:21:47,346 DL train=200 validation=35 epochs=39 best_epoch=24 best_val_loss=0.040450 last_val_loss=0.376447
+2026-12-06 23:21:47,373 SUCCESS within-s22-f3 M5
+2026-12-06 23:21:47,373 START within-s22-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:21:47,800 SUCCESS within-s22-f4 M1
+2026-12-06 23:21:47,800 START within-s22-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:21:48,258 SUCCESS within-s22-f4 M2
+2026-12-06 23:21:48,262 START within-s22-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:21:49,007 SUCCESS within-s22-f4 M3
+2026-12-06 23:21:49,007 START within-s22-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:21:57,181 DL train=200 validation=35 epochs=100 best_epoch=99 best_val_loss=0.016013 last_val_loss=0.016121
+2026-12-06 23:21:57,208 SUCCESS within-s22-f4 M4
+2026-12-06 23:21:57,208 START within-s22-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:22:01,669 DL train=200 validation=35 epochs=37 best_epoch=22 best_val_loss=0.007686 last_val_loss=0.022650
+2026-12-06 23:22:01,691 SUCCESS within-s22-f4 M5
+2026-12-06 23:22:01,693 START within-s23-f0 M1 train=200 validation=35 test=95
+2026-12-06 23:22:02,148 SUCCESS within-s23-f0 M1
+2026-12-06 23:22:02,148 START within-s23-f0 M2 train=200 validation=35 test=95
+2026-12-06 23:22:02,769 SUCCESS within-s23-f0 M2
+2026-12-06 23:22:02,769 START within-s23-f0 M3 train=200 validation=35 test=95
+2026-12-06 23:22:03,527 SUCCESS within-s23-f0 M3
+2026-12-06 23:22:03,527 START within-s23-f0 M4 train=200 validation=35 test=95
+2026-12-06 23:22:07,787 DL train=200 validation=35 epochs=50 best_epoch=35 best_val_loss=0.419492 last_val_loss=0.436228
+2026-12-06 23:22:07,828 SUCCESS within-s23-f0 M4
+2026-12-06 23:22:07,828 START within-s23-f0 M5 train=200 validation=35 test=95
+2026-12-06 23:22:10,496 DL train=200 validation=35 epochs=23 best_epoch=8 best_val_loss=0.149099 last_val_loss=0.852931
+2026-12-06 23:22:10,517 SUCCESS within-s23-f0 M5
+2026-12-06 23:22:10,517 START within-s23-f1 M1 train=200 validation=35 test=95
+2026-12-06 23:22:10,945 SUCCESS within-s23-f1 M1
+2026-12-06 23:22:10,945 START within-s23-f1 M2 train=200 validation=35 test=95
+2026-12-06 23:22:11,546 SUCCESS within-s23-f1 M2
+2026-12-06 23:22:11,546 START within-s23-f1 M3 train=200 validation=35 test=95
+2026-12-06 23:22:12,280 SUCCESS within-s23-f1 M3
+2026-12-06 23:22:12,281 START within-s23-f1 M4 train=200 validation=35 test=95
+2026-12-06 23:22:20,213 DL train=200 validation=35 epochs=96 best_epoch=81 best_val_loss=0.187965 last_val_loss=0.211829
+2026-12-06 23:22:20,234 SUCCESS within-s23-f1 M4
+2026-12-06 23:22:20,234 START within-s23-f1 M5 train=200 validation=35 test=95
+2026-12-06 23:22:23,729 DL train=200 validation=35 epochs=30 best_epoch=15 best_val_loss=0.186871 last_val_loss=0.603202
+2026-12-06 23:22:23,749 SUCCESS within-s23-f1 M5
+2026-12-06 23:22:23,749 START within-s23-f2 M1 train=200 validation=35 test=95
+2026-12-06 23:22:24,197 SUCCESS within-s23-f2 M1
+2026-12-06 23:22:24,197 START within-s23-f2 M2 train=200 validation=35 test=95
+2026-12-06 23:22:24,828 SUCCESS within-s23-f2 M2
+2026-12-06 23:22:24,828 START within-s23-f2 M3 train=200 validation=35 test=95
+2026-12-06 23:22:25,578 SUCCESS within-s23-f2 M3
+2026-12-06 23:22:25,578 START within-s23-f2 M4 train=200 validation=35 test=95
+2026-12-06 23:22:33,743 DL train=200 validation=35 epochs=100 best_epoch=96 best_val_loss=0.048166 last_val_loss=0.054094
+2026-12-06 23:22:33,782 SUCCESS within-s23-f2 M4
+2026-12-06 23:22:33,782 START within-s23-f2 M5 train=200 validation=35 test=95
+2026-12-06 23:22:37,781 DL train=200 validation=35 epochs=34 best_epoch=19 best_val_loss=0.012682 last_val_loss=0.029906
+2026-12-06 23:22:37,806 SUCCESS within-s23-f2 M5
+2026-12-06 23:22:37,806 START within-s23-f3 M1 train=200 validation=35 test=95
+2026-12-06 23:22:38,247 SUCCESS within-s23-f3 M1
+2026-12-06 23:22:38,247 START within-s23-f3 M2 train=200 validation=35 test=95
+2026-12-06 23:22:38,884 SUCCESS within-s23-f3 M2
+2026-12-06 23:22:38,884 START within-s23-f3 M3 train=200 validation=35 test=95
+2026-12-06 23:22:39,642 SUCCESS within-s23-f3 M3
+2026-12-06 23:22:39,642 START within-s23-f3 M4 train=200 validation=35 test=95
+2026-12-06 23:22:44,126 DL train=200 validation=35 epochs=52 best_epoch=37 best_val_loss=0.390146 last_val_loss=0.471608
+2026-12-06 23:22:44,147 SUCCESS within-s23-f3 M4
+2026-12-06 23:22:44,147 START within-s23-f3 M5 train=200 validation=35 test=95
+2026-12-06 23:22:46,216 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.368335 last_val_loss=1.166595
+2026-12-06 23:22:46,259 SUCCESS within-s23-f3 M5
+2026-12-06 23:22:46,259 START within-s23-f4 M1 train=200 validation=35 test=95
+2026-12-06 23:22:46,735 SUCCESS within-s23-f4 M1
+2026-12-06 23:22:46,735 START within-s23-f4 M2 train=200 validation=35 test=95
+2026-12-06 23:22:47,370 SUCCESS within-s23-f4 M2
+2026-12-06 23:22:47,374 START within-s23-f4 M3 train=200 validation=35 test=95
+2026-12-06 23:22:48,109 SUCCESS within-s23-f4 M3
+2026-12-06 23:22:48,109 START within-s23-f4 M4 train=200 validation=35 test=95
+2026-12-06 23:22:56,361 DL train=200 validation=35 epochs=100 best_epoch=90 best_val_loss=0.021171 last_val_loss=0.049764
+2026-12-06 23:22:56,392 SUCCESS within-s23-f4 M4
+2026-12-06 23:22:56,393 START within-s23-f4 M5 train=200 validation=35 test=95
+2026-12-06 23:23:01,274 DL train=200 validation=35 epochs=40 best_epoch=25 best_val_loss=0.005013 last_val_loss=0.435259
+2026-12-06 23:23:01,306 SUCCESS within-s23-f4 M5
+2026-12-06 23:23:01,307 START within-s24-f0 M1 train=200 validation=35 test=113
+2026-12-06 23:23:01,768 SUCCESS within-s24-f0 M1
+2026-12-06 23:23:01,768 START within-s24-f0 M2 train=200 validation=35 test=113
+2026-12-06 23:23:02,519 SUCCESS within-s24-f0 M2
+2026-12-06 23:23:02,519 START within-s24-f0 M3 train=200 validation=35 test=113
+2026-12-06 23:23:03,334 SUCCESS within-s24-f0 M3
+2026-12-06 23:23:03,334 START within-s24-f0 M4 train=200 validation=35 test=113
+2026-12-06 23:23:06,697 DL train=200 validation=35 epochs=39 best_epoch=24 best_val_loss=0.602347 last_val_loss=0.719788
+2026-12-06 23:23:06,741 SUCCESS within-s24-f0 M4
+2026-12-06 23:23:06,741 START within-s24-f0 M5 train=200 validation=35 test=113
+2026-12-06 23:23:08,594 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.569407 last_val_loss=1.678801
+2026-12-06 23:23:08,618 SUCCESS within-s24-f0 M5
+2026-12-06 23:23:08,618 START within-s24-f1 M1 train=200 validation=35 test=113
+2026-12-06 23:23:09,050 SUCCESS within-s24-f1 M1
+2026-12-06 23:23:09,050 START within-s24-f1 M2 train=200 validation=35 test=113
+2026-12-06 23:23:09,805 SUCCESS within-s24-f1 M2
+2026-12-06 23:23:09,805 START within-s24-f1 M3 train=200 validation=35 test=113
+2026-12-06 23:23:10,596 SUCCESS within-s24-f1 M3
+2026-12-06 23:23:10,596 START within-s24-f1 M4 train=200 validation=35 test=113
+2026-12-06 23:23:16,642 DL train=200 validation=35 epochs=73 best_epoch=58 best_val_loss=0.299398 last_val_loss=0.471475
+2026-12-06 23:23:16,685 SUCCESS within-s24-f1 M4
+2026-12-06 23:23:16,687 START within-s24-f1 M5 train=200 validation=35 test=113
+2026-12-06 23:23:19,196 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.266220 last_val_loss=1.128467
+2026-12-06 23:23:19,226 SUCCESS within-s24-f1 M5
+2026-12-06 23:23:19,226 START within-s24-f2 M1 train=200 validation=35 test=113
+2026-12-06 23:23:19,726 SUCCESS within-s24-f2 M1
+2026-12-06 23:23:19,726 START within-s24-f2 M2 train=200 validation=35 test=113
+2026-12-06 23:23:20,470 SUCCESS within-s24-f2 M2
+2026-12-06 23:23:20,470 START within-s24-f2 M3 train=200 validation=35 test=113
+2026-12-06 23:23:21,239 SUCCESS within-s24-f2 M3
+2026-12-06 23:23:21,252 START within-s24-f2 M4 train=200 validation=35 test=113
+2026-12-06 23:23:27,033 DL train=200 validation=35 epochs=69 best_epoch=54 best_val_loss=0.342204 last_val_loss=0.347049
+2026-12-06 23:23:27,053 SUCCESS within-s24-f2 M4
+2026-12-06 23:23:27,053 START within-s24-f2 M5 train=200 validation=35 test=113
+2026-12-06 23:23:29,002 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.474142 last_val_loss=1.014784
+2026-12-06 23:23:29,022 SUCCESS within-s24-f2 M5
+2026-12-06 23:23:29,022 START within-s24-f3 M1 train=200 validation=35 test=113
+2026-12-06 23:23:29,467 SUCCESS within-s24-f3 M1
+2026-12-06 23:23:29,467 START within-s24-f3 M2 train=200 validation=35 test=113
+2026-12-06 23:23:30,218 SUCCESS within-s24-f3 M2
+2026-12-06 23:23:30,218 START within-s24-f3 M3 train=200 validation=35 test=113
+2026-12-06 23:23:31,002 SUCCESS within-s24-f3 M3
+2026-12-06 23:23:31,002 START within-s24-f3 M4 train=200 validation=35 test=113
+2026-12-06 23:23:37,315 DL train=200 validation=35 epochs=76 best_epoch=61 best_val_loss=0.281812 last_val_loss=0.395889
+2026-12-06 23:23:37,344 SUCCESS within-s24-f3 M4
+2026-12-06 23:23:37,344 START within-s24-f3 M5 train=200 validation=35 test=113
+2026-12-06 23:23:40,038 DL train=200 validation=35 epochs=23 best_epoch=8 best_val_loss=0.178383 last_val_loss=1.079449
+2026-12-06 23:23:40,084 SUCCESS within-s24-f3 M5
+2026-12-06 23:23:40,087 START within-s24-f4 M1 train=200 validation=35 test=113
+2026-12-06 23:23:40,513 SUCCESS within-s24-f4 M1
+2026-12-06 23:23:40,513 START within-s24-f4 M2 train=200 validation=35 test=113
+2026-12-06 23:23:41,292 SUCCESS within-s24-f4 M2
+2026-12-06 23:23:41,292 START within-s24-f4 M3 train=200 validation=35 test=113
+2026-12-06 23:23:42,050 SUCCESS within-s24-f4 M3
+2026-12-06 23:23:42,050 START within-s24-f4 M4 train=200 validation=35 test=113
+2026-12-06 23:23:46,319 DL train=200 validation=35 epochs=50 best_epoch=35 best_val_loss=0.581818 last_val_loss=0.728041
+2026-12-06 23:23:46,338 SUCCESS within-s24-f4 M4
+2026-12-06 23:23:46,338 START within-s24-f4 M5 train=200 validation=35 test=113
+2026-12-06 23:23:48,285 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.640421 last_val_loss=1.116300
+2026-12-06 23:23:48,308 SUCCESS within-s24-f4 M5
+2026-12-06 23:23:48,308 START within-s25-f0 M1 train=200 validation=35 test=92
+2026-12-06 23:23:48,757 SUCCESS within-s25-f0 M1
+2026-12-06 23:23:48,757 START within-s25-f0 M2 train=200 validation=35 test=92
+2026-12-06 23:23:49,258 SUCCESS within-s25-f0 M2
+2026-12-06 23:23:49,258 START within-s25-f0 M3 train=200 validation=35 test=92
+2026-12-06 23:23:50,039 SUCCESS within-s25-f0 M3
+2026-12-06 23:23:50,039 START within-s25-f0 M4 train=200 validation=35 test=92
+2026-12-06 23:23:53,697 DL train=200 validation=35 epochs=42 best_epoch=27 best_val_loss=0.600239 last_val_loss=0.604313
+2026-12-06 23:23:53,733 SUCCESS within-s25-f0 M4
+2026-12-06 23:23:53,733 START within-s25-f0 M5 train=200 validation=35 test=92
+2026-12-06 23:23:56,562 DL train=200 validation=35 epochs=23 best_epoch=8 best_val_loss=0.551562 last_val_loss=2.154337
+2026-12-06 23:23:56,600 SUCCESS within-s25-f0 M5
+2026-12-06 23:23:56,600 START within-s25-f1 M1 train=200 validation=35 test=92
+2026-12-06 23:23:57,033 SUCCESS within-s25-f1 M1
+2026-12-06 23:23:57,033 START within-s25-f1 M2 train=200 validation=35 test=92
+2026-12-06 23:23:57,535 SUCCESS within-s25-f1 M2
+2026-12-06 23:23:57,535 START within-s25-f1 M3 train=200 validation=35 test=92
+2026-12-06 23:23:58,300 SUCCESS within-s25-f1 M3
+2026-12-06 23:23:58,300 START within-s25-f1 M4 train=200 validation=35 test=92
+2026-12-06 23:24:06,517 DL train=200 validation=35 epochs=100 best_epoch=94 best_val_loss=0.064768 last_val_loss=0.072521
+2026-12-06 23:24:06,536 SUCCESS within-s25-f1 M4
+2026-12-06 23:24:06,536 START within-s25-f1 M5 train=200 validation=35 test=92
+2026-12-06 23:24:15,874 DL train=200 validation=35 epochs=83 best_epoch=68 best_val_loss=0.055497 last_val_loss=0.207027
+2026-12-06 23:24:15,911 SUCCESS within-s25-f1 M5
+2026-12-06 23:24:15,911 START within-s25-f2 M1 train=200 validation=35 test=92
+2026-12-06 23:24:16,349 SUCCESS within-s25-f2 M1
+2026-12-06 23:24:16,349 START within-s25-f2 M2 train=200 validation=35 test=92
+2026-12-06 23:24:16,839 SUCCESS within-s25-f2 M2
+2026-12-06 23:24:16,839 START within-s25-f2 M3 train=200 validation=35 test=92
+2026-12-06 23:24:17,599 SUCCESS within-s25-f2 M3
+2026-12-06 23:24:17,612 START within-s25-f2 M4 train=200 validation=35 test=92
+2026-12-06 23:24:25,852 DL train=200 validation=35 epochs=99 best_epoch=84 best_val_loss=0.068818 last_val_loss=0.079845
+2026-12-06 23:24:25,871 SUCCESS within-s25-f2 M4
+2026-12-06 23:24:25,871 START within-s25-f2 M5 train=200 validation=35 test=92
+2026-12-06 23:24:28,926 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.166432 last_val_loss=0.462113
+2026-12-06 23:24:28,949 SUCCESS within-s25-f2 M5
+2026-12-06 23:24:28,949 START within-s25-f3 M1 train=200 validation=35 test=92
+2026-12-06 23:24:29,373 SUCCESS within-s25-f3 M1
+2026-12-06 23:24:29,378 START within-s25-f3 M2 train=200 validation=35 test=92
+2026-12-06 23:24:29,864 SUCCESS within-s25-f3 M2
+2026-12-06 23:24:29,864 START within-s25-f3 M3 train=200 validation=35 test=92
+2026-12-06 23:24:30,593 SUCCESS within-s25-f3 M3
+2026-12-06 23:24:30,593 START within-s25-f3 M4 train=200 validation=35 test=92
+2026-12-06 23:24:38,092 DL train=200 validation=35 epochs=91 best_epoch=76 best_val_loss=0.137880 last_val_loss=0.147909
+2026-12-06 23:24:38,112 SUCCESS within-s25-f3 M4
+2026-12-06 23:24:38,112 START within-s25-f3 M5 train=200 validation=35 test=92
+2026-12-06 23:24:41,086 DL train=200 validation=35 epochs=25 best_epoch=10 best_val_loss=0.162195 last_val_loss=0.249887
+2026-12-06 23:24:41,125 SUCCESS within-s25-f3 M5
+2026-12-06 23:24:41,126 START within-s25-f4 M1 train=200 validation=35 test=92
+2026-12-06 23:24:41,553 SUCCESS within-s25-f4 M1
+2026-12-06 23:24:41,553 START within-s25-f4 M2 train=200 validation=35 test=92
+2026-12-06 23:24:42,021 SUCCESS within-s25-f4 M2
+2026-12-06 23:24:42,021 START within-s25-f4 M3 train=200 validation=35 test=92
+2026-12-06 23:24:42,813 SUCCESS within-s25-f4 M3
+2026-12-06 23:24:42,813 START within-s25-f4 M4 train=200 validation=35 test=92
+2026-12-06 23:24:48,412 DL train=200 validation=35 epochs=67 best_epoch=52 best_val_loss=0.317766 last_val_loss=0.318137
+2026-12-06 23:24:48,449 SUCCESS within-s25-f4 M4
+2026-12-06 23:24:48,449 START within-s25-f4 M5 train=200 validation=35 test=92
+2026-12-06 23:24:50,847 DL train=200 validation=35 epochs=20 best_epoch=5 best_val_loss=0.534336 last_val_loss=0.918158
+2026-12-06 23:24:50,864 SUCCESS within-s25-f4 M5
+2026-12-06 23:24:50,864 START within-s26-f0 M1 train=200 validation=35 test=114
+2026-12-06 23:24:51,322 SUCCESS within-s26-f0 M1
+2026-12-06 23:24:51,322 START within-s26-f0 M2 train=200 validation=35 test=114
+2026-12-06 23:24:51,747 SUCCESS within-s26-f0 M2
+2026-12-06 23:24:51,747 START within-s26-f0 M3 train=200 validation=35 test=114
+2026-12-06 23:24:52,524 SUCCESS within-s26-f0 M3
+2026-12-06 23:24:52,524 START within-s26-f0 M4 train=200 validation=35 test=114
+2026-12-06 23:24:59,096 DL train=200 validation=35 epochs=80 best_epoch=65 best_val_loss=0.241091 last_val_loss=0.257618
+2026-12-06 23:24:59,142 SUCCESS within-s26-f0 M4
+2026-12-06 23:24:59,142 START within-s26-f0 M5 train=200 validation=35 test=114
+2026-12-06 23:25:01,927 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.312753 last_val_loss=0.855578
+2026-12-06 23:25:01,951 SUCCESS within-s26-f0 M5
+2026-12-06 23:25:01,952 START within-s26-f1 M1 train=200 validation=35 test=114
+2026-12-06 23:25:02,423 SUCCESS within-s26-f1 M1
+2026-12-06 23:25:02,423 START within-s26-f1 M2 train=200 validation=35 test=114
+2026-12-06 23:25:02,857 SUCCESS within-s26-f1 M2
+2026-12-06 23:25:02,857 START within-s26-f1 M3 train=200 validation=35 test=114
+2026-12-06 23:25:03,589 SUCCESS within-s26-f1 M3
+2026-12-06 23:25:03,589 START within-s26-f1 M4 train=200 validation=35 test=114
+2026-12-06 23:25:09,227 DL train=200 validation=35 epochs=68 best_epoch=53 best_val_loss=0.240637 last_val_loss=0.281688
+2026-12-06 23:25:09,251 SUCCESS within-s26-f1 M4
+2026-12-06 23:25:09,251 START within-s26-f1 M5 train=200 validation=35 test=114
+2026-12-06 23:25:12,495 DL train=200 validation=35 epochs=27 best_epoch=12 best_val_loss=0.136225 last_val_loss=0.146367
+2026-12-06 23:25:12,537 SUCCESS within-s26-f1 M5
+2026-12-06 23:25:12,537 START within-s26-f2 M1 train=200 validation=35 test=114
+2026-12-06 23:25:13,027 SUCCESS within-s26-f2 M1
+2026-12-06 23:25:13,027 START within-s26-f2 M2 train=200 validation=35 test=114
+2026-12-06 23:25:13,464 SUCCESS within-s26-f2 M2
+2026-12-06 23:25:13,464 START within-s26-f2 M3 train=200 validation=35 test=114
+2026-12-06 23:25:14,224 SUCCESS within-s26-f2 M3
+2026-12-06 23:25:14,234 START within-s26-f2 M4 train=200 validation=35 test=114
+2026-12-06 23:25:17,934 DL train=200 validation=35 epochs=43 best_epoch=28 best_val_loss=0.512037 last_val_loss=0.535687
+2026-12-06 23:25:17,970 SUCCESS within-s26-f2 M4
+2026-12-06 23:25:17,973 START within-s26-f2 M5 train=200 validation=35 test=114
+2026-12-06 23:25:20,629 DL train=200 validation=35 epochs=23 best_epoch=8 best_val_loss=0.457102 last_val_loss=0.771017
+2026-12-06 23:25:20,674 SUCCESS within-s26-f2 M5
+2026-12-06 23:25:20,674 START within-s26-f3 M1 train=200 validation=35 test=114
+2026-12-06 23:25:21,115 SUCCESS within-s26-f3 M1
+2026-12-06 23:25:21,115 START within-s26-f3 M2 train=200 validation=35 test=114
+2026-12-06 23:25:21,564 SUCCESS within-s26-f3 M2
+2026-12-06 23:25:21,564 START within-s26-f3 M3 train=200 validation=35 test=114
+2026-12-06 23:25:22,336 SUCCESS within-s26-f3 M3
+2026-12-06 23:25:22,336 START within-s26-f3 M4 train=200 validation=35 test=114
+2026-12-06 23:25:28,510 DL train=200 validation=35 epochs=75 best_epoch=60 best_val_loss=0.297232 last_val_loss=0.501661
+2026-12-06 23:25:28,527 SUCCESS within-s26-f3 M4
+2026-12-06 23:25:28,527 START within-s26-f3 M5 train=200 validation=35 test=114
+2026-12-06 23:25:30,629 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.436329 last_val_loss=1.234609
+2026-12-06 23:25:30,674 SUCCESS within-s26-f3 M5
+2026-12-06 23:25:30,674 START within-s26-f4 M1 train=200 validation=35 test=114
+2026-12-06 23:25:31,101 SUCCESS within-s26-f4 M1
+2026-12-06 23:25:31,101 START within-s26-f4 M2 train=200 validation=35 test=114
+2026-12-06 23:25:31,555 SUCCESS within-s26-f4 M2
+2026-12-06 23:25:31,555 START within-s26-f4 M3 train=200 validation=35 test=114
+2026-12-06 23:25:32,351 SUCCESS within-s26-f4 M3
+2026-12-06 23:25:32,351 START within-s26-f4 M4 train=200 validation=35 test=114
+2026-12-06 23:25:39,194 DL train=200 validation=35 epochs=83 best_epoch=68 best_val_loss=0.297505 last_val_loss=0.424386
+2026-12-06 23:25:39,214 SUCCESS within-s26-f4 M4
+2026-12-06 23:25:39,214 START within-s26-f4 M5 train=200 validation=35 test=114
+2026-12-06 23:25:41,355 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.551576 last_val_loss=0.975572
+2026-12-06 23:25:41,384 SUCCESS within-s26-f4 M5
+2026-12-06 23:25:41,384 START within-s27-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:25:41,929 SUCCESS within-s27-f0 M1
+2026-12-06 23:25:41,929 START within-s27-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:25:42,409 SUCCESS within-s27-f0 M2
+2026-12-06 23:25:42,409 START within-s27-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:25:43,300 SUCCESS within-s27-f0 M3
+2026-12-06 23:25:43,300 START within-s27-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:25:49,037 DL train=200 validation=35 epochs=67 best_epoch=52 best_val_loss=0.137441 last_val_loss=0.156110
+2026-12-06 23:25:49,062 SUCCESS within-s27-f0 M4
+2026-12-06 23:25:49,062 START within-s27-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:25:57,512 DL train=200 validation=35 epochs=68 best_epoch=53 best_val_loss=0.001176 last_val_loss=0.003906
+2026-12-06 23:25:57,536 SUCCESS within-s27-f0 M5
+2026-12-06 23:25:57,536 START within-s27-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:25:58,023 SUCCESS within-s27-f1 M1
+2026-12-06 23:25:58,030 START within-s27-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:25:58,518 SUCCESS within-s27-f1 M2
+2026-12-06 23:25:58,521 START within-s27-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:25:59,264 SUCCESS within-s27-f1 M3
+2026-12-06 23:25:59,264 START within-s27-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:26:07,529 DL train=200 validation=35 epochs=100 best_epoch=96 best_val_loss=0.004790 last_val_loss=0.005071
+2026-12-06 23:26:07,564 SUCCESS within-s27-f1 M4
+2026-12-06 23:26:07,564 START within-s27-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:26:14,716 DL train=200 validation=35 epochs=62 best_epoch=47 best_val_loss=0.003619 last_val_loss=0.035792
+2026-12-06 23:26:14,762 SUCCESS within-s27-f1 M5
+2026-12-06 23:26:14,762 START within-s27-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:26:15,221 SUCCESS within-s27-f2 M1
+2026-12-06 23:26:15,221 START within-s27-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:26:15,677 SUCCESS within-s27-f2 M2
+2026-12-06 23:26:15,677 START within-s27-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:26:16,445 SUCCESS within-s27-f2 M3
+2026-12-06 23:26:16,445 START within-s27-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:26:21,095 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.284380 last_val_loss=0.365616
+2026-12-06 23:26:21,138 SUCCESS within-s27-f2 M4
+2026-12-06 23:26:21,138 START within-s27-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:26:24,494 DL train=200 validation=35 epochs=29 best_epoch=14 best_val_loss=0.252535 last_val_loss=0.934165
+2026-12-06 23:26:24,519 SUCCESS within-s27-f2 M5
+2026-12-06 23:26:24,520 START within-s27-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:26:24,966 SUCCESS within-s27-f3 M1
+2026-12-06 23:26:24,966 START within-s27-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:26:25,422 SUCCESS within-s27-f3 M2
+2026-12-06 23:26:25,422 START within-s27-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:26:26,193 SUCCESS within-s27-f3 M3
+2026-12-06 23:26:26,193 START within-s27-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:26:34,553 DL train=200 validation=35 epochs=100 best_epoch=94 best_val_loss=0.024319 last_val_loss=0.025640
+2026-12-06 23:26:34,572 SUCCESS within-s27-f3 M4
+2026-12-06 23:26:34,572 START within-s27-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:26:39,555 DL train=200 validation=35 epochs=27 best_epoch=12 best_val_loss=0.003643 last_val_loss=0.036556
+2026-12-06 23:26:39,576 SUCCESS within-s27-f3 M5
+2026-12-06 23:26:39,576 START within-s27-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:26:40,252 SUCCESS within-s27-f4 M1
+2026-12-06 23:26:40,252 START within-s27-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:26:40,922 SUCCESS within-s27-f4 M2
+2026-12-06 23:26:40,922 START within-s27-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:26:41,977 SUCCESS within-s27-f4 M3
+2026-12-06 23:26:41,977 START within-s27-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:26:50,556 DL train=200 validation=35 epochs=100 best_epoch=97 best_val_loss=0.012726 last_val_loss=0.015044
+2026-12-06 23:26:50,579 SUCCESS within-s27-f4 M4
+2026-12-06 23:26:50,584 START within-s27-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:26:57,777 DL train=200 validation=35 epochs=46 best_epoch=31 best_val_loss=0.000185 last_val_loss=0.000463
+2026-12-06 23:26:57,808 SUCCESS within-s27-f4 M5
+2026-12-06 23:26:57,813 START within-s28-f0 M1 train=200 validation=35 test=93
+2026-12-06 23:26:58,547 SUCCESS within-s28-f0 M1
+2026-12-06 23:26:58,547 START within-s28-f0 M2 train=200 validation=35 test=93
+2026-12-06 23:26:59,147 SUCCESS within-s28-f0 M2
+2026-12-06 23:26:59,147 START within-s28-f0 M3 train=200 validation=35 test=93
+2026-12-06 23:26:59,986 SUCCESS within-s28-f0 M3
+2026-12-06 23:26:59,986 START within-s28-f0 M4 train=200 validation=35 test=93
+2026-12-06 23:27:06,247 DL train=200 validation=35 epochs=74 best_epoch=59 best_val_loss=0.124341 last_val_loss=0.240439
+2026-12-06 23:27:06,282 SUCCESS within-s28-f0 M4
+2026-12-06 23:27:06,284 START within-s28-f0 M5 train=200 validation=35 test=93
+2026-12-06 23:27:10,551 DL train=200 validation=35 epochs=38 best_epoch=23 best_val_loss=0.010856 last_val_loss=0.441438
+2026-12-06 23:27:10,595 SUCCESS within-s28-f0 M5
+2026-12-06 23:27:10,595 START within-s28-f1 M1 train=200 validation=35 test=93
+2026-12-06 23:27:11,059 SUCCESS within-s28-f1 M1
+2026-12-06 23:27:11,059 START within-s28-f1 M2 train=200 validation=35 test=93
+2026-12-06 23:27:11,433 SUCCESS within-s28-f1 M2
+2026-12-06 23:27:11,433 START within-s28-f1 M3 train=200 validation=35 test=93
+2026-12-06 23:27:12,184 SUCCESS within-s28-f1 M3
+2026-12-06 23:27:12,197 START within-s28-f1 M4 train=200 validation=35 test=93
+2026-12-06 23:27:20,204 DL train=200 validation=35 epochs=100 best_epoch=94 best_val_loss=0.130555 last_val_loss=0.156024
+2026-12-06 23:27:20,220 SUCCESS within-s28-f1 M4
+2026-12-06 23:27:20,220 START within-s28-f1 M5 train=200 validation=35 test=93
+2026-12-06 23:27:25,229 DL train=200 validation=35 epochs=44 best_epoch=29 best_val_loss=0.030203 last_val_loss=0.395690
+2026-12-06 23:27:25,255 SUCCESS within-s28-f1 M5
+2026-12-06 23:27:25,255 START within-s28-f2 M1 train=200 validation=35 test=92
+2026-12-06 23:27:25,704 SUCCESS within-s28-f2 M1
+2026-12-06 23:27:25,704 START within-s28-f2 M2 train=200 validation=35 test=92
+2026-12-06 23:27:26,127 SUCCESS within-s28-f2 M2
+2026-12-06 23:27:26,127 START within-s28-f2 M3 train=200 validation=35 test=92
+2026-12-06 23:27:26,891 SUCCESS within-s28-f2 M3
+2026-12-06 23:27:26,891 START within-s28-f2 M4 train=200 validation=35 test=92
+2026-12-06 23:27:34,766 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.048492 last_val_loss=0.048492
+2026-12-06 23:27:34,807 SUCCESS within-s28-f2 M4
+2026-12-06 23:27:34,807 START within-s28-f2 M5 train=200 validation=35 test=92
+2026-12-06 23:27:39,959 DL train=200 validation=35 epochs=45 best_epoch=30 best_val_loss=0.043277 last_val_loss=0.591970
+2026-12-06 23:27:39,994 SUCCESS within-s28-f2 M5
+2026-12-06 23:27:39,994 START within-s28-f3 M1 train=200 validation=35 test=92
+2026-12-06 23:27:40,491 SUCCESS within-s28-f3 M1
+2026-12-06 23:27:40,491 START within-s28-f3 M2 train=200 validation=35 test=92
+2026-12-06 23:27:40,871 SUCCESS within-s28-f3 M2
+2026-12-06 23:27:40,871 START within-s28-f3 M3 train=200 validation=35 test=92
+2026-12-06 23:27:41,646 SUCCESS within-s28-f3 M3
+2026-12-06 23:27:41,646 START within-s28-f3 M4 train=200 validation=35 test=92
+2026-12-06 23:27:49,592 DL train=200 validation=35 epochs=100 best_epoch=97 best_val_loss=0.037132 last_val_loss=0.072803
+2026-12-06 23:27:49,611 SUCCESS within-s28-f3 M4
+2026-12-06 23:27:49,611 START within-s28-f3 M5 train=200 validation=35 test=92
+2026-12-06 23:27:53,180 DL train=200 validation=35 epochs=31 best_epoch=16 best_val_loss=0.059251 last_val_loss=0.197646
+2026-12-06 23:27:53,201 SUCCESS within-s28-f3 M5
+2026-12-06 23:27:53,201 START within-s28-f4 M1 train=200 validation=35 test=92
+2026-12-06 23:27:53,624 SUCCESS within-s28-f4 M1
+2026-12-06 23:27:53,624 START within-s28-f4 M2 train=200 validation=35 test=92
+2026-12-06 23:27:54,014 SUCCESS within-s28-f4 M2
+2026-12-06 23:27:54,014 START within-s28-f4 M3 train=200 validation=35 test=92
+2026-12-06 23:27:54,791 SUCCESS within-s28-f4 M3
+2026-12-06 23:27:54,791 START within-s28-f4 M4 train=200 validation=35 test=92
+2026-12-06 23:28:01,201 DL train=200 validation=35 epochs=80 best_epoch=65 best_val_loss=0.128137 last_val_loss=0.131525
+2026-12-06 23:28:01,221 SUCCESS within-s28-f4 M4
+2026-12-06 23:28:01,222 START within-s28-f4 M5 train=200 validation=35 test=92
+2026-12-06 23:28:06,014 DL train=200 validation=35 epochs=41 best_epoch=26 best_val_loss=0.055090 last_val_loss=0.092046
+2026-12-06 23:28:06,038 SUCCESS within-s28-f4 M5
+2026-12-06 23:28:06,039 START within-s29-f0 M1 train=200 validation=35 test=115
+2026-12-06 23:28:06,605 SUCCESS within-s29-f0 M1
+2026-12-06 23:28:06,605 START within-s29-f0 M2 train=200 validation=35 test=115
+2026-12-06 23:28:07,145 SUCCESS within-s29-f0 M2
+2026-12-06 23:28:07,145 START within-s29-f0 M3 train=200 validation=35 test=115
+2026-12-06 23:28:07,916 SUCCESS within-s29-f0 M3
+2026-12-06 23:28:07,918 START within-s29-f0 M4 train=200 validation=35 test=115
+2026-12-06 23:28:14,587 DL train=200 validation=35 epochs=83 best_epoch=68 best_val_loss=0.329787 last_val_loss=0.550825
+2026-12-06 23:28:14,624 SUCCESS within-s29-f0 M4
+2026-12-06 23:28:14,624 START within-s29-f0 M5 train=200 validation=35 test=115
+2026-12-06 23:28:16,589 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.375662 last_val_loss=0.759175
+2026-12-06 23:28:16,629 SUCCESS within-s29-f0 M5
+2026-12-06 23:28:16,630 START within-s29-f1 M1 train=200 validation=35 test=115
+2026-12-06 23:28:17,121 SUCCESS within-s29-f1 M1
+2026-12-06 23:28:17,121 START within-s29-f1 M2 train=200 validation=35 test=115
+2026-12-06 23:28:17,664 SUCCESS within-s29-f1 M2
+2026-12-06 23:28:17,664 START within-s29-f1 M3 train=200 validation=35 test=115
+2026-12-06 23:28:18,414 SUCCESS within-s29-f1 M3
+2026-12-06 23:28:18,414 START within-s29-f1 M4 train=200 validation=35 test=115
+2026-12-06 23:28:23,786 DL train=200 validation=35 epochs=67 best_epoch=52 best_val_loss=0.183878 last_val_loss=0.194652
+2026-12-06 23:28:23,806 SUCCESS within-s29-f1 M4
+2026-12-06 23:28:23,806 START within-s29-f1 M5 train=200 validation=35 test=115
+2026-12-06 23:28:27,641 DL train=200 validation=35 epochs=34 best_epoch=19 best_val_loss=0.088777 last_val_loss=0.312266
+2026-12-06 23:28:27,662 SUCCESS within-s29-f1 M5
+2026-12-06 23:28:27,662 START within-s29-f2 M1 train=200 validation=35 test=115
+2026-12-06 23:28:28,112 SUCCESS within-s29-f2 M1
+2026-12-06 23:28:28,117 START within-s29-f2 M2 train=200 validation=35 test=115
+2026-12-06 23:28:28,643 SUCCESS within-s29-f2 M2
+2026-12-06 23:28:28,643 START within-s29-f2 M3 train=200 validation=35 test=115
+2026-12-06 23:28:29,401 SUCCESS within-s29-f2 M3
+2026-12-06 23:28:29,401 START within-s29-f2 M4 train=200 validation=35 test=115
+2026-12-06 23:28:35,018 DL train=200 validation=35 epochs=70 best_epoch=55 best_val_loss=0.248291 last_val_loss=0.324607
+2026-12-06 23:28:35,035 SUCCESS within-s29-f2 M4
+2026-12-06 23:28:35,035 START within-s29-f2 M5 train=200 validation=35 test=115
+2026-12-06 23:28:37,336 DL train=200 validation=35 epochs=20 best_epoch=5 best_val_loss=0.186040 last_val_loss=0.624474
+2026-12-06 23:28:37,359 SUCCESS within-s29-f2 M5
+2026-12-06 23:28:37,359 START within-s29-f3 M1 train=200 validation=35 test=115
+2026-12-06 23:28:37,783 SUCCESS within-s29-f3 M1
+2026-12-06 23:28:37,783 START within-s29-f3 M2 train=200 validation=35 test=115
+2026-12-06 23:28:38,325 SUCCESS within-s29-f3 M2
+2026-12-06 23:28:38,325 START within-s29-f3 M3 train=200 validation=35 test=115
+2026-12-06 23:28:39,098 SUCCESS within-s29-f3 M3
+2026-12-06 23:28:39,102 START within-s29-f3 M4 train=200 validation=35 test=115
+2026-12-06 23:28:46,796 DL train=200 validation=35 epochs=97 best_epoch=82 best_val_loss=0.248488 last_val_loss=0.303258
+2026-12-06 23:28:46,820 SUCCESS within-s29-f3 M4
+2026-12-06 23:28:46,821 START within-s29-f3 M5 train=200 validation=35 test=115
+2026-12-06 23:28:49,428 DL train=200 validation=35 epochs=22 best_epoch=7 best_val_loss=0.291602 last_val_loss=0.406188
+2026-12-06 23:28:49,468 SUCCESS within-s29-f3 M5
+2026-12-06 23:28:49,468 START within-s29-f4 M1 train=200 validation=35 test=114
+2026-12-06 23:28:49,904 SUCCESS within-s29-f4 M1
+2026-12-06 23:28:49,904 START within-s29-f4 M2 train=200 validation=35 test=114
+2026-12-06 23:28:50,440 SUCCESS within-s29-f4 M2
+2026-12-06 23:28:50,440 START within-s29-f4 M3 train=200 validation=35 test=114
+2026-12-06 23:28:51,199 SUCCESS within-s29-f4 M3
+2026-12-06 23:28:51,199 START within-s29-f4 M4 train=200 validation=35 test=114
+2026-12-06 23:28:56,115 DL train=200 validation=35 epochs=61 best_epoch=46 best_val_loss=0.382772 last_val_loss=0.446941
+2026-12-06 23:28:56,156 SUCCESS within-s29-f4 M4
+2026-12-06 23:28:56,157 START within-s29-f4 M5 train=200 validation=35 test=114
+2026-12-06 23:29:01,745 DL train=200 validation=35 epochs=50 best_epoch=35 best_val_loss=0.047976 last_val_loss=0.342706
+2026-12-06 23:29:01,772 SUCCESS within-s29-f4 M5
+2026-12-06 23:29:01,772 START within-s30-f0 M1 train=200 validation=35 test=94
+2026-12-06 23:29:02,271 SUCCESS within-s30-f0 M1
+2026-12-06 23:29:02,271 START within-s30-f0 M2 train=200 validation=35 test=94
+2026-12-06 23:29:02,766 SUCCESS within-s30-f0 M2
+2026-12-06 23:29:02,766 START within-s30-f0 M3 train=200 validation=35 test=94
+2026-12-06 23:29:03,536 SUCCESS within-s30-f0 M3
+2026-12-06 23:29:03,536 START within-s30-f0 M4 train=200 validation=35 test=94
+2026-12-06 23:29:10,635 DL train=200 validation=35 epochs=89 best_epoch=74 best_val_loss=0.254343 last_val_loss=0.403542
+2026-12-06 23:29:10,673 SUCCESS within-s30-f0 M4
+2026-12-06 23:29:10,673 START within-s30-f0 M5 train=200 validation=35 test=94
+2026-12-06 23:29:12,731 DL train=200 validation=35 epochs=18 best_epoch=3 best_val_loss=0.364997 last_val_loss=0.954625
+2026-12-06 23:29:12,770 SUCCESS within-s30-f0 M5
+2026-12-06 23:29:12,770 START within-s30-f1 M1 train=200 validation=35 test=94
+2026-12-06 23:29:13,200 SUCCESS within-s30-f1 M1
+2026-12-06 23:29:13,201 START within-s30-f1 M2 train=200 validation=35 test=94
+2026-12-06 23:29:13,671 SUCCESS within-s30-f1 M2
+2026-12-06 23:29:13,672 START within-s30-f1 M3 train=200 validation=35 test=94
+2026-12-06 23:29:14,423 SUCCESS within-s30-f1 M3
+2026-12-06 23:29:14,423 START within-s30-f1 M4 train=200 validation=35 test=94
+2026-12-06 23:29:19,235 DL train=200 validation=35 epochs=60 best_epoch=45 best_val_loss=0.229431 last_val_loss=0.270951
+2026-12-06 23:29:19,256 SUCCESS within-s30-f1 M4
+2026-12-06 23:29:19,256 START within-s30-f1 M5 train=200 validation=35 test=94
+2026-12-06 23:29:22,398 DL train=200 validation=35 epochs=28 best_epoch=13 best_val_loss=0.528909 last_val_loss=1.218458
+2026-12-06 23:29:22,418 SUCCESS within-s30-f1 M5
+2026-12-06 23:29:22,419 START within-s30-f2 M1 train=200 validation=35 test=93
+2026-12-06 23:29:22,890 SUCCESS within-s30-f2 M1
+2026-12-06 23:29:22,890 START within-s30-f2 M2 train=200 validation=35 test=93
+2026-12-06 23:29:23,379 SUCCESS within-s30-f2 M2
+2026-12-06 23:29:23,379 START within-s30-f2 M3 train=200 validation=35 test=93
+2026-12-06 23:29:24,161 SUCCESS within-s30-f2 M3
+2026-12-06 23:29:24,161 START within-s30-f2 M4 train=200 validation=35 test=93
+2026-12-06 23:29:30,844 DL train=200 validation=35 epochs=84 best_epoch=69 best_val_loss=0.131167 last_val_loss=0.145021
+2026-12-06 23:29:30,887 SUCCESS within-s30-f2 M4
+2026-12-06 23:29:30,887 START within-s30-f2 M5 train=200 validation=35 test=93
+2026-12-06 23:29:33,893 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.334526 last_val_loss=0.421687
+2026-12-06 23:29:33,917 SUCCESS within-s30-f2 M5
+2026-12-06 23:29:33,917 START within-s30-f3 M1 train=200 validation=35 test=93
+2026-12-06 23:29:34,329 SUCCESS within-s30-f3 M1
+2026-12-06 23:29:34,329 START within-s30-f3 M2 train=200 validation=35 test=93
+2026-12-06 23:29:34,799 SUCCESS within-s30-f3 M2
+2026-12-06 23:29:34,799 START within-s30-f3 M3 train=200 validation=35 test=93
+2026-12-06 23:29:35,600 SUCCESS within-s30-f3 M3
+2026-12-06 23:29:35,600 START within-s30-f3 M4 train=200 validation=35 test=93
+2026-12-06 23:29:39,889 DL train=200 validation=35 epochs=53 best_epoch=38 best_val_loss=0.395482 last_val_loss=0.500496
+2026-12-06 23:29:39,917 SUCCESS within-s30-f3 M4
+2026-12-06 23:29:39,917 START within-s30-f3 M5 train=200 validation=35 test=93
+2026-12-06 23:29:44,077 DL train=200 validation=35 epochs=34 best_epoch=19 best_val_loss=0.258767 last_val_loss=1.268436
+2026-12-06 23:29:44,099 SUCCESS within-s30-f3 M5
+2026-12-06 23:29:44,099 START within-s30-f4 M1 train=200 validation=35 test=93
+2026-12-06 23:29:44,553 SUCCESS within-s30-f4 M1
+2026-12-06 23:29:44,553 START within-s30-f4 M2 train=200 validation=35 test=93
+2026-12-06 23:29:45,015 SUCCESS within-s30-f4 M2
+2026-12-06 23:29:45,015 START within-s30-f4 M3 train=200 validation=35 test=93
+2026-12-06 23:29:45,770 SUCCESS within-s30-f4 M3
+2026-12-06 23:29:45,770 START within-s30-f4 M4 train=200 validation=35 test=93
+2026-12-06 23:29:51,223 DL train=200 validation=35 epochs=67 best_epoch=52 best_val_loss=0.271188 last_val_loss=0.407524
+2026-12-06 23:29:51,254 SUCCESS within-s30-f4 M4
+2026-12-06 23:29:51,254 START within-s30-f4 M5 train=200 validation=35 test=93
+2026-12-06 23:29:54,883 DL train=200 validation=35 epochs=29 best_epoch=14 best_val_loss=0.368619 last_val_loss=1.223045
+2026-12-06 23:29:54,905 SUCCESS within-s30-f4 M5
+2026-12-06 23:29:54,905 START within-s31-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:29:55,402 SUCCESS within-s31-f0 M1
+2026-12-06 23:29:55,402 START within-s31-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:29:55,822 SUCCESS within-s31-f0 M2
+2026-12-06 23:29:55,822 START within-s31-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:29:56,612 SUCCESS within-s31-f0 M3
+2026-12-06 23:29:56,612 START within-s31-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:30:04,672 DL train=200 validation=35 epochs=100 best_epoch=92 best_val_loss=0.009413 last_val_loss=0.018486
+2026-12-06 23:30:04,697 SUCCESS within-s31-f0 M4
+2026-12-06 23:30:04,697 START within-s31-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:30:08,391 DL train=200 validation=35 epochs=28 best_epoch=13 best_val_loss=0.001879 last_val_loss=0.012528
+2026-12-06 23:30:08,416 SUCCESS within-s31-f0 M5
+2026-12-06 23:30:08,416 START within-s31-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:30:08,915 SUCCESS within-s31-f1 M1
+2026-12-06 23:30:08,915 START within-s31-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:30:09,327 SUCCESS within-s31-f1 M2
+2026-12-06 23:30:09,327 START within-s31-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:30:10,146 SUCCESS within-s31-f1 M3
+2026-12-06 23:30:10,146 START within-s31-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:30:17,617 DL train=200 validation=35 epochs=92 best_epoch=77 best_val_loss=0.105194 last_val_loss=0.129347
+2026-12-06 23:30:17,644 SUCCESS within-s31-f1 M4
+2026-12-06 23:30:17,645 START within-s31-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:30:21,006 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.024652 last_val_loss=0.064119
+2026-12-06 23:30:21,031 SUCCESS within-s31-f1 M5
+2026-12-06 23:30:21,031 START within-s31-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:30:21,501 SUCCESS within-s31-f2 M1
+2026-12-06 23:30:21,501 START within-s31-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:30:21,921 SUCCESS within-s31-f2 M2
+2026-12-06 23:30:21,921 START within-s31-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:30:22,694 SUCCESS within-s31-f2 M3
+2026-12-06 23:30:22,694 START within-s31-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:30:30,708 DL train=200 validation=35 epochs=100 best_epoch=95 best_val_loss=0.095218 last_val_loss=0.124219
+2026-12-06 23:30:30,748 SUCCESS within-s31-f2 M4
+2026-12-06 23:30:30,748 START within-s31-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:30:33,289 DL train=200 validation=35 epochs=22 best_epoch=7 best_val_loss=0.063946 last_val_loss=0.081651
+2026-12-06 23:30:33,334 SUCCESS within-s31-f2 M5
+2026-12-06 23:30:33,334 START within-s31-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:30:33,765 SUCCESS within-s31-f3 M1
+2026-12-06 23:30:33,765 START within-s31-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:30:34,169 SUCCESS within-s31-f3 M2
+2026-12-06 23:30:34,169 START within-s31-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:30:34,890 SUCCESS within-s31-f3 M3
+2026-12-06 23:30:34,890 START within-s31-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:30:42,833 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.071107 last_val_loss=0.071107
+2026-12-06 23:30:42,872 SUCCESS within-s31-f3 M4
+2026-12-06 23:30:42,873 START within-s31-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:30:45,067 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.050567 last_val_loss=0.249527
+2026-12-06 23:30:45,081 SUCCESS within-s31-f3 M5
+2026-12-06 23:30:45,088 START within-s31-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:30:45,522 SUCCESS within-s31-f4 M1
+2026-12-06 23:30:45,522 START within-s31-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:30:45,936 SUCCESS within-s31-f4 M2
+2026-12-06 23:30:45,936 START within-s31-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:30:46,706 SUCCESS within-s31-f4 M3
+2026-12-06 23:30:46,706 START within-s31-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:30:52,731 DL train=200 validation=35 epochs=75 best_epoch=60 best_val_loss=0.144498 last_val_loss=0.147476
+2026-12-06 23:30:52,751 SUCCESS within-s31-f4 M4
+2026-12-06 23:30:52,751 START within-s31-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:30:56,562 DL train=200 validation=35 epochs=33 best_epoch=18 best_val_loss=0.000951 last_val_loss=0.019875
+2026-12-06 23:30:56,580 SUCCESS within-s31-f4 M5
+2026-12-06 23:30:56,580 START within-s32-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:30:57,031 SUCCESS within-s32-f0 M1
+2026-12-06 23:30:57,031 START within-s32-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:30:57,703 SUCCESS within-s32-f0 M2
+2026-12-06 23:30:57,703 START within-s32-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:30:58,494 SUCCESS within-s32-f0 M3
+2026-12-06 23:30:58,494 START within-s32-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:31:04,690 DL train=200 validation=35 epochs=77 best_epoch=62 best_val_loss=0.399318 last_val_loss=0.559095
+2026-12-06 23:31:04,707 SUCCESS within-s32-f0 M4
+2026-12-06 23:31:04,707 START within-s32-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:31:08,442 DL train=200 validation=35 epochs=30 best_epoch=15 best_val_loss=0.328705 last_val_loss=0.760895
+2026-12-06 23:31:08,467 SUCCESS within-s32-f0 M5
+2026-12-06 23:31:08,467 START within-s32-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:31:08,940 SUCCESS within-s32-f1 M1
+2026-12-06 23:31:08,940 START within-s32-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:31:09,625 SUCCESS within-s32-f1 M2
+2026-12-06 23:31:09,625 START within-s32-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:31:10,458 SUCCESS within-s32-f1 M3
+2026-12-06 23:31:10,458 START within-s32-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:31:14,203 DL train=200 validation=35 epochs=42 best_epoch=27 best_val_loss=0.595395 last_val_loss=0.698565
+2026-12-06 23:31:14,230 SUCCESS within-s32-f1 M4
+2026-12-06 23:31:14,230 START within-s32-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:31:18,425 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.565666 last_val_loss=2.163081
+2026-12-06 23:31:18,479 SUCCESS within-s32-f1 M5
+2026-12-06 23:31:18,479 START within-s32-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:31:19,188 SUCCESS within-s32-f2 M1
+2026-12-06 23:31:19,188 START within-s32-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:31:20,347 SUCCESS within-s32-f2 M2
+2026-12-06 23:31:20,347 START within-s32-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:31:21,532 SUCCESS within-s32-f2 M3
+2026-12-06 23:31:21,532 START within-s32-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:31:27,537 DL train=200 validation=35 epochs=70 best_epoch=55 best_val_loss=0.423348 last_val_loss=0.582242
+2026-12-06 23:31:27,570 SUCCESS within-s32-f2 M4
+2026-12-06 23:31:27,570 START within-s32-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:31:32,300 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.477714 last_val_loss=1.306188
+2026-12-06 23:31:32,351 SUCCESS within-s32-f2 M5
+2026-12-06 23:31:32,351 START within-s32-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:31:33,019 SUCCESS within-s32-f3 M1
+2026-12-06 23:31:33,019 START within-s32-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:31:33,992 SUCCESS within-s32-f3 M2
+2026-12-06 23:31:33,992 START within-s32-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:31:35,144 SUCCESS within-s32-f3 M3
+2026-12-06 23:31:35,144 START within-s32-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:31:42,599 DL train=200 validation=35 epochs=87 best_epoch=72 best_val_loss=0.321301 last_val_loss=0.340474
+2026-12-06 23:31:42,625 SUCCESS within-s32-f3 M4
+2026-12-06 23:31:42,625 START within-s32-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:31:45,172 DL train=200 validation=35 epochs=20 best_epoch=5 best_val_loss=0.567026 last_val_loss=0.795638
+2026-12-06 23:31:45,196 SUCCESS within-s32-f3 M5
+2026-12-06 23:31:45,196 START within-s32-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:31:45,716 SUCCESS within-s32-f4 M1
+2026-12-06 23:31:45,718 START within-s32-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:31:46,393 SUCCESS within-s32-f4 M2
+2026-12-06 23:31:46,393 START within-s32-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:31:47,257 SUCCESS within-s32-f4 M3
+2026-12-06 23:31:47,257 START within-s32-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:31:55,172 DL train=200 validation=35 epochs=96 best_epoch=81 best_val_loss=0.220974 last_val_loss=0.286791
+2026-12-06 23:31:55,215 SUCCESS within-s32-f4 M4
+2026-12-06 23:31:55,215 START within-s32-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:31:57,810 DL train=200 validation=35 epochs=22 best_epoch=7 best_val_loss=0.474966 last_val_loss=1.574075
+2026-12-06 23:31:57,855 SUCCESS within-s32-f4 M5
+2026-12-06 23:31:57,855 START within-s33-f0 M1 train=200 validation=35 test=114
+2026-12-06 23:31:58,350 SUCCESS within-s33-f0 M1
+2026-12-06 23:31:58,350 START within-s33-f0 M2 train=200 validation=35 test=114
+2026-12-06 23:31:58,805 SUCCESS within-s33-f0 M2
+2026-12-06 23:31:58,805 START within-s33-f0 M3 train=200 validation=35 test=114
+2026-12-06 23:31:59,580 SUCCESS within-s33-f0 M3
+2026-12-06 23:31:59,580 START within-s33-f0 M4 train=200 validation=35 test=114
+2026-12-06 23:32:06,982 DL train=200 validation=35 epochs=93 best_epoch=78 best_val_loss=0.031207 last_val_loss=0.038204
+2026-12-06 23:32:07,008 SUCCESS within-s33-f0 M4
+2026-12-06 23:32:07,008 START within-s33-f0 M5 train=200 validation=35 test=114
+2026-12-06 23:32:09,404 DL train=200 validation=35 epochs=20 best_epoch=5 best_val_loss=0.160644 last_val_loss=0.283788
+2026-12-06 23:32:09,422 SUCCESS within-s33-f0 M5
+2026-12-06 23:32:09,422 START within-s33-f1 M1 train=200 validation=35 test=114
+2026-12-06 23:32:09,873 SUCCESS within-s33-f1 M1
+2026-12-06 23:32:09,873 START within-s33-f1 M2 train=200 validation=35 test=114
+2026-12-06 23:32:10,345 SUCCESS within-s33-f1 M2
+2026-12-06 23:32:10,345 START within-s33-f1 M3 train=200 validation=35 test=114
+2026-12-06 23:32:11,115 SUCCESS within-s33-f1 M3
+2026-12-06 23:32:11,115 START within-s33-f1 M4 train=200 validation=35 test=114
+2026-12-06 23:32:16,512 DL train=200 validation=35 epochs=66 best_epoch=51 best_val_loss=0.116277 last_val_loss=0.164788
+2026-12-06 23:32:16,536 SUCCESS within-s33-f1 M4
+2026-12-06 23:32:16,536 START within-s33-f1 M5 train=200 validation=35 test=114
+2026-12-06 23:32:19,286 DL train=200 validation=35 epochs=23 best_epoch=8 best_val_loss=0.259262 last_val_loss=0.557151
+2026-12-06 23:32:19,311 SUCCESS within-s33-f1 M5
+2026-12-06 23:32:19,312 START within-s33-f2 M1 train=200 validation=35 test=114
+2026-12-06 23:32:19,802 SUCCESS within-s33-f2 M1
+2026-12-06 23:32:19,802 START within-s33-f2 M2 train=200 validation=35 test=114
+2026-12-06 23:32:20,244 SUCCESS within-s33-f2 M2
+2026-12-06 23:32:20,244 START within-s33-f2 M3 train=200 validation=35 test=114
+2026-12-06 23:32:21,006 SUCCESS within-s33-f2 M3
+2026-12-06 23:32:21,006 START within-s33-f2 M4 train=200 validation=35 test=114
+2026-12-06 23:32:28,980 DL train=200 validation=35 epochs=100 best_epoch=87 best_val_loss=0.015408 last_val_loss=0.021292
+2026-12-06 23:32:29,010 SUCCESS within-s33-f2 M4
+2026-12-06 23:32:29,010 START within-s33-f2 M5 train=200 validation=35 test=114
+2026-12-06 23:32:35,382 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.001566 last_val_loss=0.031840
+2026-12-06 23:32:35,409 SUCCESS within-s33-f2 M5
+2026-12-06 23:32:35,409 START within-s33-f3 M1 train=200 validation=35 test=114
+2026-12-06 23:32:35,873 SUCCESS within-s33-f3 M1
+2026-12-06 23:32:35,873 START within-s33-f3 M2 train=200 validation=35 test=114
+2026-12-06 23:32:36,306 SUCCESS within-s33-f3 M2
+2026-12-06 23:32:36,306 START within-s33-f3 M3 train=200 validation=35 test=114
+2026-12-06 23:32:37,080 SUCCESS within-s33-f3 M3
+2026-12-06 23:32:37,080 START within-s33-f3 M4 train=200 validation=35 test=114
+2026-12-06 23:32:42,550 DL train=200 validation=35 epochs=68 best_epoch=53 best_val_loss=0.206327 last_val_loss=0.277748
+2026-12-06 23:32:42,581 SUCCESS within-s33-f3 M4
+2026-12-06 23:32:42,582 START within-s33-f3 M5 train=200 validation=35 test=114
+2026-12-06 23:32:45,391 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.243406 last_val_loss=0.333766
+2026-12-06 23:32:45,418 SUCCESS within-s33-f3 M5
+2026-12-06 23:32:45,418 START within-s33-f4 M1 train=200 validation=35 test=113
+2026-12-06 23:32:45,895 SUCCESS within-s33-f4 M1
+2026-12-06 23:32:45,895 START within-s33-f4 M2 train=200 validation=35 test=113
+2026-12-06 23:32:46,313 SUCCESS within-s33-f4 M2
+2026-12-06 23:32:46,313 START within-s33-f4 M3 train=200 validation=35 test=113
+2026-12-06 23:32:47,073 SUCCESS within-s33-f4 M3
+2026-12-06 23:32:47,073 START within-s33-f4 M4 train=200 validation=35 test=113
+2026-12-06 23:32:55,047 DL train=200 validation=35 epochs=100 best_epoch=86 best_val_loss=0.130738 last_val_loss=0.146689
+2026-12-06 23:32:55,074 SUCCESS within-s33-f4 M4
+2026-12-06 23:32:55,074 START within-s33-f4 M5 train=200 validation=35 test=113
+2026-12-06 23:32:57,552 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.133642 last_val_loss=0.317703
+2026-12-06 23:32:57,572 SUCCESS within-s33-f4 M5
+2026-12-06 23:32:57,572 START within-s34-f0 M1 train=200 validation=35 test=93
+2026-12-06 23:32:58,025 SUCCESS within-s34-f0 M1
+2026-12-06 23:32:58,025 START within-s34-f0 M2 train=200 validation=35 test=93
+2026-12-06 23:32:58,504 SUCCESS within-s34-f0 M2
+2026-12-06 23:32:58,504 START within-s34-f0 M3 train=200 validation=35 test=93
+2026-12-06 23:32:59,280 SUCCESS within-s34-f0 M3
+2026-12-06 23:32:59,280 START within-s34-f0 M4 train=200 validation=35 test=93
+2026-12-06 23:33:06,811 DL train=200 validation=35 epochs=94 best_epoch=79 best_val_loss=0.078677 last_val_loss=0.084753
+2026-12-06 23:33:06,837 SUCCESS within-s34-f0 M4
+2026-12-06 23:33:06,837 START within-s34-f0 M5 train=200 validation=35 test=93
+2026-12-06 23:33:11,060 DL train=200 validation=35 epochs=36 best_epoch=21 best_val_loss=0.139971 last_val_loss=0.218807
+2026-12-06 23:33:11,104 SUCCESS within-s34-f0 M5
+2026-12-06 23:33:11,105 START within-s34-f1 M1 train=200 validation=35 test=93
+2026-12-06 23:33:11,544 SUCCESS within-s34-f1 M1
+2026-12-06 23:33:11,544 START within-s34-f1 M2 train=200 validation=35 test=93
+2026-12-06 23:33:12,027 SUCCESS within-s34-f1 M2
+2026-12-06 23:33:12,027 START within-s34-f1 M3 train=200 validation=35 test=93
+2026-12-06 23:33:12,806 SUCCESS within-s34-f1 M3
+2026-12-06 23:33:12,806 START within-s34-f1 M4 train=200 validation=35 test=93
+2026-12-06 23:33:17,945 DL train=200 validation=35 epochs=63 best_epoch=48 best_val_loss=0.211495 last_val_loss=0.296833
+2026-12-06 23:33:17,972 SUCCESS within-s34-f1 M4
+2026-12-06 23:33:17,973 START within-s34-f1 M5 train=200 validation=35 test=93
+2026-12-06 23:33:21,044 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.095537 last_val_loss=0.664359
+2026-12-06 23:33:21,068 SUCCESS within-s34-f1 M5
+2026-12-06 23:33:21,070 START within-s34-f2 M1 train=200 validation=35 test=93
+2026-12-06 23:33:21,508 SUCCESS within-s34-f2 M1
+2026-12-06 23:33:21,508 START within-s34-f2 M2 train=200 validation=35 test=93
+2026-12-06 23:33:21,976 SUCCESS within-s34-f2 M2
+2026-12-06 23:33:21,976 START within-s34-f2 M3 train=200 validation=35 test=93
+2026-12-06 23:33:22,733 SUCCESS within-s34-f2 M3
+2026-12-06 23:33:22,733 START within-s34-f2 M4 train=200 validation=35 test=93
+2026-12-06 23:33:28,069 DL train=200 validation=35 epochs=66 best_epoch=51 best_val_loss=0.132247 last_val_loss=0.134249
+2026-12-06 23:33:28,107 SUCCESS within-s34-f2 M4
+2026-12-06 23:33:28,111 START within-s34-f2 M5 train=200 validation=35 test=93
+2026-12-06 23:33:31,623 DL train=200 validation=35 epochs=30 best_epoch=15 best_val_loss=0.067631 last_val_loss=0.071492
+2026-12-06 23:33:31,668 SUCCESS within-s34-f2 M5
+2026-12-06 23:33:31,668 START within-s34-f3 M1 train=200 validation=35 test=93
+2026-12-06 23:33:32,133 SUCCESS within-s34-f3 M1
+2026-12-06 23:33:32,138 START within-s34-f3 M2 train=200 validation=35 test=93
+2026-12-06 23:33:32,614 SUCCESS within-s34-f3 M2
+2026-12-06 23:33:32,614 START within-s34-f3 M3 train=200 validation=35 test=93
+2026-12-06 23:33:33,423 SUCCESS within-s34-f3 M3
+2026-12-06 23:33:33,423 START within-s34-f3 M4 train=200 validation=35 test=93
+2026-12-06 23:33:39,338 DL train=200 validation=35 epochs=73 best_epoch=58 best_val_loss=0.131751 last_val_loss=0.135389
+2026-12-06 23:33:39,353 SUCCESS within-s34-f3 M4
+2026-12-06 23:33:39,353 START within-s34-f3 M5 train=200 validation=35 test=93
+2026-12-06 23:33:43,126 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.080129 last_val_loss=0.901260
+2026-12-06 23:33:43,164 SUCCESS within-s34-f3 M5
+2026-12-06 23:33:43,165 START within-s34-f4 M1 train=200 validation=35 test=93
+2026-12-06 23:33:43,602 SUCCESS within-s34-f4 M1
+2026-12-06 23:33:43,602 START within-s34-f4 M2 train=200 validation=35 test=93
+2026-12-06 23:33:44,074 SUCCESS within-s34-f4 M2
+2026-12-06 23:33:44,074 START within-s34-f4 M3 train=200 validation=35 test=93
+2026-12-06 23:33:44,851 SUCCESS within-s34-f4 M3
+2026-12-06 23:33:44,854 START within-s34-f4 M4 train=200 validation=35 test=93
+2026-12-06 23:33:52,727 DL train=200 validation=35 epochs=99 best_epoch=84 best_val_loss=0.022698 last_val_loss=0.024418
+2026-12-06 23:33:52,747 SUCCESS within-s34-f4 M4
+2026-12-06 23:33:52,747 START within-s34-f4 M5 train=200 validation=35 test=93
+2026-12-06 23:33:57,313 DL train=200 validation=35 epochs=40 best_epoch=25 best_val_loss=0.000867 last_val_loss=0.004331
+2026-12-06 23:33:57,352 SUCCESS within-s34-f4 M5
+2026-12-06 23:33:57,352 START within-s35-f0 M1 train=200 validation=35 test=112
+2026-12-06 23:33:57,796 SUCCESS within-s35-f0 M1
+2026-12-06 23:33:57,796 START within-s35-f0 M2 train=200 validation=35 test=112
+2026-12-06 23:33:58,390 SUCCESS within-s35-f0 M2
+2026-12-06 23:33:58,390 START within-s35-f0 M3 train=200 validation=35 test=112
+2026-12-06 23:33:59,149 SUCCESS within-s35-f0 M3
+2026-12-06 23:33:59,149 START within-s35-f0 M4 train=200 validation=35 test=112
+2026-12-06 23:34:07,038 DL train=200 validation=35 epochs=100 best_epoch=97 best_val_loss=0.062997 last_val_loss=0.083098
+2026-12-06 23:34:07,059 SUCCESS within-s35-f0 M4
+2026-12-06 23:34:07,059 START within-s35-f0 M5 train=200 validation=35 test=112
+2026-12-06 23:34:09,704 DL train=200 validation=35 epochs=23 best_epoch=8 best_val_loss=0.010426 last_val_loss=0.650534
+2026-12-06 23:34:09,744 SUCCESS within-s35-f0 M5
+2026-12-06 23:34:09,744 START within-s35-f1 M1 train=200 validation=35 test=112
+2026-12-06 23:34:10,226 SUCCESS within-s35-f1 M1
+2026-12-06 23:34:10,226 START within-s35-f1 M2 train=200 validation=35 test=112
+2026-12-06 23:34:10,811 SUCCESS within-s35-f1 M2
+2026-12-06 23:34:10,811 START within-s35-f1 M3 train=200 validation=35 test=112
+2026-12-06 23:34:11,538 SUCCESS within-s35-f1 M3
+2026-12-06 23:34:11,538 START within-s35-f1 M4 train=200 validation=35 test=112
+2026-12-06 23:34:17,346 DL train=200 validation=35 epochs=73 best_epoch=58 best_val_loss=0.200878 last_val_loss=0.232153
+2026-12-06 23:34:17,383 SUCCESS within-s35-f1 M4
+2026-12-06 23:34:17,383 START within-s35-f1 M5 train=200 validation=35 test=112
+2026-12-06 23:34:19,849 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.170233 last_val_loss=1.027301
+2026-12-06 23:34:19,901 SUCCESS within-s35-f1 M5
+2026-12-06 23:34:19,902 START within-s35-f2 M1 train=200 validation=35 test=111
+2026-12-06 23:34:20,348 SUCCESS within-s35-f2 M1
+2026-12-06 23:34:20,349 START within-s35-f2 M2 train=200 validation=35 test=111
+2026-12-06 23:34:20,945 SUCCESS within-s35-f2 M2
+2026-12-06 23:34:20,945 START within-s35-f2 M3 train=200 validation=35 test=111
+2026-12-06 23:34:21,680 SUCCESS within-s35-f2 M3
+2026-12-06 23:34:21,680 START within-s35-f2 M4 train=200 validation=35 test=111
+2026-12-06 23:34:29,624 DL train=200 validation=35 epochs=100 best_epoch=99 best_val_loss=0.035416 last_val_loss=0.035775
+2026-12-06 23:34:29,659 SUCCESS within-s35-f2 M4
+2026-12-06 23:34:29,659 START within-s35-f2 M5 train=200 validation=35 test=111
+2026-12-06 23:34:35,058 DL train=200 validation=35 epochs=44 best_epoch=29 best_val_loss=0.049962 last_val_loss=0.183089
+2026-12-06 23:34:35,102 SUCCESS within-s35-f2 M5
+2026-12-06 23:34:35,102 START within-s35-f3 M1 train=200 validation=35 test=111
+2026-12-06 23:34:35,539 SUCCESS within-s35-f3 M1
+2026-12-06 23:34:35,539 START within-s35-f3 M2 train=200 validation=35 test=111
+2026-12-06 23:34:36,209 SUCCESS within-s35-f3 M2
+2026-12-06 23:34:36,209 START within-s35-f3 M3 train=200 validation=35 test=111
+2026-12-06 23:34:36,996 SUCCESS within-s35-f3 M3
+2026-12-06 23:34:36,996 START within-s35-f3 M4 train=200 validation=35 test=111
+2026-12-06 23:34:43,436 DL train=200 validation=35 epochs=79 best_epoch=64 best_val_loss=0.183116 last_val_loss=0.408475
+2026-12-06 23:34:43,457 SUCCESS within-s35-f3 M4
+2026-12-06 23:34:43,457 START within-s35-f3 M5 train=200 validation=35 test=111
+2026-12-06 23:34:46,614 DL train=200 validation=35 epochs=26 best_epoch=11 best_val_loss=0.141184 last_val_loss=1.329778
+2026-12-06 23:34:46,631 SUCCESS within-s35-f3 M5
+2026-12-06 23:34:46,631 START within-s35-f4 M1 train=200 validation=35 test=111
+2026-12-06 23:34:47,111 SUCCESS within-s35-f4 M1
+2026-12-06 23:34:47,111 START within-s35-f4 M2 train=200 validation=35 test=111
+2026-12-06 23:34:47,737 SUCCESS within-s35-f4 M2
+2026-12-06 23:34:47,737 START within-s35-f4 M3 train=200 validation=35 test=111
+2026-12-06 23:34:48,480 SUCCESS within-s35-f4 M3
+2026-12-06 23:34:48,480 START within-s35-f4 M4 train=200 validation=35 test=111
+2026-12-06 23:34:55,009 DL train=200 validation=35 epochs=81 best_epoch=66 best_val_loss=0.100905 last_val_loss=0.152643
+2026-12-06 23:34:55,034 SUCCESS within-s35-f4 M4
+2026-12-06 23:34:55,034 START within-s35-f4 M5 train=200 validation=35 test=111
+2026-12-06 23:35:00,237 DL train=200 validation=35 epochs=43 best_epoch=28 best_val_loss=0.003357 last_val_loss=0.220411
+2026-12-06 23:35:00,257 SUCCESS within-s35-f4 M5
+2026-12-06 23:35:00,257 START within-s36-f0 M1 train=200 validation=35 test=93
+2026-12-06 23:35:00,714 SUCCESS within-s36-f0 M1
+2026-12-06 23:35:00,714 START within-s36-f0 M2 train=200 validation=35 test=93
+2026-12-06 23:35:01,206 SUCCESS within-s36-f0 M2
+2026-12-06 23:35:01,206 START within-s36-f0 M3 train=200 validation=35 test=93
+2026-12-06 23:35:01,959 SUCCESS within-s36-f0 M3
+2026-12-06 23:35:01,959 START within-s36-f0 M4 train=200 validation=35 test=93
+2026-12-06 23:35:08,073 DL train=200 validation=35 epochs=76 best_epoch=61 best_val_loss=0.115831 last_val_loss=0.311020
+2026-12-06 23:35:08,088 SUCCESS within-s36-f0 M4
+2026-12-06 23:35:08,088 START within-s36-f0 M5 train=200 validation=35 test=93
+2026-12-06 23:35:11,317 DL train=200 validation=35 epochs=28 best_epoch=13 best_val_loss=0.083990 last_val_loss=0.659575
+2026-12-06 23:35:11,353 SUCCESS within-s36-f0 M5
+2026-12-06 23:35:11,353 START within-s36-f1 M1 train=200 validation=35 test=93
+2026-12-06 23:35:11,791 SUCCESS within-s36-f1 M1
+2026-12-06 23:35:11,791 START within-s36-f1 M2 train=200 validation=35 test=93
+2026-12-06 23:35:12,267 SUCCESS within-s36-f1 M2
+2026-12-06 23:35:12,267 START within-s36-f1 M3 train=200 validation=35 test=93
+2026-12-06 23:35:13,014 SUCCESS within-s36-f1 M3
+2026-12-06 23:35:13,014 START within-s36-f1 M4 train=200 validation=35 test=93
+2026-12-06 23:35:17,578 DL train=200 validation=35 epochs=56 best_epoch=41 best_val_loss=0.459633 last_val_loss=0.543985
+2026-12-06 23:35:17,603 SUCCESS within-s36-f1 M4
+2026-12-06 23:35:17,604 START within-s36-f1 M5 train=200 validation=35 test=93
+2026-12-06 23:35:19,508 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.595674 last_val_loss=1.421470
+2026-12-06 23:35:19,525 SUCCESS within-s36-f1 M5
+2026-12-06 23:35:19,525 START within-s36-f2 M1 train=200 validation=35 test=93
+2026-12-06 23:35:19,977 SUCCESS within-s36-f2 M1
+2026-12-06 23:35:19,977 START within-s36-f2 M2 train=200 validation=35 test=93
+2026-12-06 23:35:20,464 SUCCESS within-s36-f2 M2
+2026-12-06 23:35:20,464 START within-s36-f2 M3 train=200 validation=35 test=93
+2026-12-06 23:35:21,208 SUCCESS within-s36-f2 M3
+2026-12-06 23:35:21,208 START within-s36-f2 M4 train=200 validation=35 test=93
+2026-12-06 23:35:27,140 DL train=200 validation=35 epochs=73 best_epoch=58 best_val_loss=0.216679 last_val_loss=0.231127
+2026-12-06 23:35:27,177 SUCCESS within-s36-f2 M4
+2026-12-06 23:35:27,177 START within-s36-f2 M5 train=200 validation=35 test=93
+2026-12-06 23:35:30,021 DL train=200 validation=35 epochs=25 best_epoch=10 best_val_loss=0.516352 last_val_loss=1.259171
+2026-12-06 23:35:30,039 SUCCESS within-s36-f2 M5
+2026-12-06 23:35:30,039 START within-s36-f3 M1 train=200 validation=35 test=93
+2026-12-06 23:35:30,492 SUCCESS within-s36-f3 M1
+2026-12-06 23:35:30,492 START within-s36-f3 M2 train=200 validation=35 test=93
+2026-12-06 23:35:30,952 SUCCESS within-s36-f3 M2
+2026-12-06 23:35:30,952 START within-s36-f3 M3 train=200 validation=35 test=93
+2026-12-06 23:35:31,714 SUCCESS within-s36-f3 M3
+2026-12-06 23:35:31,714 START within-s36-f3 M4 train=200 validation=35 test=93
+2026-12-06 23:35:38,538 DL train=200 validation=35 epochs=86 best_epoch=71 best_val_loss=0.186147 last_val_loss=0.383518
+2026-12-06 23:35:38,555 SUCCESS within-s36-f3 M4
+2026-12-06 23:35:38,556 START within-s36-f3 M5 train=200 validation=35 test=93
+2026-12-06 23:35:43,427 DL train=200 validation=35 epochs=42 best_epoch=27 best_val_loss=0.079185 last_val_loss=0.906305
+2026-12-06 23:35:43,448 SUCCESS within-s36-f3 M5
+2026-12-06 23:35:43,448 START within-s36-f4 M1 train=200 validation=35 test=92
+2026-12-06 23:35:43,878 SUCCESS within-s36-f4 M1
+2026-12-06 23:35:43,878 START within-s36-f4 M2 train=200 validation=35 test=92
+2026-12-06 23:35:44,331 SUCCESS within-s36-f4 M2
+2026-12-06 23:35:44,331 START within-s36-f4 M3 train=200 validation=35 test=92
+2026-12-06 23:35:45,090 SUCCESS within-s36-f4 M3
+2026-12-06 23:35:45,090 START within-s36-f4 M4 train=200 validation=35 test=92
+2026-12-06 23:35:52,996 DL train=200 validation=35 epochs=100 best_epoch=87 best_val_loss=0.102201 last_val_loss=0.127722
+2026-12-06 23:35:53,014 SUCCESS within-s36-f4 M4
+2026-12-06 23:35:53,014 START within-s36-f4 M5 train=200 validation=35 test=92
+2026-12-06 23:35:56,956 DL train=200 validation=35 epochs=34 best_epoch=19 best_val_loss=0.155124 last_val_loss=1.000026
+2026-12-06 23:35:56,976 SUCCESS within-s36-f4 M5
+2026-12-06 23:35:56,976 START within-s37-f0 M1 train=200 validation=35 test=92
+2026-12-06 23:35:57,426 SUCCESS within-s37-f0 M1
+2026-12-06 23:35:57,426 START within-s37-f0 M2 train=200 validation=35 test=92
+2026-12-06 23:35:57,841 SUCCESS within-s37-f0 M2
+2026-12-06 23:35:57,841 START within-s37-f0 M3 train=200 validation=35 test=92
+2026-12-06 23:35:58,602 SUCCESS within-s37-f0 M3
+2026-12-06 23:35:58,602 START within-s37-f0 M4 train=200 validation=35 test=92
+2026-12-06 23:36:04,087 DL train=200 validation=35 epochs=68 best_epoch=53 best_val_loss=0.203744 last_val_loss=0.289082
+2026-12-06 23:36:04,113 SUCCESS within-s37-f0 M4
+2026-12-06 23:36:04,113 START within-s37-f0 M5 train=200 validation=35 test=92
+2026-12-06 23:36:05,972 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.341678 last_val_loss=1.077888
+2026-12-06 23:36:06,005 SUCCESS within-s37-f0 M5
+2026-12-06 23:36:06,005 START within-s37-f1 M1 train=200 validation=35 test=92
+2026-12-06 23:36:06,459 SUCCESS within-s37-f1 M1
+2026-12-06 23:36:06,461 START within-s37-f1 M2 train=200 validation=35 test=92
+2026-12-06 23:36:06,868 SUCCESS within-s37-f1 M2
+2026-12-06 23:36:06,869 START within-s37-f1 M3 train=200 validation=35 test=92
+2026-12-06 23:36:07,636 SUCCESS within-s37-f1 M3
+2026-12-06 23:36:07,636 START within-s37-f1 M4 train=200 validation=35 test=92
+2026-12-06 23:36:15,571 DL train=200 validation=35 epochs=100 best_epoch=95 best_val_loss=0.039040 last_val_loss=0.045160
+2026-12-06 23:36:15,594 SUCCESS within-s37-f1 M4
+2026-12-06 23:36:15,594 START within-s37-f1 M5 train=200 validation=35 test=92
+2026-12-06 23:36:21,505 DL train=200 validation=35 epochs=47 best_epoch=32 best_val_loss=0.005236 last_val_loss=0.185044
+2026-12-06 23:36:21,533 SUCCESS within-s37-f1 M5
+2026-12-06 23:36:21,533 START within-s37-f2 M1 train=200 validation=35 test=91
+2026-12-06 23:36:22,002 SUCCESS within-s37-f2 M1
+2026-12-06 23:36:22,002 START within-s37-f2 M2 train=200 validation=35 test=91
+2026-12-06 23:36:22,408 SUCCESS within-s37-f2 M2
+2026-12-06 23:36:22,408 START within-s37-f2 M3 train=200 validation=35 test=91
+2026-12-06 23:36:23,254 SUCCESS within-s37-f2 M3
+2026-12-06 23:36:23,254 START within-s37-f2 M4 train=200 validation=35 test=91
+2026-12-06 23:36:31,388 DL train=200 validation=35 epochs=100 best_epoch=97 best_val_loss=0.040363 last_val_loss=0.044750
+2026-12-06 23:36:31,408 SUCCESS within-s37-f2 M4
+2026-12-06 23:36:31,409 START within-s37-f2 M5 train=200 validation=35 test=91
+2026-12-06 23:36:36,581 DL train=200 validation=35 epochs=39 best_epoch=24 best_val_loss=0.003685 last_val_loss=0.026979
+2026-12-06 23:36:36,597 SUCCESS within-s37-f2 M5
+2026-12-06 23:36:36,597 START within-s37-f3 M1 train=200 validation=35 test=91
+2026-12-06 23:36:37,090 SUCCESS within-s37-f3 M1
+2026-12-06 23:36:37,090 START within-s37-f3 M2 train=200 validation=35 test=91
+2026-12-06 23:36:37,525 SUCCESS within-s37-f3 M2
+2026-12-06 23:36:37,525 START within-s37-f3 M3 train=200 validation=35 test=91
+2026-12-06 23:36:38,385 SUCCESS within-s37-f3 M3
+2026-12-06 23:36:38,385 START within-s37-f3 M4 train=200 validation=35 test=91
+2026-12-06 23:36:46,607 DL train=200 validation=35 epochs=100 best_epoch=94 best_val_loss=0.031561 last_val_loss=0.044140
+2026-12-06 23:36:46,635 SUCCESS within-s37-f3 M4
+2026-12-06 23:36:46,635 START within-s37-f3 M5 train=200 validation=35 test=91
+2026-12-06 23:36:52,923 DL train=200 validation=35 epochs=51 best_epoch=36 best_val_loss=0.002902 last_val_loss=0.156108
+2026-12-06 23:36:52,947 SUCCESS within-s37-f3 M5
+2026-12-06 23:36:52,947 START within-s37-f4 M1 train=200 validation=35 test=91
+2026-12-06 23:36:53,424 SUCCESS within-s37-f4 M1
+2026-12-06 23:36:53,424 START within-s37-f4 M2 train=200 validation=35 test=91
+2026-12-06 23:36:53,835 SUCCESS within-s37-f4 M2
+2026-12-06 23:36:53,836 START within-s37-f4 M3 train=200 validation=35 test=91
+2026-12-06 23:36:54,599 SUCCESS within-s37-f4 M3
+2026-12-06 23:36:54,599 START within-s37-f4 M4 train=200 validation=35 test=91
+2026-12-06 23:37:01,440 DL train=200 validation=35 epochs=84 best_epoch=69 best_val_loss=0.081180 last_val_loss=0.090507
+2026-12-06 23:37:01,467 SUCCESS within-s37-f4 M4
+2026-12-06 23:37:01,467 START within-s37-f4 M5 train=200 validation=35 test=91
+2026-12-06 23:37:04,581 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.011306 last_val_loss=0.056750
+2026-12-06 23:37:04,607 SUCCESS within-s37-f4 M5
+2026-12-06 23:37:04,608 START within-s38-f0 M1 train=200 validation=35 test=134
+2026-12-06 23:37:05,106 SUCCESS within-s38-f0 M1
+2026-12-06 23:37:05,106 START within-s38-f0 M2 train=200 validation=35 test=134
+2026-12-06 23:37:05,537 SUCCESS within-s38-f0 M2
+2026-12-06 23:37:05,537 START within-s38-f0 M3 train=200 validation=35 test=134
+2026-12-06 23:37:06,425 SUCCESS within-s38-f0 M3
+2026-12-06 23:37:06,425 START within-s38-f0 M4 train=200 validation=35 test=134
+2026-12-06 23:37:14,553 DL train=200 validation=35 epochs=100 best_epoch=90 best_val_loss=0.093745 last_val_loss=0.097096
+2026-12-06 23:37:14,585 SUCCESS within-s38-f0 M4
+2026-12-06 23:37:14,585 START within-s38-f0 M5 train=200 validation=35 test=134
+2026-12-06 23:37:20,147 DL train=200 validation=35 epochs=42 best_epoch=27 best_val_loss=0.068934 last_val_loss=0.164551
+2026-12-06 23:37:20,171 SUCCESS within-s38-f0 M5
+2026-12-06 23:37:20,171 START within-s38-f1 M1 train=200 validation=35 test=134
+2026-12-06 23:37:20,652 SUCCESS within-s38-f1 M1
+2026-12-06 23:37:20,652 START within-s38-f1 M2 train=200 validation=35 test=134
+2026-12-06 23:37:21,062 SUCCESS within-s38-f1 M2
+2026-12-06 23:37:21,065 START within-s38-f1 M3 train=200 validation=35 test=134
+2026-12-06 23:37:21,883 SUCCESS within-s38-f1 M3
+2026-12-06 23:37:21,883 START within-s38-f1 M4 train=200 validation=35 test=134
+2026-12-06 23:37:29,781 DL train=200 validation=35 epochs=100 best_epoch=91 best_val_loss=0.076529 last_val_loss=0.113605
+2026-12-06 23:37:29,800 SUCCESS within-s38-f1 M4
+2026-12-06 23:37:29,800 START within-s38-f1 M5 train=200 validation=35 test=134
+2026-12-06 23:37:33,590 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.109349 last_val_loss=0.202991
+2026-12-06 23:37:33,623 SUCCESS within-s38-f1 M5
+2026-12-06 23:37:33,625 START within-s38-f2 M1 train=200 validation=35 test=133
+2026-12-06 23:37:34,066 SUCCESS within-s38-f2 M1
+2026-12-06 23:37:34,066 START within-s38-f2 M2 train=200 validation=35 test=133
+2026-12-06 23:37:34,470 SUCCESS within-s38-f2 M2
+2026-12-06 23:37:34,470 START within-s38-f2 M3 train=200 validation=35 test=133
+2026-12-06 23:37:35,233 SUCCESS within-s38-f2 M3
+2026-12-06 23:37:35,233 START within-s38-f2 M4 train=200 validation=35 test=133
+2026-12-06 23:37:43,234 DL train=200 validation=35 epochs=100 best_epoch=97 best_val_loss=0.025575 last_val_loss=0.030483
+2026-12-06 23:37:43,257 SUCCESS within-s38-f2 M4
+2026-12-06 23:37:43,257 START within-s38-f2 M5 train=200 validation=35 test=133
+2026-12-06 23:37:46,909 DL train=200 validation=35 epochs=31 best_epoch=16 best_val_loss=0.071575 last_val_loss=0.185535
+2026-12-06 23:37:46,938 SUCCESS within-s38-f2 M5
+2026-12-06 23:37:46,938 START within-s38-f3 M1 train=200 validation=35 test=133
+2026-12-06 23:37:47,367 SUCCESS within-s38-f3 M1
+2026-12-06 23:37:47,367 START within-s38-f3 M2 train=200 validation=35 test=133
+2026-12-06 23:37:47,807 SUCCESS within-s38-f3 M2
+2026-12-06 23:37:47,807 START within-s38-f3 M3 train=200 validation=35 test=133
+2026-12-06 23:37:48,597 SUCCESS within-s38-f3 M3
+2026-12-06 23:37:48,597 START within-s38-f3 M4 train=200 validation=35 test=133
+2026-12-06 23:37:53,695 DL train=200 validation=35 epochs=63 best_epoch=48 best_val_loss=0.267664 last_val_loss=0.273804
+2026-12-06 23:37:53,714 SUCCESS within-s38-f3 M4
+2026-12-06 23:37:53,714 START within-s38-f3 M5 train=200 validation=35 test=133
+2026-12-06 23:37:56,564 DL train=200 validation=35 epochs=25 best_epoch=10 best_val_loss=0.293230 last_val_loss=0.552186
+2026-12-06 23:37:56,605 SUCCESS within-s38-f3 M5
+2026-12-06 23:37:56,606 START within-s38-f4 M1 train=200 validation=35 test=133
+2026-12-06 23:37:57,055 SUCCESS within-s38-f4 M1
+2026-12-06 23:37:57,055 START within-s38-f4 M2 train=200 validation=35 test=133
+2026-12-06 23:37:57,466 SUCCESS within-s38-f4 M2
+2026-12-06 23:37:57,467 START within-s38-f4 M3 train=200 validation=35 test=133
+2026-12-06 23:37:58,236 SUCCESS within-s38-f4 M3
+2026-12-06 23:37:58,236 START within-s38-f4 M4 train=200 validation=35 test=133
+2026-12-06 23:38:05,683 DL train=200 validation=35 epochs=94 best_epoch=79 best_val_loss=0.180532 last_val_loss=0.412357
+2026-12-06 23:38:05,712 SUCCESS within-s38-f4 M4
+2026-12-06 23:38:05,712 START within-s38-f4 M5 train=200 validation=35 test=133
+2026-12-06 23:38:08,508 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.393190 last_val_loss=0.711849
+2026-12-06 23:38:08,534 SUCCESS within-s38-f4 M5
+2026-12-06 23:38:08,534 START within-s39-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:38:08,982 SUCCESS within-s39-f0 M1
+2026-12-06 23:38:08,982 START within-s39-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:38:09,395 SUCCESS within-s39-f0 M2
+2026-12-06 23:38:09,395 START within-s39-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:38:10,158 SUCCESS within-s39-f0 M3
+2026-12-06 23:38:10,158 START within-s39-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:38:16,277 DL train=200 validation=35 epochs=76 best_epoch=61 best_val_loss=0.079916 last_val_loss=0.099407
+2026-12-06 23:38:16,295 SUCCESS within-s39-f0 M4
+2026-12-06 23:38:16,295 START within-s39-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:38:26,439 DL train=200 validation=35 epochs=83 best_epoch=68 best_val_loss=0.001205 last_val_loss=0.034029
+2026-12-06 23:38:26,467 SUCCESS within-s39-f0 M5
+2026-12-06 23:38:26,468 START within-s39-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:38:26,888 SUCCESS within-s39-f1 M1
+2026-12-06 23:38:26,888 START within-s39-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:38:27,297 SUCCESS within-s39-f1 M2
+2026-12-06 23:38:27,297 START within-s39-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:38:28,055 SUCCESS within-s39-f1 M3
+2026-12-06 23:38:28,055 START within-s39-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:38:36,023 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.034733 last_val_loss=0.034733
+2026-12-06 23:38:36,041 SUCCESS within-s39-f1 M4
+2026-12-06 23:38:36,041 START within-s39-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:38:42,938 DL train=200 validation=35 epochs=57 best_epoch=42 best_val_loss=0.007191 last_val_loss=0.074042
+2026-12-06 23:38:42,960 SUCCESS within-s39-f1 M5
+2026-12-06 23:38:42,960 START within-s39-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:38:43,386 SUCCESS within-s39-f2 M1
+2026-12-06 23:38:43,386 START within-s39-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:38:43,793 SUCCESS within-s39-f2 M2
+2026-12-06 23:38:43,793 START within-s39-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:38:44,541 SUCCESS within-s39-f2 M3
+2026-12-06 23:38:44,541 START within-s39-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:38:50,200 DL train=200 validation=35 epochs=70 best_epoch=55 best_val_loss=0.146478 last_val_loss=0.239138
+2026-12-06 23:38:50,228 SUCCESS within-s39-f2 M4
+2026-12-06 23:38:50,228 START within-s39-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:38:54,938 DL train=200 validation=35 epochs=41 best_epoch=26 best_val_loss=0.001407 last_val_loss=0.307357
+2026-12-06 23:38:54,964 SUCCESS within-s39-f2 M5
+2026-12-06 23:38:54,964 START within-s39-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:38:55,397 SUCCESS within-s39-f3 M1
+2026-12-06 23:38:55,397 START within-s39-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:38:55,856 SUCCESS within-s39-f3 M2
+2026-12-06 23:38:55,856 START within-s39-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:38:56,721 SUCCESS within-s39-f3 M3
+2026-12-06 23:38:56,721 START within-s39-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:39:04,735 DL train=200 validation=35 epochs=100 best_epoch=92 best_val_loss=0.068444 last_val_loss=0.113323
+2026-12-06 23:39:04,765 SUCCESS within-s39-f3 M4
+2026-12-06 23:39:04,766 START within-s39-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:39:09,513 DL train=200 validation=35 epochs=42 best_epoch=27 best_val_loss=0.089480 last_val_loss=0.778676
+2026-12-06 23:39:09,536 SUCCESS within-s39-f3 M5
+2026-12-06 23:39:09,536 START within-s39-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:39:09,982 SUCCESS within-s39-f4 M1
+2026-12-06 23:39:09,984 START within-s39-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:39:10,399 SUCCESS within-s39-f4 M2
+2026-12-06 23:39:10,399 START within-s39-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:39:11,175 SUCCESS within-s39-f4 M3
+2026-12-06 23:39:11,175 START within-s39-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:39:15,973 DL train=200 validation=35 epochs=59 best_epoch=44 best_val_loss=0.217874 last_val_loss=0.221644
+2026-12-06 23:39:16,013 SUCCESS within-s39-f4 M4
+2026-12-06 23:39:16,013 START within-s39-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:39:18,425 DL train=200 validation=35 epochs=21 best_epoch=6 best_val_loss=0.209157 last_val_loss=0.313509
+2026-12-06 23:39:18,448 SUCCESS within-s39-f4 M5
+2026-12-06 23:39:18,448 START within-s40-f0 M1 train=200 validation=35 test=109
+2026-12-06 23:39:18,907 SUCCESS within-s40-f0 M1
+2026-12-06 23:39:18,912 START within-s40-f0 M2 train=200 validation=35 test=109
+2026-12-06 23:39:19,371 SUCCESS within-s40-f0 M2
+2026-12-06 23:39:19,371 START within-s40-f0 M3 train=200 validation=35 test=109
+2026-12-06 23:39:20,117 SUCCESS within-s40-f0 M3
+2026-12-06 23:39:20,117 START within-s40-f0 M4 train=200 validation=35 test=109
+2026-12-06 23:39:28,073 DL train=200 validation=35 epochs=100 best_epoch=94 best_val_loss=0.043936 last_val_loss=0.070226
+2026-12-06 23:39:28,110 SUCCESS within-s40-f0 M4
+2026-12-06 23:39:28,111 START within-s40-f0 M5 train=200 validation=35 test=109
+2026-12-06 23:39:33,471 DL train=200 validation=35 epochs=44 best_epoch=29 best_val_loss=0.080623 last_val_loss=0.096362
+2026-12-06 23:39:33,499 SUCCESS within-s40-f0 M5
+2026-12-06 23:39:33,499 START within-s40-f1 M1 train=200 validation=35 test=109
+2026-12-06 23:39:33,946 SUCCESS within-s40-f1 M1
+2026-12-06 23:39:33,949 START within-s40-f1 M2 train=200 validation=35 test=109
+2026-12-06 23:39:34,394 SUCCESS within-s40-f1 M2
+2026-12-06 23:39:34,394 START within-s40-f1 M3 train=200 validation=35 test=109
+2026-12-06 23:39:35,129 SUCCESS within-s40-f1 M3
+2026-12-06 23:39:35,129 START within-s40-f1 M4 train=200 validation=35 test=109
+2026-12-06 23:39:43,179 DL train=200 validation=35 epochs=100 best_epoch=90 best_val_loss=0.091351 last_val_loss=0.097368
+2026-12-06 23:39:43,224 SUCCESS within-s40-f1 M4
+2026-12-06 23:39:43,224 START within-s40-f1 M5 train=200 validation=35 test=109
+2026-12-06 23:39:46,093 DL train=200 validation=35 epochs=25 best_epoch=10 best_val_loss=0.117673 last_val_loss=0.366025
+2026-12-06 23:39:46,120 SUCCESS within-s40-f1 M5
+2026-12-06 23:39:46,120 START within-s40-f2 M1 train=200 validation=35 test=109
+2026-12-06 23:39:46,569 SUCCESS within-s40-f2 M1
+2026-12-06 23:39:46,569 START within-s40-f2 M2 train=200 validation=35 test=109
+2026-12-06 23:39:47,049 SUCCESS within-s40-f2 M2
+2026-12-06 23:39:47,049 START within-s40-f2 M3 train=200 validation=35 test=109
+2026-12-06 23:39:47,819 SUCCESS within-s40-f2 M3
+2026-12-06 23:39:47,819 START within-s40-f2 M4 train=200 validation=35 test=109
+2026-12-06 23:39:53,616 DL train=200 validation=35 epochs=72 best_epoch=57 best_val_loss=0.196553 last_val_loss=0.213012
+2026-12-06 23:39:53,657 SUCCESS within-s40-f2 M4
+2026-12-06 23:39:53,658 START within-s40-f2 M5 train=200 validation=35 test=109
+2026-12-06 23:39:57,002 DL train=200 validation=35 epochs=27 best_epoch=12 best_val_loss=0.335721 last_val_loss=0.444247
+2026-12-06 23:39:57,022 SUCCESS within-s40-f2 M5
+2026-12-06 23:39:57,022 START within-s40-f3 M1 train=200 validation=35 test=109
+2026-12-06 23:39:57,457 SUCCESS within-s40-f3 M1
+2026-12-06 23:39:57,457 START within-s40-f3 M2 train=200 validation=35 test=109
+2026-12-06 23:39:57,890 SUCCESS within-s40-f3 M2
+2026-12-06 23:39:57,890 START within-s40-f3 M3 train=200 validation=35 test=109
+2026-12-06 23:39:58,631 SUCCESS within-s40-f3 M3
+2026-12-06 23:39:58,631 START within-s40-f3 M4 train=200 validation=35 test=109
+2026-12-06 23:40:06,595 DL train=200 validation=35 epochs=100 best_epoch=100 best_val_loss=0.022687 last_val_loss=0.022687
+2026-12-06 23:40:06,636 SUCCESS within-s40-f3 M4
+2026-12-06 23:40:06,636 START within-s40-f3 M5 train=200 validation=35 test=109
+2026-12-06 23:40:11,949 DL train=200 validation=35 epochs=47 best_epoch=32 best_val_loss=0.010975 last_val_loss=0.090670
+2026-12-06 23:40:11,979 SUCCESS within-s40-f3 M5
+2026-12-06 23:40:11,979 START within-s40-f4 M1 train=200 validation=35 test=108
+2026-12-06 23:40:12,417 SUCCESS within-s40-f4 M1
+2026-12-06 23:40:12,417 START within-s40-f4 M2 train=200 validation=35 test=108
+2026-12-06 23:40:12,878 SUCCESS within-s40-f4 M2
+2026-12-06 23:40:12,878 START within-s40-f4 M3 train=200 validation=35 test=108
+2026-12-06 23:40:13,633 SUCCESS within-s40-f4 M3
+2026-12-06 23:40:13,633 START within-s40-f4 M4 train=200 validation=35 test=108
+2026-12-06 23:40:21,057 DL train=200 validation=35 epochs=94 best_epoch=79 best_val_loss=0.192812 last_val_loss=0.256408
+2026-12-06 23:40:21,100 SUCCESS within-s40-f4 M4
+2026-12-06 23:40:21,101 START within-s40-f4 M5 train=200 validation=35 test=108
+2026-12-06 23:40:27,276 DL train=200 validation=35 epochs=55 best_epoch=40 best_val_loss=0.174359 last_val_loss=0.512315
+2026-12-06 23:40:27,303 SUCCESS within-s40-f4 M5
+2026-12-06 23:40:27,303 START within-s41-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:40:27,755 SUCCESS within-s41-f0 M1
+2026-12-06 23:40:27,755 START within-s41-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:40:28,257 SUCCESS within-s41-f0 M2
+2026-12-06 23:40:28,260 START within-s41-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:40:29,045 SUCCESS within-s41-f0 M3
+2026-12-06 23:40:29,045 START within-s41-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:40:33,808 DL train=200 validation=35 epochs=58 best_epoch=43 best_val_loss=0.494569 last_val_loss=0.682858
+2026-12-06 23:40:33,826 SUCCESS within-s41-f0 M4
+2026-12-06 23:40:33,826 START within-s41-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:40:36,716 DL train=200 validation=35 epochs=24 best_epoch=9 best_val_loss=0.520836 last_val_loss=0.761997
+2026-12-06 23:40:36,756 SUCCESS within-s41-f0 M5
+2026-12-06 23:40:36,756 START within-s41-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:40:37,170 SUCCESS within-s41-f1 M1
+2026-12-06 23:40:37,174 START within-s41-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:40:37,719 SUCCESS within-s41-f1 M2
+2026-12-06 23:40:37,719 START within-s41-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:40:38,513 SUCCESS within-s41-f1 M3
+2026-12-06 23:40:38,513 START within-s41-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:40:43,912 DL train=200 validation=35 epochs=66 best_epoch=51 best_val_loss=0.513315 last_val_loss=0.691933
+2026-12-06 23:40:43,930 SUCCESS within-s41-f1 M4
+2026-12-06 23:40:43,930 START within-s41-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:40:46,446 DL train=200 validation=35 epochs=22 best_epoch=7 best_val_loss=0.417212 last_val_loss=0.806691
+2026-12-06 23:40:46,473 SUCCESS within-s41-f1 M5
+2026-12-06 23:40:46,474 START within-s41-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:40:46,971 SUCCESS within-s41-f2 M1
+2026-12-06 23:40:46,971 START within-s41-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:40:47,521 SUCCESS within-s41-f2 M2
+2026-12-06 23:40:47,522 START within-s41-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:40:48,322 SUCCESS within-s41-f2 M3
+2026-12-06 23:40:48,323 START within-s41-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:40:54,282 DL train=200 validation=35 epochs=74 best_epoch=59 best_val_loss=0.347235 last_val_loss=0.359567
+2026-12-06 23:40:54,325 SUCCESS within-s41-f2 M4
+2026-12-06 23:40:54,325 START within-s41-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:40:57,810 DL train=200 validation=35 epochs=30 best_epoch=15 best_val_loss=0.273330 last_val_loss=0.668453
+2026-12-06 23:40:57,856 SUCCESS within-s41-f2 M5
+2026-12-06 23:40:57,856 START within-s41-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:40:58,290 SUCCESS within-s41-f3 M1
+2026-12-06 23:40:58,290 START within-s41-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:40:58,844 SUCCESS within-s41-f3 M2
+2026-12-06 23:40:58,844 START within-s41-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:40:59,622 SUCCESS within-s41-f3 M3
+2026-12-06 23:40:59,622 START within-s41-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:41:05,341 DL train=200 validation=35 epochs=72 best_epoch=57 best_val_loss=0.285278 last_val_loss=0.349742
+2026-12-06 23:41:05,378 SUCCESS within-s41-f3 M4
+2026-12-06 23:41:05,378 START within-s41-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:41:07,550 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.436272 last_val_loss=1.284333
+2026-12-06 23:41:07,602 SUCCESS within-s41-f3 M5
+2026-12-06 23:41:07,602 START within-s41-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:41:08,064 SUCCESS within-s41-f4 M1
+2026-12-06 23:41:08,064 START within-s41-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:41:08,589 SUCCESS within-s41-f4 M2
+2026-12-06 23:41:08,589 START within-s41-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:41:09,353 SUCCESS within-s41-f4 M3
+2026-12-06 23:41:09,353 START within-s41-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:41:13,666 DL train=200 validation=35 epochs=53 best_epoch=38 best_val_loss=0.601306 last_val_loss=0.737133
+2026-12-06 23:41:13,701 SUCCESS within-s41-f4 M4
+2026-12-06 23:41:13,701 START within-s41-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:41:15,485 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.643105 last_val_loss=0.817778
+2026-12-06 23:41:15,528 SUCCESS within-s41-f4 M5
+2026-12-06 23:41:15,528 START within-s42-f0 M1 train=200 validation=35 test=116
+2026-12-06 23:41:15,984 SUCCESS within-s42-f0 M1
+2026-12-06 23:41:15,984 START within-s42-f0 M2 train=200 validation=35 test=116
+2026-12-06 23:41:16,509 SUCCESS within-s42-f0 M2
+2026-12-06 23:41:16,509 START within-s42-f0 M3 train=200 validation=35 test=116
+2026-12-06 23:41:17,307 SUCCESS within-s42-f0 M3
+2026-12-06 23:41:17,307 START within-s42-f0 M4 train=200 validation=35 test=116
+2026-12-06 23:41:25,229 DL train=200 validation=35 epochs=100 best_epoch=94 best_val_loss=0.118550 last_val_loss=0.124395
+2026-12-06 23:41:25,248 SUCCESS within-s42-f0 M4
+2026-12-06 23:41:25,248 START within-s42-f0 M5 train=200 validation=35 test=116
+2026-12-06 23:41:28,909 DL train=200 validation=35 epochs=32 best_epoch=17 best_val_loss=0.025715 last_val_loss=0.783973
+2026-12-06 23:41:28,928 SUCCESS within-s42-f0 M5
+2026-12-06 23:41:28,928 START within-s42-f1 M1 train=200 validation=35 test=116
+2026-12-06 23:41:29,375 SUCCESS within-s42-f1 M1
+2026-12-06 23:41:29,376 START within-s42-f1 M2 train=200 validation=35 test=116
+2026-12-06 23:41:29,907 SUCCESS within-s42-f1 M2
+2026-12-06 23:41:29,907 START within-s42-f1 M3 train=200 validation=35 test=116
+2026-12-06 23:41:30,669 SUCCESS within-s42-f1 M3
+2026-12-06 23:41:30,669 START within-s42-f1 M4 train=200 validation=35 test=116
+2026-12-06 23:41:37,936 DL train=200 validation=35 epochs=90 best_epoch=75 best_val_loss=0.066530 last_val_loss=0.073330
+2026-12-06 23:41:37,953 SUCCESS within-s42-f1 M4
+2026-12-06 23:41:37,953 START within-s42-f1 M5 train=200 validation=35 test=116
+2026-12-06 23:41:41,051 DL train=200 validation=35 epochs=27 best_epoch=12 best_val_loss=0.223755 last_val_loss=0.845954
+2026-12-06 23:41:41,075 SUCCESS within-s42-f1 M5
+2026-12-06 23:41:41,075 START within-s42-f2 M1 train=200 validation=35 test=116
+2026-12-06 23:41:41,512 SUCCESS within-s42-f2 M1
+2026-12-06 23:41:41,512 START within-s42-f2 M2 train=200 validation=35 test=116
+2026-12-06 23:41:42,071 SUCCESS within-s42-f2 M2
+2026-12-06 23:41:42,071 START within-s42-f2 M3 train=200 validation=35 test=116
+2026-12-06 23:41:42,864 SUCCESS within-s42-f2 M3
+2026-12-06 23:41:42,864 START within-s42-f2 M4 train=200 validation=35 test=116
+2026-12-06 23:41:49,134 DL train=200 validation=35 epochs=78 best_epoch=63 best_val_loss=0.229791 last_val_loss=0.272501
+2026-12-06 23:41:49,173 SUCCESS within-s42-f2 M4
+2026-12-06 23:41:49,173 START within-s42-f2 M5 train=200 validation=35 test=116
+2026-12-06 23:41:51,133 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.412828 last_val_loss=1.161618
+2026-12-06 23:41:51,162 SUCCESS within-s42-f2 M5
+2026-12-06 23:41:51,162 START within-s42-f3 M1 train=200 validation=35 test=116
+2026-12-06 23:41:51,606 SUCCESS within-s42-f3 M1
+2026-12-06 23:41:51,606 START within-s42-f3 M2 train=200 validation=35 test=116
+2026-12-06 23:41:52,156 SUCCESS within-s42-f3 M2
+2026-12-06 23:41:52,156 START within-s42-f3 M3 train=200 validation=35 test=116
+2026-12-06 23:41:52,898 SUCCESS within-s42-f3 M3
+2026-12-06 23:41:52,898 START within-s42-f3 M4 train=200 validation=35 test=116
+2026-12-06 23:41:58,622 DL train=200 validation=35 epochs=71 best_epoch=56 best_val_loss=0.120389 last_val_loss=0.323005
+2026-12-06 23:41:58,653 SUCCESS within-s42-f3 M4
+2026-12-06 23:41:58,654 START within-s42-f3 M5 train=200 validation=35 test=116
+2026-12-06 23:42:03,318 DL train=200 validation=35 epochs=41 best_epoch=26 best_val_loss=0.097019 last_val_loss=0.425801
+2026-12-06 23:42:03,345 SUCCESS within-s42-f3 M5
+2026-12-06 23:42:03,345 START within-s42-f4 M1 train=200 validation=35 test=115
+2026-12-06 23:42:03,763 SUCCESS within-s42-f4 M1
+2026-12-06 23:42:03,766 START within-s42-f4 M2 train=200 validation=35 test=115
+2026-12-06 23:42:04,291 SUCCESS within-s42-f4 M2
+2026-12-06 23:42:04,291 START within-s42-f4 M3 train=200 validation=35 test=115
+2026-12-06 23:42:05,046 SUCCESS within-s42-f4 M3
+2026-12-06 23:42:05,046 START within-s42-f4 M4 train=200 validation=35 test=115
+2026-12-06 23:42:13,049 DL train=200 validation=35 epochs=100 best_epoch=89 best_val_loss=0.024500 last_val_loss=0.037331
+2026-12-06 23:42:13,067 SUCCESS within-s42-f4 M4
+2026-12-06 23:42:13,067 START within-s42-f4 M5 train=200 validation=35 test=115
+2026-12-06 23:42:18,354 DL train=200 validation=35 epochs=44 best_epoch=29 best_val_loss=0.000888 last_val_loss=0.001612
+2026-12-06 23:42:18,381 SUCCESS within-s42-f4 M5
+2026-12-06 23:42:18,381 START cross-s00-f0 M1 train=200 validation=35 test=4957
+2026-12-06 23:42:19,436 SUCCESS cross-s00-f0 M1
+2026-12-06 23:42:19,436 START cross-s00-f0 M2 train=200 validation=35 test=4957
+2026-12-06 23:42:28,440 SUCCESS cross-s00-f0 M2
+2026-12-06 23:42:28,440 START cross-s00-f0 M3 train=200 validation=35 test=4957
+2026-12-06 23:42:30,169 SUCCESS cross-s00-f0 M3
+2026-12-06 23:42:30,169 START cross-s00-f0 M4 train=200 validation=35 test=4957
+2026-12-06 23:42:33,502 DL train=200 validation=35 epochs=35 best_epoch=20 best_val_loss=0.609072 last_val_loss=0.822681
+2026-12-06 23:42:33,851 SUCCESS cross-s00-f0 M4
+2026-12-06 23:42:33,851 START cross-s00-f0 M5 train=200 validation=35 test=4957
+2026-12-06 23:42:36,145 DL train=200 validation=35 epochs=16 best_epoch=1 best_val_loss=0.582315 last_val_loss=2.392879
+2026-12-06 23:42:36,477 SUCCESS cross-s00-f0 M5
+2026-12-06 23:42:36,477 START cross-s00-f1 M1 train=200 validation=35 test=4106
+2026-12-06 23:42:37,336 SUCCESS cross-s00-f1 M1
+2026-12-06 23:42:37,336 START cross-s00-f1 M2 train=200 validation=35 test=4106
+2026-12-06 23:42:45,038 SUCCESS cross-s00-f1 M2
+2026-12-06 23:42:45,038 START cross-s00-f1 M3 train=200 validation=35 test=4106
+2026-12-06 23:42:46,407 SUCCESS cross-s00-f1 M3
+2026-12-06 23:42:46,407 START cross-s00-f1 M4 train=200 validation=35 test=4106
+2026-12-06 23:42:53,081 DL train=200 validation=35 epochs=79 best_epoch=64 best_val_loss=0.214971 last_val_loss=0.233765
+2026-12-06 23:42:53,335 SUCCESS cross-s00-f1 M4
+2026-12-06 23:42:53,335 START cross-s00-f1 M5 train=200 validation=35 test=4106
+2026-12-06 23:42:56,942 DL train=200 validation=35 epochs=29 best_epoch=14 best_val_loss=0.190994 last_val_loss=1.089035
+2026-12-06 23:42:57,216 SUCCESS cross-s00-f1 M5
+2026-12-06 23:42:57,219 START cross-s00-f2 M1 train=200 validation=35 test=4125
+2026-12-06 23:42:58,081 SUCCESS cross-s00-f2 M1
+2026-12-06 23:42:58,081 START cross-s00-f2 M2 train=200 validation=35 test=4125
+2026-12-06 23:43:05,758 SUCCESS cross-s00-f2 M2
+2026-12-06 23:43:05,758 START cross-s00-f2 M3 train=200 validation=35 test=4125
+2026-12-06 23:43:07,200 SUCCESS cross-s00-f2 M3
+2026-12-06 23:43:07,200 START cross-s00-f2 M4 train=200 validation=35 test=4125
+2026-12-06 23:43:12,595 DL train=200 validation=35 epochs=62 best_epoch=47 best_val_loss=0.288949 last_val_loss=0.336390
+2026-12-06 23:43:12,862 SUCCESS cross-s00-f2 M4
+2026-12-06 23:43:12,862 START cross-s00-f2 M5 train=200 validation=35 test=4125
+2026-12-06 23:43:15,303 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.616488 last_val_loss=0.897489
+2026-12-06 23:43:15,557 SUCCESS cross-s00-f2 M5
+2026-12-06 23:43:15,557 START cross-s00-f3 M1 train=200 validation=35 test=4367
+2026-12-06 23:43:16,418 SUCCESS cross-s00-f3 M1
+2026-12-06 23:43:16,418 START cross-s00-f3 M2 train=200 validation=35 test=4367
+2026-12-06 23:43:24,294 SUCCESS cross-s00-f3 M2
+2026-12-06 23:43:24,294 START cross-s00-f3 M3 train=200 validation=35 test=4367
+2026-12-06 23:43:25,716 SUCCESS cross-s00-f3 M3
+2026-12-06 23:43:25,716 START cross-s00-f3 M4 train=200 validation=35 test=4367
+2026-12-06 23:43:29,838 DL train=200 validation=35 epochs=45 best_epoch=30 best_val_loss=0.569876 last_val_loss=0.772424
+2026-12-06 23:43:30,111 SUCCESS cross-s00-f3 M4
+2026-12-06 23:43:30,111 START cross-s00-f3 M5 train=200 validation=35 test=4367
+2026-12-06 23:43:32,527 DL train=200 validation=35 epochs=19 best_epoch=4 best_val_loss=0.329930 last_val_loss=1.561539
+2026-12-06 23:43:32,824 SUCCESS cross-s00-f3 M5
+2026-12-06 23:43:32,824 START cross-s00-f4 M1 train=200 validation=35 test=4435
+2026-12-06 23:43:33,665 SUCCESS cross-s00-f4 M1
+2026-12-06 23:43:33,675 START cross-s00-f4 M2 train=200 validation=35 test=4435
+2026-12-06 23:43:41,444 SUCCESS cross-s00-f4 M2
+2026-12-06 23:43:41,444 START cross-s00-f4 M3 train=200 validation=35 test=4435
+2026-12-06 23:43:42,980 SUCCESS cross-s00-f4 M3
+2026-12-06 23:43:42,980 START cross-s00-f4 M4 train=200 validation=35 test=4435
+2026-12-06 23:43:46,697 DL train=200 validation=35 epochs=40 best_epoch=25 best_val_loss=0.582828 last_val_loss=0.687821
+2026-12-06 23:43:46,986 SUCCESS cross-s00-f4 M4
+2026-12-06 23:43:46,986 START cross-s00-f4 M5 train=200 validation=35 test=4435
+2026-12-06 23:43:49,188 DL train=200 validation=35 epochs=17 best_epoch=2 best_val_loss=0.603675 last_val_loss=1.345767
+2026-12-06 23:43:49,455 SUCCESS cross-s00-f4 M5
+2026-12-06 23:44:02,090 Complete: 1050 fits

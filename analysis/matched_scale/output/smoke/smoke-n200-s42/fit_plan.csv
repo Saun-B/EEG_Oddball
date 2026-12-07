@@ -1,0 +1,11 @@
+model,fold_id,train,train_subjects,train_target,validation,test,sampling_seed,model_seed
+M1,within-s01-f0,200,1,28,35,115,42,42
+M2,within-s01-f0,200,1,28,35,115,42,42
+M3,within-s01-f0,200,1,28,35,115,42,42
+M4,within-s01-f0,200,1,28,35,115,42,42
+M5,within-s01-f0,200,1,28,35,115,42,42
+M1,cross-s00-f0,200,31,28,35,4957,42,42
+M2,cross-s00-f0,200,31,28,35,4957,42,42
+M3,cross-s00-f0,200,31,28,35,4957,42,42
+M4,cross-s00-f0,200,31,28,35,4957,42,42
+M5,cross-s00-f0,200,31,28,35,4957,42,42

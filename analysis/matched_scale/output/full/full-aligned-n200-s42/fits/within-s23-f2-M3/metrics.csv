@@ -1,0 +1,2 @@
+model,protocol,fold,fold_id,sampling_seed,model_seed,n_train,n_train_target,n_train_subjects,n_validation,n_validation_subjects,runtime_s,device,subject,n_test,n_target,n_standard,tn,fp,fn,tp,auc,bal_acc,f1_target,sensitivity,specificity,precision,mcc,acc
+M3,within,2,within-s23-f2,42,42,200,28,1,35,1,0.7348600000004808,cpu,23,95,15,80,70,10,2,13,0.9416666666666667,0.8708333333333333,0.6842105263157895,0.8666666666666667,0.875,0.5652173913043478,0.6313485936460719,0.8736842105263158
